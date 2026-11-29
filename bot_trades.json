@@ -4389,7 +4389,7 @@
     "f240": 48.34320456271669
    }
   ],
-  "t": "2026-11-30 03:31"
+  "t": "2026-11-30 03:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 287
    }
   ],
-  "t": "2026-11-30 03:31"
+  "t": "2026-11-30 03:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-11-30",
@@ -13929,39 +13929,11 @@
    "no_choch_struct": 7,
    "no_choch_fresh": 5,
    "end_of_move": 1,
-   "t": "2026-11-30 03:19",
+   "t": "2026-11-30 03:34",
    "signals": 5,
    "universe": 377
   },
   "feed": [
-   {
-    "t": "2026-11-30 03:04",
-    "kind": "RADAR",
-    "sym": "IOTAUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 0.02829 | px 0.03096"
-   },
-   {
-    "t": "2026-11-30 03:04",
-    "kind": "CROSS",
-    "sym": "IOTAUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.031645 rr 2.55 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-11-30 03:04",
-    "kind": "RADAR",
-    "sym": "BSBUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 0.07484 | px 0.07008"
-   },
-   {
-    "t": "2026-11-30 03:04",
-    "kind": "CROSS",
-    "sym": "RLCUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.29855 rr 3.76 (with 4H trend)"
-   },
    {
     "t": "2026-11-30 03:04",
     "kind": "CROSS",
@@ -14213,6 +14185,34 @@
     "sym": "INUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.02105 rr 3.29 (with 4H trend)"
+   },
+   {
+    "t": "2026-11-30 03:34",
+    "kind": "RADAR",
+    "sym": "LINKUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 8.456 | px 9.109"
+   },
+   {
+    "t": "2026-11-30 03:34",
+    "kind": "RADAR",
+    "sym": "ICNTUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET REJECTING 0.3444 | px 0.3433"
+   },
+   {
+    "t": "2026-11-30 03:34",
+    "kind": "CROSS",
+    "sym": "RAREUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.01068 rr 4.06 (with 4H trend)"
+   },
+   {
+    "t": "2026-11-30 03:34",
+    "kind": "CROSS",
+    "sym": "AIOUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.028415 rr 5.69 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -15558,8 +15558,8 @@
    },
    "ICNTUSDT": {
     "key": "SHORT:0.3444",
-    "stage": "APPROACHING",
-    "ts": 1795988958.7682443
+    "stage": "REJECTING",
+    "ts": 1795989856.5502799
    },
    "MELANIAUSDT": {
     "key": "SHORT:0.05272",
@@ -16153,8 +16153,8 @@
    },
    "LINKUSDT": {
     "key": "LONG:8.456",
-    "stage": "IN_ZONE",
-    "ts": 1795988958.7682443
+    "stage": "APPROACHING",
+    "ts": 1795989856.5502799
    },
    "XRPUSDT": {
     "key": "SHORT:0.9869",
@@ -16883,8 +16883,8 @@
     "ts": 1795938559.5360246
    },
    "AIOUSDT": {
-    "key": "AIOUSDT|SHORT|1795951799999",
-    "ts": 1795956566.7638133
+    "key": "AIOUSDT|SHORT|1795989599999",
+    "ts": 1795989856.5502799
    },
    "ENJUSDT": {
     "key": "ENJUSDT|SHORT|1795832999999",
@@ -18031,8 +18031,8 @@
     "ts": 1795987167.766759
    },
    "RAREUSDT": {
-    "key": "RAREUSDT|LONG|1795958099999",
-    "ts": 1795958371.0082347
+    "key": "RAREUSDT|SHORT|1795989599999",
+    "ts": 1795989856.5502799
    },
    "PRLUSDT": {
     "key": "PRLUSDT|SHORT|1795986899999",
@@ -22055,7 +22055,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-11-30 03:31"
+  "t": "2026-11-30 03:34"
  },
- "updated": "2026-11-30 03:31:13.993015+05:30"
+ "updated": "2026-11-30 03:34:19.340440+05:30"
 }
