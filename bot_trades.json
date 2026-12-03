@@ -4389,7 +4389,7 @@
     "f240": 51.099206668820216
    }
   ],
-  "t": "2026-12-03 23:01"
+  "t": "2026-12-03 23:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 272
    }
   ],
-  "t": "2026-12-03 23:01"
+  "t": "2026-12-03 23:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-03",
@@ -13925,66 +13925,17 @@
    "magnet_no_sweep": 273,
    "not_in_zone": 85,
    "no_4h_structure": 4,
-   "no_choch_struct": 16,
+   "no_choch_struct": 12,
    "stale_bos": 91,
-   "no_choch_fresh": 10,
+   "no_choch_fresh": 14,
    "poi_misaligned": 1,
    "protected_broken": 1,
    "risk_wide": 2,
-   "t": "2026-12-03 22:49",
+   "t": "2026-12-03 23:04",
    "signals": 4,
    "universe": 487
   },
   "feed": [
-   {
-    "t": "2026-12-03 22:35",
-    "kind": "CROSS",
-    "sym": "THEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.023595 rr 2.34 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-03 22:35",
-    "kind": "RADAR",
-    "sym": "CFXUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 0.03434 | px 0.03207"
-   },
-   {
-    "t": "2026-12-03 22:35",
-    "kind": "CROSS",
-    "sym": "SUSHIUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.15235 rr 3.63 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-03 22:35",
-    "kind": "CROSS",
-    "sym": "DEXEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.1095 rr 3.52 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-03 22:35",
-    "kind": "RADAR",
-    "sym": "COMPUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 18.7 | px 17.84"
-   },
-   {
-    "t": "2026-12-03 22:35",
-    "kind": "CROSS",
-    "sym": "BABYUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0081935 rr 3.93 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-03 22:35",
-    "kind": "RADAR",
-    "sym": "SAGAUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 0.01422 | px 0.01341"
-   },
    {
     "t": "2026-12-03 22:35",
     "kind": "CROSS",
@@ -14215,6 +14166,55 @@
     "sym": "XAIUSDT",
     "dir": "SHORT",
     "text": "IN ZONE 0.00545 | px 0.005114"
+   },
+   {
+    "t": "2026-12-03 23:04",
+    "kind": "CROSS",
+    "sym": "ARIAUSDT",
+    "dir": "SHORT",
+    "text": "EM3 entry 0.2159 rr 4.58 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-03 23:04",
+    "kind": "RADAR",
+    "sym": "KAVAUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.02646 | px 0.02752"
+   },
+   {
+    "t": "2026-12-03 23:04",
+    "kind": "RADAR",
+    "sym": "BASEDUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.03591 | px 0.04118"
+   },
+   {
+    "t": "2026-12-03 23:04",
+    "kind": "RADAR",
+    "sym": "OPNUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.03315 | px 0.03118"
+   },
+   {
+    "t": "2026-12-03 23:04",
+    "kind": "RADAR",
+    "sym": "HOMEUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.003861 | px 0.004167"
+   },
+   {
+    "t": "2026-12-03 23:04",
+    "kind": "RADAR",
+    "sym": "XAIUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.00545 | px 0.00511"
+   },
+   {
+    "t": "2026-12-03 23:04",
+    "kind": "CROSS",
+    "sym": "MERLUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.02565 rr 3.19 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -14470,8 +14470,8 @@
    },
    "HOMEUSDT": {
     "key": "LONG:0.003861",
-    "stage": "APPROACHING",
-    "ts": 1796304869.9709003
+    "stage": "IN_ZONE",
+    "ts": 1796319271.3536713
    },
    "COMPUSDT": {
     "key": "SHORT:18.7",
@@ -14715,8 +14715,8 @@
    },
    "XAIUSDT": {
     "key": "SHORT:0.00545",
-    "stage": "IN_ZONE",
-    "ts": 1796318376.8983588
+    "stage": "APPROACHING",
+    "ts": 1796319271.3536713
    },
    "FILUSDT": {
     "key": "LONG:0.4843",
@@ -15004,9 +15004,9 @@
     "ts": 1796301269.189174
    },
    "KAVAUSDT": {
-    "key": "LONG:0.02601",
+    "key": "LONG:0.02646",
     "stage": "APPROACHING",
-    "ts": 1796301269.189174
+    "ts": 1796319271.3536713
    },
    "IOTAUSDT": {
     "key": "LONG:0.02877",
@@ -15365,8 +15365,8 @@
    },
    "BASEDUSDT": {
     "key": "LONG:0.03591",
-    "stage": "IN_ZONE",
-    "ts": 1796317479.9198887
+    "stage": "APPROACHING",
+    "ts": 1796319271.3536713
    },
    "UBUSDT": {
     "key": "LONG:0.10225",
@@ -16070,8 +16070,8 @@
    },
    "OPNUSDT": {
     "key": "SHORT:0.03315",
-    "stage": "APPROACHING",
-    "ts": 1796318376.8983588
+    "stage": "IN_ZONE",
+    "ts": 1796319271.3536713
    },
    "ACTUSDT": {
     "key": "LONG:0.009017",
@@ -17003,8 +17003,8 @@
     "ts": 1796316579.8415875
    },
    "MERLUSDT": {
-    "key": "MERLUSDT|LONG|1796307299999",
-    "ts": 1796307577.9305084
+    "key": "MERLUSDT|SHORT|1796318999999",
+    "ts": 1796319271.3536713
    },
    "IOTAUSDT": {
     "key": "IOTAUSDT|SHORT|1796298299999",
@@ -18215,8 +18215,8 @@
     "ts": 1796307577.9305084
    },
    "ARIAUSDT": {
-    "key": "ARIAUSDT|SHORT|1796305499999",
-    "ts": 1796308481.6276217
+    "key": "ARIAUSDT|SHORT|1796316299999",
+    "ts": 1796319271.3536713
    },
    "GRASSUSDT": {
     "key": "GRASSUSDT|SHORT|1796300099999",
@@ -23101,7 +23101,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-03 23:01"
+  "t": "2026-12-03 23:04"
  },
- "updated": "2026-12-03 23:01:10.380887+05:30"
+ "updated": "2026-12-03 23:04:36.845142+05:30"
 }
