@@ -4389,7 +4389,7 @@
     "f240": 47.558234176309234
    }
   ],
-  "t": "2026-12-05 03:46"
+  "t": "2026-12-05 03:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 293
    }
   ],
-  "t": "2026-12-05 03:46"
+  "t": "2026-12-05 03:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-05",
@@ -13928,53 +13928,11 @@
    "no_choch_struct": 3,
    "no_4h_structure": 1,
    "no_choch_fresh": 5,
-   "t": "2026-12-05 03:34",
+   "t": "2026-12-05 03:49",
    "signals": 0,
    "universe": 466
   },
   "feed": [
-   {
-    "t": "2026-12-05 02:34",
-    "kind": "RADAR",
-    "sym": "CHILLGUYUSDT",
-    "dir": "LONG",
-    "text": "MAGNET REJECTING 0.007079 | px 0.007111"
-   },
-   {
-    "t": "2026-12-05 02:34",
-    "kind": "CROSS",
-    "sym": "SQDUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.01218 rr 4.89 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 02:34",
-    "kind": "RADAR",
-    "sym": "DEEPUSDT",
-    "dir": "LONG",
-    "text": "MAGNET REJECTING 0.01094 | px 0.01105"
-   },
-   {
-    "t": "2026-12-05 02:34",
-    "kind": "RADAR",
-    "sym": "CTRUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 0.01424 | px 0.016512"
-   },
-   {
-    "t": "2026-12-05 02:49",
-    "kind": "CROSS",
-    "sym": "BIGTIMEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0047625 rr 6.11 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 02:49",
-    "kind": "RADAR",
-    "sym": "PAXGUSDT",
-    "dir": "SHORT",
-    "text": "REJECTING 3766.91 | px 3759.88"
-   },
    {
     "t": "2026-12-05 02:49",
     "kind": "RADAR",
@@ -14212,6 +14170,48 @@
     "sym": "AIXBTUSDT",
     "dir": "LONG",
     "text": "MAGNET SWEEPING 0.01134 | px 0.01133"
+   },
+   {
+    "t": "2026-12-05 03:49",
+    "kind": "CROSS",
+    "sym": "BIGTIMEUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.004696 rr 7.2 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-05 03:49",
+    "kind": "RADAR",
+    "sym": "PAXGUSDT",
+    "dir": "SHORT",
+    "text": "REJECTING 3766.91 | px 3770.22"
+   },
+   {
+    "t": "2026-12-05 03:49",
+    "kind": "RADAR",
+    "sym": "FETUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.1003 | px 0.1084"
+   },
+   {
+    "t": "2026-12-05 03:49",
+    "kind": "RADAR",
+    "sym": "FOGOUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.001329 | px 0.001294"
+   },
+   {
+    "t": "2026-12-05 03:49",
+    "kind": "RADAR",
+    "sym": "MINAUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.03811 | px 0.03841"
+   },
+   {
+    "t": "2026-12-05 03:49",
+    "kind": "CROSS",
+    "sym": "BANUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.048555 rr 7.9 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -14873,7 +14873,7 @@
    "FETUSDT": {
     "key": "LONG:0.1003",
     "stage": "IN_ZONE",
-    "ts": 1796400279.0586803
+    "ts": 1796422778.261099
    },
    "ETCUSDT": {
     "key": "LONG:5.612",
@@ -15222,8 +15222,8 @@
    },
    "PAXGUSDT": {
     "key": "SHORT:3766.91",
-    "stage": "IN_ZONE",
-    "ts": 1796421872.5008223
+    "stage": "REJECTING",
+    "ts": 1796422778.261099
    },
    "SAFEUSDT": {
     "key": "LONG:0.06806",
@@ -15702,8 +15702,8 @@
    },
    "MINAUSDT": {
     "key": "LONG:0.03811",
-    "stage": "REJECTING",
-    "ts": 1796420962.8578317
+    "stage": "IN_ZONE",
+    "ts": 1796422778.261099
    },
    "NEOUSDT": {
     "key": "LONG:1.416",
@@ -16587,8 +16587,8 @@
    },
    "FOGOUSDT": {
     "key": "LONG:0.001329",
-    "stage": "IN_ZONE",
-    "ts": 1796419171.8648815
+    "stage": "APPROACHING",
+    "ts": 1796422778.261099
    },
    "SONICUSDT": {
     "key": "LONG:0.0162",
@@ -18362,8 +18362,8 @@
     "ts": 1796349865.900669
    },
    "BIGTIMEUSDT": {
-    "key": "BIGTIMEUSDT|SHORT|1796416199999",
-    "ts": 1796419171.8648815
+    "key": "BIGTIMEUSDT|LONG|1796422499999",
+    "ts": 1796422778.261099
    },
    "LSKUSDT": {
     "key": "LSKUSDT|LONG|1796380199999",
@@ -18606,8 +18606,8 @@
     "ts": 1796339070.7546966
    },
    "BANUSDT": {
-    "key": "BANUSDT|SHORT|1796392799999",
-    "ts": 1796393072.997852
+    "key": "BANUSDT|LONG|1796422499999",
+    "ts": 1796422778.261099
    },
    "PUNDIXUSDT": {
     "key": "PUNDIXUSDT|SHORT|1796378399999",
@@ -22919,7 +22919,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-05 03:46"
+  "t": "2026-12-05 03:49"
  },
- "updated": "2026-12-05 03:46:09.565149+05:30"
+ "updated": "2026-12-05 03:49:42.522696+05:30"
 }
