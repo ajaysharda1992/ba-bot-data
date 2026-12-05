@@ -4389,7 +4389,7 @@
     "f240": 47.932173609955065
    }
   ],
-  "t": "2026-12-05 18:46"
+  "t": "2026-12-05 18:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 224
    }
   ],
-  "t": "2026-12-05 18:46"
+  "t": "2026-12-05 18:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-05",
@@ -13928,53 +13928,11 @@
    "no_4h_structure": 7,
    "no_choch_struct": 5,
    "risk_wide": 1,
-   "t": "2026-12-05 18:34",
+   "t": "2026-12-05 18:49",
    "signals": 0,
    "universe": 504
   },
   "feed": [
-   {
-    "t": "2026-12-05 18:04",
-    "kind": "CROSS",
-    "sym": "SXTUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0073235 rr 1.69 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 18:04",
-    "kind": "CROSS",
-    "sym": "RIFUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.03005 rr 3.94 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 18:04",
-    "kind": "CROSS",
-    "sym": "AIOUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0208 rr 4.88 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 18:04",
-    "kind": "CROSS",
-    "sym": "ATHUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0025695 rr 3.67 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 18:05",
-    "kind": "CROSS",
-    "sym": "EDENUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0335 rr 3.51 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 18:05",
-    "kind": "CROSS",
-    "sym": "AVAAIUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.005066 rr 3.57 (with 4H trend)"
-   },
    {
     "t": "2026-12-05 18:05",
     "kind": "CROSS",
@@ -14212,6 +14170,48 @@
     "sym": "AVAUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.1746 rr 1.96 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-05 18:49",
+    "kind": "RADAR",
+    "sym": "HYPEUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 56.092 | px 55.471"
+   },
+   {
+    "t": "2026-12-05 18:49",
+    "kind": "CROSS",
+    "sym": "COMPUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 13.25 rr 8.84 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-05 18:49",
+    "kind": "CROSS",
+    "sym": "PIEVERSEUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 2.8299 rr 4.14 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-05 18:49",
+    "kind": "RADAR",
+    "sym": "AIOTUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.07291 | px 0.07993"
+   },
+   {
+    "t": "2026-12-05 18:49",
+    "kind": "CROSS",
+    "sym": "METISUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 1.721 rr 3.51 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-05 18:49",
+    "kind": "RADAR",
+    "sym": "BANUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 0.03833 | px 0.03807"
    }
   ],
   "radar_state": {
@@ -15213,7 +15213,7 @@
    "AIOTUSDT": {
     "key": "LONG:0.07291",
     "stage": "IN_ZONE",
-    "ts": 1796454280.626651
+    "ts": 1796476763.4875276
    },
    "METUSDT": {
     "key": "LONG:0.2592",
@@ -15627,8 +15627,8 @@
    },
    "HYPEUSDT": {
     "key": "LONG:56.092",
-    "stage": "REJECTING",
-    "ts": 1796474972.182711
+    "stage": "SWEEPING",
+    "ts": 1796476763.4875276
    },
    "1INCHUSDT": {
     "key": "SHORT:0.06379",
@@ -16087,8 +16087,8 @@
    },
    "BANUSDT": {
     "key": "LONG:0.03833",
-    "stage": "APPROACHING",
-    "ts": 1796475863.3966746
+    "stage": "SWEEPING",
+    "ts": 1796476763.4875276
    },
    "SUNUSDT": {
     "key": "LONG:0.014361",
@@ -16786,8 +16786,8 @@
     "ts": 1796462375.66908
    },
    "PIEVERSEUSDT": {
-    "key": "PIEVERSEUSDT|LONG|1796436899999",
-    "ts": 1796438063.2245479
+    "key": "PIEVERSEUSDT|SHORT|1796476499999",
+    "ts": 1796476763.4875276
    },
    "CYBERUSDT": {
     "key": "CYBERUSDT|SHORT|1796473799999",
@@ -17022,8 +17022,8 @@
     "ts": 1796465070.4248137
    },
    "COMPUSDT": {
-    "key": "COMPUSDT|LONG|1796461199999",
-    "ts": 1796466863.82173
+    "key": "COMPUSDT|SHORT|1796476499999",
+    "ts": 1796476763.4875276
    },
    "CFGUSDT": {
     "key": "CFGUSDT|SHORT|1796472899999",
@@ -17642,8 +17642,8 @@
     "ts": 1796462375.66908
    },
    "METISUSDT": {
-    "key": "METISUSDT|SHORT|1796464799999",
-    "ts": 1796465982.4046988
+    "key": "METISUSDT|SHORT|1796472899999",
+    "ts": 1796476763.4875276
    },
    "BREVUSDT": {
     "key": "BREVUSDT|SHORT|1796462999999",
@@ -23216,7 +23216,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-05 18:46"
+  "t": "2026-12-05 18:49"
  },
- "updated": "2026-12-05 18:46:21.631815+05:30"
+ "updated": "2026-12-05 18:49:27.838905+05:30"
 }
