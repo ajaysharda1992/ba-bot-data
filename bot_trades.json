@@ -4389,7 +4389,7 @@
     "f240": 47.736956215771166
    }
   ],
-  "t": "2026-12-05 05:46"
+  "t": "2026-12-05 05:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 297
    }
   ],
-  "t": "2026-12-05 05:46"
+  "t": "2026-12-05 05:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-05",
@@ -13925,55 +13925,14 @@
    "magnet_no_sweep": 361,
    "stale_bos": 33,
    "not_in_zone": 69,
-   "no_choch_struct": 2,
+   "no_choch_fresh": 1,
+   "no_choch_struct": 1,
    "magnet_overshoot": 1,
-   "t": "2026-12-05 05:35",
+   "t": "2026-12-05 05:49",
    "signals": 0,
    "universe": 466
   },
   "feed": [
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "QNTUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 125.51 rr 3.35 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "CRVUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.146 rr 5.57 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "ICPUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.6805 rr 4.49 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "EULUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.7206 rr 4.02 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "MONUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.008285 rr 4.64 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "ZKUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0052695 rr 4.79 (with 4H trend)"
-   },
    {
     "t": "2026-12-05 05:34",
     "kind": "CROSS",
@@ -14211,6 +14170,48 @@
     "sym": "FLUIDUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 1.299 rr 5.02 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-05 05:49",
+    "kind": "RADAR",
+    "sym": "FIGHTUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.01238 | px 0.020777"
+   },
+   {
+    "t": "2026-12-05 05:49",
+    "kind": "CROSS",
+    "sym": "GRAMUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.7815 rr 5.67 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-05 05:49",
+    "kind": "RADAR",
+    "sym": "PONSUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.0789 | px 0.079"
+   },
+   {
+    "t": "2026-12-05 05:49",
+    "kind": "CROSS",
+    "sym": "DODOXUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0383915 rr 2.06 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-05 05:49",
+    "kind": "RADAR",
+    "sym": "KAVAUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.02646 | px 0.02648"
+   },
+   {
+    "t": "2026-12-05 05:49",
+    "kind": "RADAR",
+    "sym": "BTRUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.04033 | px 0.04102"
    }
   ],
   "radar_state": {
@@ -14936,8 +14937,8 @@
    },
    "PONSUSDT": {
     "key": "LONG:0.0789",
-    "stage": "REJECTING",
-    "ts": 1796427261.3944387
+    "stage": "IN_ZONE",
+    "ts": 1796429966.5781438
    },
    "BABYUSDT": {
     "key": "SHORT:0.01025",
@@ -15001,8 +15002,8 @@
    },
    "KAVAUSDT": {
     "key": "LONG:0.02646",
-    "stage": "REJECTING",
-    "ts": 1796427261.3944387
+    "stage": "APPROACHING",
+    "ts": 1796429966.5781438
    },
    "IOTAUSDT": {
     "key": "SHORT:0.03362",
@@ -15502,7 +15503,7 @@
    "BTRUSDT": {
     "key": "LONG:0.04033",
     "stage": "APPROACHING",
-    "ts": 1796300368.1485138
+    "ts": 1796429966.5781438
    },
    "QTUMUSDT": {
     "key": "LONG:0.5924",
@@ -16596,8 +16597,8 @@
    },
    "FIGHTUSDT": {
     "key": "LONG:0.01238",
-    "stage": "APPROACHING",
-    "ts": 1796428160.9448006
+    "stage": "IN_ZONE",
+    "ts": 1796429966.5781438
    },
    "BATUSDT": {
     "key": "SHORT:0.07675",
@@ -16733,8 +16734,8 @@
     "ts": 1796384066.861232
    },
    "GRAMUSDT": {
-    "key": "GRAMUSDT|LONG|1796380199999",
-    "ts": 1796380480.918416
+    "key": "GRAMUSDT|SHORT|1796424299999",
+    "ts": 1796429966.5781438
    },
    "TAOUSDT": {
     "key": "TAOUSDT|SHORT|1796424299999",
@@ -17261,8 +17262,8 @@
     "ts": 1796387670.2964928
    },
    "DODOXUSDT": {
-    "key": "DODOXUSDT|LONG|1796402699999",
-    "ts": 1796403878.9499788
+    "key": "DODOXUSDT|SHORT|1796425199999",
+    "ts": 1796429966.5781438
    },
    "ONUSDT": {
     "key": "ONUSDT|LONG|1796411699999",
@@ -22918,7 +22919,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-05 05:46"
+  "t": "2026-12-05 05:49"
  },
- "updated": "2026-12-05 05:46:29.493274+05:30"
+ "updated": "2026-12-05 05:49:30.683501+05:30"
 }
