@@ -4389,7 +4389,7 @@
     "f240": 45.64546473795812
    }
   ],
-  "t": "2026-12-05 06:31"
+  "t": "2026-12-05 06:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 297
    }
   ],
-  "t": "2026-12-05 06:31"
+  "t": "2026-12-05 06:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-05",
@@ -13927,25 +13927,11 @@
    "not_in_zone": 69,
    "no_choch_struct": 2,
    "magnet_overshoot": 1,
-   "t": "2026-12-05 06:19",
+   "t": "2026-12-05 06:34",
    "signals": 0,
    "universe": 466
   },
   "feed": [
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "MANTRAUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.001759 rr 6.11 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "HUMAUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0053135 rr 3.99 (with 4H trend)"
-   },
    {
     "t": "2026-12-05 05:34",
     "kind": "CROSS",
@@ -14211,6 +14197,20 @@
     "sym": "SOMIUSDT",
     "dir": "LONG",
     "text": "IN ZONE 0.1061 | px 0.1132"
+   },
+   {
+    "t": "2026-12-05 06:34",
+    "kind": "RADAR",
+    "sym": "PONSUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.0789 | px 0.0762"
+   },
+   {
+    "t": "2026-12-05 06:34",
+    "kind": "RADAR",
+    "sym": "AIOTUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.07291 | px 0.07749"
    }
   ],
   "radar_state": {
@@ -14936,8 +14936,8 @@
    },
    "PONSUSDT": {
     "key": "LONG:0.0789",
-    "stage": "IN_ZONE",
-    "ts": 1796429966.5781438
+    "stage": "APPROACHING",
+    "ts": 1796432666.8530886
    },
    "BABYUSDT": {
     "key": "SHORT:0.01025",
@@ -15211,8 +15211,8 @@
    },
    "AIOTUSDT": {
     "key": "LONG:0.07291",
-    "stage": "REJECTING",
-    "ts": 1796431760.0610347
+    "stage": "IN_ZONE",
+    "ts": 1796432666.8530886
    },
    "METUSDT": {
     "key": "LONG:0.2592",
@@ -22918,7 +22918,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-05 06:31"
+  "t": "2026-12-05 06:34"
  },
- "updated": "2026-12-05 06:31:20.210274+05:30"
+ "updated": "2026-12-05 06:34:28.399724+05:30"
 }
