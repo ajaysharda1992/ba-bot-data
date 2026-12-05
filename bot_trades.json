@@ -4389,7 +4389,7 @@
     "f240": 45.64546473795812
    }
   ],
-  "t": "2026-12-05 07:01"
+  "t": "2026-12-05 07:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 293
    }
   ],
-  "t": "2026-12-05 07:01"
+  "t": "2026-12-05 07:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-05",
@@ -13924,29 +13924,14 @@
    "evaluated": 466,
    "magnet_no_sweep": 361,
    "stale_bos": 33,
-   "not_in_zone": 68,
-   "no_choch_fresh": 1,
+   "not_in_zone": 69,
    "no_choch_struct": 2,
    "magnet_overshoot": 1,
-   "t": "2026-12-05 06:49",
+   "t": "2026-12-05 07:04",
    "signals": 0,
    "universe": 466
   },
   "feed": [
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "BLURUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0035445 rr 4.49 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "RADAR",
-    "sym": "USDCUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 1.00021 | px 1.00081"
-   },
    {
     "t": "2026-12-05 05:34",
     "kind": "CROSS",
@@ -14212,6 +14197,20 @@
     "sym": "ZESTUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.092495 rr 3.84 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-05 07:04",
+    "kind": "CROSS",
+    "sym": "PIEVERSEUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 2.7664 rr 2.36 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-05 07:04",
+    "kind": "RADAR",
+    "sym": "PONSUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.0789 | px 0.0756"
    }
   ],
   "radar_state": {
@@ -14937,8 +14936,8 @@
    },
    "PONSUSDT": {
     "key": "LONG:0.0789",
-    "stage": "IN_ZONE",
-    "ts": 1796433571.7500446
+    "stage": "APPROACHING",
+    "ts": 1796434460.1081398
    },
    "BABYUSDT": {
     "key": "SHORT:0.01025",
@@ -16786,8 +16785,8 @@
     "ts": 1796411964.7538407
    },
    "PIEVERSEUSDT": {
-    "key": "PIEVERSEUSDT|SHORT|1796388299999",
-    "ts": 1796388580.4130266
+    "key": "PIEVERSEUSDT|SHORT|1796431499999",
+    "ts": 1796434460.1081398
    },
    "CYBERUSDT": {
     "key": "CYBERUSDT|SHORT|1796401799999",
@@ -22919,7 +22918,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-05 07:01"
+  "t": "2026-12-05 07:04"
  },
- "updated": "2026-12-05 07:01:33.361677+05:30"
+ "updated": "2026-12-05 07:04:21.653096+05:30"
 }
