@@ -4389,7 +4389,7 @@
     "f240": 54.13390489479476
    }
   ],
-  "t": "2026-12-06 02:31"
+  "t": "2026-12-06 02:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 272
    }
   ],
-  "t": "2026-12-06 02:31"
+  "t": "2026-12-06 02:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-06",
@@ -13925,56 +13925,14 @@
    "magnet_no_sweep": 253,
    "stale_bos": 154,
    "not_in_zone": 80,
-   "no_choch_fresh": 6,
    "no_4h_structure": 7,
+   "no_choch_fresh": 6,
    "no_choch_struct": 3,
-   "t": "2026-12-06 02:19",
+   "t": "2026-12-06 02:34",
    "signals": 1,
    "universe": 504
   },
   "feed": [
-   {
-    "t": "2026-12-06 01:34",
-    "kind": "CROSS",
-    "sym": "SUNUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0125685 rr 1.97 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-06 01:34",
-    "kind": "CROSS",
-    "sym": "FLUIDUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.0265 rr 1.57 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-06 01:49",
-    "kind": "CROSS",
-    "sym": "RENDERUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.998 rr 1.69 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-06 01:49",
-    "kind": "RADAR",
-    "sym": "NATGASUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 3.459 | px 3.551"
-   },
-   {
-    "t": "2026-12-06 01:49",
-    "kind": "CROSS",
-    "sym": "ONEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.00077565 rr 1.5 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-06 01:49",
-    "kind": "CROSS",
-    "sym": "BANKUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.01008 rr 1.62 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-06 01:49",
     "kind": "RADAR",
@@ -14212,6 +14170,48 @@
     "sym": "RONINUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.026165 rr 2.34 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-06 02:34",
+    "kind": "CROSS",
+    "sym": "RIVERUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.51905 rr 3.81 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-06 02:34",
+    "kind": "CROSS",
+    "sym": "BIGTIMEUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.004008 rr 4.5 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-06 02:34",
+    "kind": "RADAR",
+    "sym": "USELESSUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.06264 | px 0.07311"
+   },
+   {
+    "t": "2026-12-06 02:34",
+    "kind": "CROSS",
+    "sym": "MUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.45405 rr 4.0 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-06 02:34",
+    "kind": "CROSS",
+    "sym": "AIGENSYNUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.009835 rr 1.51 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-06 02:34",
+    "kind": "CROSS",
+    "sym": "LQTYUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.1036 rr 1.51 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -14388,7 +14388,7 @@
    "USELESSUSDT": {
     "key": "LONG:0.06264",
     "stage": "IN_ZONE",
-    "ts": 1796483085.647187
+    "ts": 1796504687.997636
    },
    "SXTUSDT": {
     "key": "LONG:0.007309",
@@ -17530,8 +17530,8 @@
     "ts": 1796466863.82173
    },
    "RIVERUSDT": {
-    "key": "RIVERUSDT|SHORT|1796466599999",
-    "ts": 1796466863.82173
+    "key": "RIVERUSDT|SHORT|1796504399999",
+    "ts": 1796504687.997636
    },
    "ZESTUSDT": {
     "key": "ZESTUSDT|SHORT|1796495399999",
@@ -17678,8 +17678,8 @@
     "ts": 1796469576.4983604
    },
    "MUSDT": {
-    "key": "MUSDT|SHORT|1796485499999",
-    "ts": 1796485770.9154558
+    "key": "MUSDT|LONG|1796504399999",
+    "ts": 1796504687.997636
    },
    "ONEUSDT": {
     "key": "ONEUSDT|LONG|1796501699999",
@@ -18026,8 +18026,8 @@
     "ts": 1796492069.8106978
    },
    "AIGENSYNUSDT": {
-    "key": "AIGENSYNUSDT|LONG|1796492699999",
-    "ts": 1796492968.976696
+    "key": "AIGENSYNUSDT|LONG|1796504399999",
+    "ts": 1796504687.997636
    },
    "COAIUSDT": {
     "key": "COAIUSDT|LONG|1796502599999",
@@ -18362,8 +18362,8 @@
     "ts": 1796441674.6832302
    },
    "BIGTIMEUSDT": {
-    "key": "BIGTIMEUSDT|SHORT|1796463899999",
-    "ts": 1796469576.4983604
+    "key": "BIGTIMEUSDT|LONG|1796504399999",
+    "ts": 1796504687.997636
    },
    "LSKUSDT": {
     "key": "LSKUSDT|LONG|1796491799999",
@@ -18538,8 +18538,8 @@
     "ts": 1796469576.4983604
    },
    "LQTYUSDT": {
-    "key": "LQTYUSDT|SHORT|1796462999999",
-    "ts": 1796463279.0241039
+    "key": "LQTYUSDT|LONG|1796504399999",
+    "ts": 1796504687.997636
    },
    "XNYUSDT": {
     "key": "XNYUSDT|SHORT|1796486399999",
@@ -18769,24 +18769,6 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "XAUUSDT": {
-    "state": "BULLISH",
-    "pdh": 3814.83,
-    "pdl": 3637.28,
-    "dsh": 3814.83,
-    "dsl": 3637.28,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "EVAAUSDT": {
-    "state": "BEARISH",
-    "pdh": 15.1867,
-    "pdl": 0.403,
-    "dsh": 19.0699,
-    "dsl": 0.403,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
    "BNBUSDT": {
     "state": "BEARISH",
     "pdh": 527.06,
@@ -18805,6 +18787,15 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
+   "EVAAUSDT": {
+    "state": "BEARISH",
+    "pdh": 15.1867,
+    "pdl": 0.403,
+    "dsh": 19.0699,
+    "dsl": 0.403,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
    "NEARUSDT": {
     "state": "BULLISH",
     "pdh": 3.532,
@@ -18814,57 +18805,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "XAGUSDT": {
+   "XAUUSDT": {
     "state": "BULLISH",
-    "pdh": 46.74,
-    "pdl": 43.21,
-    "dsh": 46.93,
-    "dsl": 43.21,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "1000PEPEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.00338,
-    "pdl": 0.002502,
-    "dsh": 0.00338,
-    "dsl": 0.002502,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BTWUSDT": {
-    "state": "BULLISH",
-    "pdh": 3.8806,
-    "pdl": 2.1853,
-    "dsh": 3.8806,
-    "dsl": 2.1504,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SUIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.6646,
-    "pdl": 0.4953,
-    "dsh": 0.6646,
-    "dsl": 0.4953,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ADAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.143,
-    "pdl": 0.1101,
-    "dsh": 0.143,
-    "dsl": 0.1101,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ENAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.10384,
-    "pdl": 0.07733,
-    "dsh": 0.10384,
-    "dsl": 0.07733,
+    "pdh": 3814.83,
+    "pdl": 3637.28,
+    "dsh": 3814.83,
+    "dsl": 3637.28,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -18877,6 +18823,51 @@
     "swept_pdh": true,
     "swept_pdl": false
    },
+   "1000PEPEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.00338,
+    "pdl": 0.002502,
+    "dsh": 0.00338,
+    "dsl": 0.002502,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ADAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.143,
+    "pdl": 0.1101,
+    "dsh": 0.143,
+    "dsl": 0.1101,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SUIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.6646,
+    "pdl": 0.4953,
+    "dsh": 0.6646,
+    "dsl": 0.4953,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BTWUSDT": {
+    "state": "BULLISH",
+    "pdh": 3.8806,
+    "pdl": 2.1853,
+    "dsh": 3.8806,
+    "dsl": 2.1504,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ENAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.10384,
+    "pdl": 0.07733,
+    "dsh": 0.10384,
+    "dsl": 0.07733,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
    "LINKUSDT": {
     "state": "BEARISH",
     "pdh": 8.738,
@@ -18886,57 +18877,21 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
+   "CKBUSDT": {
+    "state": "BULLISH",
+    "pdh": 0.0010557,
+    "pdl": 0.0008465,
+    "dsh": 0.0010557,
+    "dsl": 0.0007781,
+    "swept_pdh": true,
+    "swept_pdl": false
+   },
    "UNIUSDT": {
     "state": "BEARISH",
     "pdh": 4.602,
     "pdl": 3.37,
     "dsh": 4.602,
     "dsl": 3.37,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "WLDUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2386,
-    "pdl": 0.1691,
-    "dsh": 0.2386,
-    "dsl": 0.1691,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "UAIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02765,
-    "pdl": 0.01626,
-    "dsh": 0.02765,
-    "dsl": 0.01626,
-    "swept_pdh": true,
-    "swept_pdl": false
-   },
-   "TAOUSDT": {
-    "state": "BEARISH",
-    "pdh": 178.29,
-    "pdl": 130.73,
-    "dsh": 178.29,
-    "dsl": 130.73,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CLUSDT": {
-    "state": "BULLISH",
-    "pdh": 84.68,
-    "pdl": 81.76,
-    "dsh": 88.19,
-    "dsl": 81.76,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "LTCUSDT": {
-    "state": "BEARISH",
-    "pdh": 40.59,
-    "pdl": 31.01,
-    "dsh": 40.59,
-    "dsl": 31.01,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -18949,32 +18904,50 @@
     "swept_pdh": true,
     "swept_pdl": false
    },
-   "AVAXUSDT": {
+   "UAIUSDT": {
     "state": "BEARISH",
-    "pdh": 6.335,
-    "pdl": 4.981,
-    "dsh": 6.457,
-    "dsl": 4.981,
+    "pdh": 0.02765,
+    "pdl": 0.01626,
+    "dsh": 0.02765,
+    "dsl": 0.01626,
+    "swept_pdh": true,
+    "swept_pdl": false
+   },
+   "WLDUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.2386,
+    "pdl": 0.1691,
+    "dsh": 0.2386,
+    "dsl": 0.1691,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "AAVEUSDT": {
-    "state": "BEARISH",
-    "pdh": 93.97,
-    "pdl": 71.02,
-    "dsh": 96.14,
-    "dsl": 71.02,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "FIGHTUSDT": {
+   "XAGUSDT": {
     "state": "BULLISH",
-    "pdh": 0.023288,
-    "pdl": 0.01773,
-    "dsh": 0.028898,
-    "dsl": 0.01773,
-    "swept_pdh": true,
-    "swept_pdl": true
+    "pdh": 46.74,
+    "pdl": 43.21,
+    "dsh": 46.93,
+    "dsl": 43.21,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "TAOUSDT": {
+    "state": "BEARISH",
+    "pdh": 178.29,
+    "pdl": 130.73,
+    "dsh": 178.29,
+    "dsl": 130.73,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "LTCUSDT": {
+    "state": "BEARISH",
+    "pdh": 40.59,
+    "pdl": 31.01,
+    "dsh": 40.59,
+    "dsl": 31.01,
+    "swept_pdh": false,
+    "swept_pdl": false
    },
    "TRUMPUSDT": {
     "state": "BEARISH",
@@ -18985,39 +18958,21 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "INJUSDT": {
-    "state": "BEARISH",
-    "pdh": 6.375,
-    "pdl": 4.764,
-    "dsh": 6.375,
-    "dsl": 4.764,
-    "swept_pdh": false,
+   "FIGHTUSDT": {
+    "state": "BULLISH",
+    "pdh": 0.023288,
+    "pdl": 0.01773,
+    "dsh": 0.028898,
+    "dsl": 0.01773,
+    "swept_pdh": true,
     "swept_pdl": true
    },
-   "FILUSDT": {
+   "AVAXUSDT": {
     "state": "BEARISH",
-    "pdh": 0.509,
-    "pdl": 0.3588,
-    "dsh": 0.5248,
-    "dsl": 0.3588,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BZUSDT": {
-    "state": "BULLISH",
-    "pdh": 93.26,
-    "pdl": 90.08,
-    "dsh": 96.66,
-    "dsl": 90.08,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BLESSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.016686,
-    "pdl": 0.009699,
-    "dsh": 0.020746,
-    "dsl": 0.009699,
+    "pdh": 6.335,
+    "pdl": 4.981,
+    "dsh": 6.457,
+    "dsl": 4.981,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19029,6 +18984,24 @@
     "dsl": 0.0003145,
     "swept_pdh": true,
     "swept_pdl": false
+   },
+   "AAVEUSDT": {
+    "state": "BEARISH",
+    "pdh": 93.97,
+    "pdl": 71.02,
+    "dsh": 96.14,
+    "dsl": 71.02,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "INJUSDT": {
+    "state": "BEARISH",
+    "pdh": 6.375,
+    "pdl": 4.764,
+    "dsh": 6.375,
+    "dsl": 4.764,
+    "swept_pdh": false,
+    "swept_pdl": true
    },
    "PUMPUSDT": {
     "state": "BEARISH",
@@ -19048,14 +19021,32 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "ARBUSDT": {
+   "XPLUSDT": {
     "state": "BEARISH",
-    "pdh": 0.12432,
-    "pdl": 0.097,
-    "dsh": 0.12432,
-    "dsl": 0.097,
+    "pdh": 0.04696,
+    "pdl": 0.02295,
+    "dsh": 0.04915,
+    "dsl": 0.02295,
     "swept_pdh": false,
-    "swept_pdl": true
+    "swept_pdl": false
+   },
+   "OUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.689,
+    "pdl": 0.545,
+    "dsh": 0.689,
+    "dsl": 0.4834,
+    "swept_pdh": true,
+    "swept_pdl": false
+   },
+   "FILUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.509,
+    "pdl": 0.3588,
+    "dsh": 0.5248,
+    "dsl": 0.3588,
+    "swept_pdh": false,
+    "swept_pdl": false
    },
    "XLMUSDT": {
     "state": "BEARISH",
@@ -19066,12 +19057,48 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
+   "ARBUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.12432,
+    "pdl": 0.097,
+    "dsh": 0.12432,
+    "dsl": 0.097,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
    "BULLAUSDT": {
     "state": "BULLISH",
     "pdh": 0.10388,
     "pdl": 0.04753,
     "dsh": 0.10388,
     "dsl": 0.04753,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "LITUSDT": {
+    "state": "BEARISH",
+    "pdh": 2.5451,
+    "pdl": 1.75,
+    "dsh": 2.5451,
+    "dsl": 1.75,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "XMRUSDT": {
+    "state": "BEARISH",
+    "pdh": 363.44,
+    "pdl": 260.22,
+    "dsh": 363.44,
+    "dsl": 260.22,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "TRXUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.28545,
+    "pdl": 0.26054,
+    "dsh": 0.29184,
+    "dsl": 0.26054,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -19084,66 +19111,21 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "XPLUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.04696,
-    "pdl": 0.02295,
-    "dsh": 0.04915,
-    "dsl": 0.02295,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "LITUSDT": {
-    "state": "BEARISH",
-    "pdh": 2.5451,
-    "pdl": 1.75,
-    "dsh": 2.5451,
-    "dsl": 1.75,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "RIVERUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.9452,
-    "pdl": 0.4782,
-    "dsh": 0.9452,
-    "dsl": 0.4782,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "OUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.689,
-    "pdl": 0.545,
-    "dsh": 0.689,
-    "dsl": 0.4834,
-    "swept_pdh": true,
-    "swept_pdl": false
-   },
-   "XMRUSDT": {
-    "state": "BEARISH",
-    "pdh": 363.44,
-    "pdl": 260.22,
-    "dsh": 363.44,
-    "dsl": 260.22,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "PAXGUSDT": {
+   "CLUSDT": {
     "state": "BULLISH",
-    "pdh": 3780.0,
-    "pdl": 3613.23,
-    "dsh": 3780.0,
-    "dsl": 3613.23,
+    "pdh": 84.68,
+    "pdl": 81.76,
+    "dsh": 88.19,
+    "dsl": 81.76,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "TRXUSDT": {
+   "COMPUSDT": {
     "state": "BEARISH",
-    "pdh": 0.28545,
-    "pdl": 0.26054,
-    "dsh": 0.29184,
-    "dsl": 0.26054,
+    "pdh": 17.83,
+    "pdl": 14.44,
+    "dsh": 17.83,
+    "dsl": 14.44,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -19165,14 +19147,14 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "BIGTIMEUSDT": {
+   "RIVERUSDT": {
     "state": "BEARISH",
-    "pdh": 0.005544,
-    "pdl": 0.003846,
-    "dsh": 0.005544,
-    "dsl": 0.00381,
+    "pdh": 0.9452,
+    "pdl": 0.4782,
+    "dsh": 0.9452,
+    "dsl": 0.4782,
     "swept_pdh": false,
-    "swept_pdl": false
+    "swept_pdl": true
    },
    "ASTERUSDT": {
     "state": "BEARISH",
@@ -19183,22 +19165,22 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "COMPUSDT": {
-    "state": "BEARISH",
-    "pdh": 17.83,
-    "pdl": 14.44,
-    "dsh": 17.83,
-    "dsl": 14.44,
+   "PAXGUSDT": {
+    "state": "BULLISH",
+    "pdh": 3780.0,
+    "pdl": 3613.23,
+    "dsh": 3780.0,
+    "dsl": 3613.23,
     "swept_pdh": false,
-    "swept_pdl": true
+    "swept_pdl": false
    },
-   "1000SHIBUSDT": {
+   "VVVUSDT": {
     "state": "BEARISH",
-    "pdh": 0.003553,
-    "pdl": 0.002701,
-    "dsh": 0.003553,
-    "dsl": 0.002701,
-    "swept_pdh": false,
+    "pdh": 23.546,
+    "pdl": 20.422,
+    "dsh": 30.65,
+    "dsl": 20.333,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "HBARUSDT": {
@@ -19210,12 +19192,21 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "IDOLUSDT": {
+   "1000SHIBUSDT": {
     "state": "BEARISH",
-    "pdh": 0.028281,
-    "pdl": 0.015446,
-    "dsh": 0.028281,
-    "dsl": 0.015446,
+    "pdh": 0.003553,
+    "pdl": 0.002701,
+    "dsh": 0.003553,
+    "dsl": 0.002701,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BZUSDT": {
+    "state": "BULLISH",
+    "pdh": 93.26,
+    "pdl": 90.08,
+    "dsh": 96.66,
+    "dsl": 90.08,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19237,22 +19228,22 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "VVVUSDT": {
+   "JCTUSDT": {
     "state": "BEARISH",
-    "pdh": 23.546,
-    "pdl": 20.422,
-    "dsh": 30.65,
-    "dsl": 20.333,
-    "swept_pdh": true,
-    "swept_pdl": false
+    "pdh": 0.001616,
+    "pdl": 0.000764,
+    "dsh": 0.001616,
+    "dsl": 0.000764,
+    "swept_pdh": false,
+    "swept_pdl": true
    },
-   "CKBUSDT": {
-    "state": "BULLISH",
-    "pdh": 0.0010557,
-    "pdl": 0.0008465,
-    "dsh": 0.0010557,
-    "dsl": 0.0007781,
-    "swept_pdh": true,
+   "BIGTIMEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.005544,
+    "pdl": 0.003846,
+    "dsh": 0.005544,
+    "dsl": 0.00381,
+    "swept_pdh": false,
     "swept_pdl": false
    },
    "FETUSDT": {
@@ -19273,33 +19264,6 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "ICPUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.887,
-    "pdl": 1.358,
-    "dsh": 1.979,
-    "dsl": 1.358,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "TIAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.3095,
-    "pdl": 0.2138,
-    "dsh": 0.3339,
-    "dsl": 0.2138,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MMTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1263,
-    "pdl": 0.089,
-    "dsh": 0.3267,
-    "dsl": 0.089,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
    "APTUSDT": {
     "state": "BEARISH",
     "pdh": 0.3842,
@@ -19309,14 +19273,14 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "JCTUSDT": {
+   "ICPUSDT": {
     "state": "BEARISH",
-    "pdh": 0.001616,
-    "pdl": 0.000764,
-    "dsh": 0.001616,
-    "dsl": 0.000764,
+    "pdh": 1.887,
+    "pdl": 1.358,
+    "dsh": 1.979,
+    "dsl": 1.358,
     "swept_pdh": false,
-    "swept_pdl": true
+    "swept_pdl": false
    },
    "ACTUSDT": {
     "state": "BEARISH",
@@ -19325,6 +19289,15 @@
     "dsh": 0.00856,
     "dsl": 0.006139,
     "swept_pdh": true,
+    "swept_pdl": false
+   },
+   "TIAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.3095,
+    "pdl": 0.2138,
+    "dsh": 0.3339,
+    "dsl": 0.2138,
+    "swept_pdh": false,
     "swept_pdl": false
    },
    "ETCUSDT": {
@@ -19345,12 +19318,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "CRVUSDT": {
+   "BLESSUSDT": {
     "state": "BEARISH",
-    "pdh": 0.1641,
-    "pdl": 0.1128,
-    "dsh": 0.1755,
-    "dsl": 0.1128,
+    "pdh": 0.016686,
+    "pdl": 0.009699,
+    "dsh": 0.020746,
+    "dsl": 0.009699,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19363,6 +19336,15 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
+   "CRVUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1641,
+    "pdl": 0.1128,
+    "dsh": 0.1755,
+    "dsl": 0.1128,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
    "1000BONKUSDT": {
     "state": "BEARISH",
     "pdh": 0.002094,
@@ -19372,21 +19354,21 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "AKEUSDT": {
+   "EULUSDT": {
     "state": "BEARISH",
-    "pdh": 0.000801,
-    "pdl": 0.000392,
-    "dsh": 0.00537,
-    "dsl": 0.000392,
-    "swept_pdh": false,
+    "pdh": 0.8054,
+    "pdl": 0.6123,
+    "dsh": 1.298,
+    "dsl": 0.6123,
+    "swept_pdh": true,
     "swept_pdl": false
    },
-   "ETHFIUSDT": {
+   "GRAMUSDT": {
     "state": "BEARISH",
-    "pdh": 0.4431,
-    "pdl": 0.3252,
-    "dsh": 0.4769,
-    "dsl": 0.3252,
+    "pdh": 0.867,
+    "pdl": 0.62,
+    "dsh": 0.867,
+    "dsl": 0.62,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19399,39 +19381,39 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "EULUSDT": {
+   "ETHFIUSDT": {
     "state": "BEARISH",
-    "pdh": 0.8054,
-    "pdl": 0.6123,
-    "dsh": 1.298,
-    "dsl": 0.6123,
-    "swept_pdh": true,
-    "swept_pdl": false
-   },
-   "STABLEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0325,
-    "pdl": 0.01888,
-    "dsh": 0.0325,
-    "dsl": 0.01888,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "GRAMUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.867,
-    "pdl": 0.62,
-    "dsh": 0.867,
-    "dsl": 0.62,
+    "pdh": 0.4431,
+    "pdl": 0.3252,
+    "dsh": 0.4769,
+    "dsl": 0.3252,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "PIEVERSEUSDT": {
+   "AKEUSDT": {
     "state": "BEARISH",
-    "pdh": 2.9426,
-    "pdl": 2.4403,
-    "dsh": 4.4354,
-    "dsl": 2.4403,
+    "pdh": 0.000801,
+    "pdl": 0.000392,
+    "dsh": 0.00537,
+    "dsl": 0.000392,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "IDOLUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.028281,
+    "pdl": 0.015446,
+    "dsh": 0.028281,
+    "dsl": 0.015446,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MMTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1263,
+    "pdl": 0.089,
+    "dsh": 0.3267,
+    "dsl": 0.089,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19453,14 +19435,23 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "MARSCOINUSDT": {
+   "PIEVERSEUSDT": {
     "state": "BEARISH",
-    "pdh": 0.03929,
-    "pdl": 0.0233,
-    "dsh": 0.04964,
-    "dsl": 0.0233,
-    "swept_pdh": false,
+    "pdh": 2.9426,
+    "pdl": 2.4403,
+    "dsh": 4.4354,
+    "dsl": 2.4403,
+    "swept_pdh": true,
     "swept_pdl": false
+   },
+   "STABLEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0325,
+    "pdl": 0.01888,
+    "dsh": 0.0325,
+    "dsl": 0.01888,
+    "swept_pdh": false,
+    "swept_pdl": true
    },
    "VANAUSDT": {
     "state": "BEARISH",
@@ -19471,75 +19462,12 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "PONSUSDT": {
+   "MARSCOINUSDT": {
     "state": "BEARISH",
-    "pdh": 0.1114,
-    "pdl": 0.0683,
-    "dsh": 0.1114,
-    "dsl": 0.0683,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MONUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0087,
-    "pdl": 0.00668,
-    "dsh": 0.01386,
-    "dsl": 0.00668,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "WIFUSDT": {
-    "state": "BULLISH",
-    "pdh": 0.1408,
-    "pdl": 0.1043,
-    "dsh": 0.1408,
-    "dsl": 0.1043,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "APEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0527,
-    "pdl": 0.0325,
-    "dsh": 0.0527,
-    "dsl": 0.0325,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "PARTIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0309,
-    "pdl": 0.02213,
-    "dsh": 0.0309,
-    "dsl": 0.02213,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "RENDERUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.248,
-    "pdl": 0.937,
-    "dsh": 1.248,
-    "dsl": 0.937,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "AEROUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.3728,
-    "pdl": 0.2874,
-    "dsh": 0.3728,
-    "dsl": 0.2874,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "LABUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0312,
-    "pdl": 0.01555,
-    "dsh": 0.0312,
-    "dsl": 0.01555,
+    "pdh": 0.03929,
+    "pdl": 0.0233,
+    "dsh": 0.04964,
+    "dsl": 0.0233,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19552,6 +19480,78 @@
     "swept_pdh": true,
     "swept_pdl": false
    },
+   "WIFUSDT": {
+    "state": "BULLISH",
+    "pdh": 0.1408,
+    "pdl": 0.1043,
+    "dsh": 0.1408,
+    "dsl": 0.1043,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "PONSUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1114,
+    "pdl": 0.0683,
+    "dsh": 0.1114,
+    "dsl": 0.0683,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "AEROUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.3728,
+    "pdl": 0.2874,
+    "dsh": 0.3728,
+    "dsl": 0.2874,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "RENDERUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.248,
+    "pdl": 0.937,
+    "dsh": 1.248,
+    "dsl": 0.937,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MONUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0087,
+    "pdl": 0.00668,
+    "dsh": 0.01386,
+    "dsl": 0.00668,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ZKUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.006344,
+    "pdl": 0.004269,
+    "dsh": 0.006631,
+    "dsl": 0.004269,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "APEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0527,
+    "pdl": 0.0325,
+    "dsh": 0.0527,
+    "dsl": 0.0325,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "LABUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0312,
+    "pdl": 0.01555,
+    "dsh": 0.0312,
+    "dsl": 0.01555,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
    "ATOMUSDT": {
     "state": "BEARISH",
     "pdh": 1.126,
@@ -19561,15 +19561,6 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "ZENUSDT": {
-    "state": "BEARISH",
-    "pdh": 3.983,
-    "pdl": 2.895,
-    "dsh": 3.983,
-    "dsl": 2.895,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
    "VIRTUALUSDT": {
     "state": "BEARISH",
     "pdh": 0.339,
@@ -19578,15 +19569,6 @@
     "dsl": 0.2404,
     "swept_pdh": false,
     "swept_pdl": true
-   },
-   "NATGASUSDT": {
-    "state": "BEARISH",
-    "pdh": 3.73,
-    "pdl": 3.518,
-    "dsh": 3.73,
-    "dsl": 3.459,
-    "swept_pdh": false,
-    "swept_pdl": false
    },
    "LDOUSDT": {
     "state": "BEARISH",
@@ -19604,24 +19586,6 @@
     "dsh": 0.12431,
     "dsl": 0.0787,
     "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "EIGENUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0913,
-    "pdl": 0.0629,
-    "dsh": 0.1075,
-    "dsl": 0.0629,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "POLUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.06931,
-    "pdl": 0.05689,
-    "dsh": 0.06931,
-    "dsl": 0.05689,
-    "swept_pdh": false,
     "swept_pdl": true
    },
    "SEIUSDT": {
@@ -19633,23 +19597,14 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "PORTALUSDT": {
+   "POLUSDT": {
     "state": "BEARISH",
-    "pdh": 0.01427,
-    "pdl": 0.00694,
-    "dsh": 0.05699,
-    "dsl": 0.00694,
+    "pdh": 0.06931,
+    "pdl": 0.05689,
+    "dsh": 0.06931,
+    "dsl": 0.05689,
     "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "AGTUSDT": {
-    "state": "BULLISH",
-    "pdh": 0.032,
-    "pdl": 0.01947,
-    "dsh": 0.032,
-    "dsl": 0.01947,
-    "swept_pdh": false,
-    "swept_pdl": false
+    "swept_pdl": true
    },
    "NIGHTUSDT": {
     "state": "BULLISH",
@@ -19660,30 +19615,30 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "SKYUSDT": {
+   "EIGENUSDT": {
     "state": "BEARISH",
-    "pdh": 0.0488,
-    "pdl": 0.03695,
-    "dsh": 0.0488,
-    "dsl": 0.03695,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MORPHOUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.6388,
-    "pdl": 1.3549,
-    "dsh": 1.6481,
-    "dsl": 1.3549,
+    "pdh": 0.0913,
+    "pdl": 0.0629,
+    "dsh": 0.1075,
+    "dsl": 0.0629,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "SANDUSDT": {
+   "ZENUSDT": {
     "state": "BEARISH",
-    "pdh": 0.03312,
-    "pdl": 0.02433,
-    "dsh": 0.03312,
-    "dsl": 0.02433,
+    "pdh": 3.983,
+    "pdl": 2.895,
+    "dsh": 3.983,
+    "dsl": 2.895,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "PORTALUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01427,
+    "pdl": 0.00694,
+    "dsh": 0.05699,
+    "dsl": 0.00694,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19696,6 +19651,24 @@
     "swept_pdh": true,
     "swept_pdl": false
    },
+   "PARTIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0309,
+    "pdl": 0.02213,
+    "dsh": 0.0309,
+    "dsl": 0.02213,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MORPHOUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.6388,
+    "pdl": 1.3549,
+    "dsh": 1.6481,
+    "dsl": 1.3549,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
    "GALAUSDT": {
     "state": "BEARISH",
     "pdh": 0.001354,
@@ -19704,6 +19677,24 @@
     "dsl": 0.001003,
     "swept_pdh": false,
     "swept_pdl": true
+   },
+   "SANDUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03312,
+    "pdl": 0.02433,
+    "dsh": 0.03312,
+    "dsl": 0.02433,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SKYUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0488,
+    "pdl": 0.03695,
+    "dsh": 0.0488,
+    "dsl": 0.03695,
+    "swept_pdh": false,
+    "swept_pdl": false
    },
    "ESPORTSUSDT": {
     "state": "BEARISH",
@@ -19714,23 +19705,14 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "JTOUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2122,
-    "pdl": 0.1437,
-    "dsh": 0.2122,
-    "dsl": 0.1437,
+   "AGTUSDT": {
+    "state": "BULLISH",
+    "pdh": 0.032,
+    "pdl": 0.01947,
+    "dsh": 0.032,
+    "dsl": 0.01947,
     "swept_pdh": false,
     "swept_pdl": false
-   },
-   "PROMUSDT": {
-    "state": "BEARISH",
-    "pdh": 4.05,
-    "pdl": 3.583,
-    "dsh": 7.097,
-    "dsl": 3.583,
-    "swept_pdh": true,
-    "swept_pdl": true
    },
    "PYTHUSDT": {
     "state": "BEARISH",
@@ -19738,6 +19720,15 @@
     "pdl": 0.03351,
     "dsh": 0.0469,
     "dsl": 0.03351,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "GRASSUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.32,
+    "pdl": 0.2226,
+    "dsh": 0.32,
+    "dsl": 0.2226,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19750,23 +19741,14 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "ORDIUSDT": {
+   "JTOUSDT": {
     "state": "BEARISH",
-    "pdh": 2.569,
-    "pdl": 1.891,
-    "dsh": 2.569,
-    "dsl": 1.891,
+    "pdh": 0.2122,
+    "pdl": 0.1437,
+    "dsh": 0.2122,
+    "dsl": 0.1437,
     "swept_pdh": false,
     "swept_pdl": false
-   },
-   "ARIAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.23138,
-    "pdl": 0.19701,
-    "dsh": 0.31145,
-    "dsl": 0.1803,
-    "swept_pdh": false,
-    "swept_pdl": true
    },
    "PENDLEUSDT": {
     "state": "BEARISH",
@@ -19777,30 +19759,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "GRASSUSDT": {
+   "ORDIUSDT": {
     "state": "BEARISH",
-    "pdh": 0.32,
-    "pdl": 0.2226,
-    "dsh": 0.32,
-    "dsl": 0.2226,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CAKEUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.4722,
-    "pdl": 1.1502,
-    "dsh": 1.4722,
-    "dsl": 1.1502,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ONEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0009954,
-    "pdl": 0.000709,
-    "dsh": 0.0009954,
-    "dsl": 0.000709,
+    "pdh": 2.569,
+    "pdl": 1.891,
+    "dsh": 2.569,
+    "dsl": 1.891,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19813,14 +19777,32 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "CCUSDT": {
+   "ARIAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.07378,
-    "pdl": 0.06261,
-    "dsh": 0.07378,
-    "dsl": 0.06261,
+    "pdh": 0.23138,
+    "pdl": 0.19701,
+    "dsh": 0.31145,
+    "dsl": 0.1803,
     "swept_pdh": false,
     "swept_pdl": true
+   },
+   "KAVAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02801,
+    "pdl": 0.02501,
+    "dsh": 0.0315,
+    "dsl": 0.02501,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "CAKEUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.4722,
+    "pdl": 1.1502,
+    "dsh": 1.4722,
+    "dsl": 1.1502,
+    "swept_pdh": false,
+    "swept_pdl": false
    },
    "STXUSDT": {
     "state": "BEARISH",
@@ -19831,24 +19813,6 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "VELVETUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.08963,
-    "pdl": 0.0397,
-    "dsh": 0.08963,
-    "dsl": 0.0397,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ZKUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.006344,
-    "pdl": 0.004269,
-    "dsh": 0.006631,
-    "dsl": 0.004269,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
    "LYNUSDT": {
     "state": "BEARISH",
     "pdh": 0.0177,
@@ -19858,21 +19822,21 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "HUSDT": {
+   "PROMUSDT": {
     "state": "BEARISH",
-    "pdh": 0.006,
-    "pdl": 0.003084,
-    "dsh": 0.006,
-    "dsl": 0.003084,
-    "swept_pdh": false,
-    "swept_pdl": false
+    "pdh": 4.05,
+    "pdl": 3.583,
+    "dsh": 7.097,
+    "dsl": 3.583,
+    "swept_pdh": true,
+    "swept_pdl": true
    },
-   "MYXUSDT": {
+   "KOMAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.04093,
-    "pdl": 0.01957,
-    "dsh": 0.04511,
-    "dsl": 0.01957,
+    "pdh": 0.011791,
+    "pdl": 0.00577,
+    "dsh": 0.012621,
+    "dsl": 0.00577,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -19885,32 +19849,14 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "BEATUSDT": {
+   "VELVETUSDT": {
     "state": "BEARISH",
-    "pdh": 0.05925,
-    "pdl": 0.033,
-    "dsh": 0.05925,
-    "dsl": 0.033,
+    "pdh": 0.08963,
+    "pdl": 0.0397,
+    "dsh": 0.08963,
+    "dsl": 0.0397,
     "swept_pdh": false,
     "swept_pdl": false
-   },
-   "KAVAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02801,
-    "pdl": 0.02501,
-    "dsh": 0.0315,
-    "dsl": 0.02501,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "CHIPUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02634,
-    "pdl": 0.01812,
-    "dsh": 0.02634,
-    "dsl": 0.01812,
-    "swept_pdh": false,
-    "swept_pdl": true
    },
    "BANKUSDT": {
     "state": "BEARISH",
@@ -19921,23 +19867,32 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "GIGGLEUSDT": {
+   "MYXUSDT": {
     "state": "BEARISH",
-    "pdh": 19.91,
-    "pdl": 13.77,
-    "dsh": 21.23,
-    "dsl": 13.77,
+    "pdh": 0.04093,
+    "pdl": 0.01957,
+    "dsh": 0.04511,
+    "dsl": 0.01957,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "1000FLOKIUSDT": {
+   "ARXUSDT": {
     "state": "BEARISH",
-    "pdh": 0.01558,
-    "pdl": 0.01216,
-    "dsh": 0.01611,
-    "dsl": 0.01216,
-    "swept_pdh": false,
+    "pdh": 0.1648,
+    "pdl": 0.1305,
+    "dsh": 0.1648,
+    "dsl": 0.1305,
+    "swept_pdh": true,
     "swept_pdl": false
+   },
+   "CHIPUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02634,
+    "pdl": 0.01812,
+    "dsh": 0.02634,
+    "dsl": 0.01812,
+    "swept_pdh": false,
+    "swept_pdl": true
    },
    "CTUSDT": {
     "state": "BULLISH",
@@ -19948,13 +19903,22 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "COPPERUSDT": {
+   "BEATUSDT": {
     "state": "BEARISH",
-    "pdh": 5.709,
-    "pdl": 5.502,
-    "dsh": 5.778,
-    "dsl": 5.502,
-    "swept_pdh": true,
+    "pdh": 0.05925,
+    "pdl": 0.033,
+    "dsh": 0.05925,
+    "dsl": 0.033,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "POWERUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05865,
+    "pdl": 0.03444,
+    "dsh": 0.05865,
+    "dsl": 0.03444,
+    "swept_pdh": false,
     "swept_pdl": false
    },
    "INXUSDT": {
@@ -19966,12 +19930,30 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "FOGOUSDT": {
+   "1000FLOKIUSDT": {
     "state": "BEARISH",
-    "pdh": 0.001583,
-    "pdl": 0.00101,
-    "dsh": 0.001711,
-    "dsl": 0.00101,
+    "pdh": 0.01558,
+    "pdl": 0.01216,
+    "dsh": 0.01611,
+    "dsl": 0.01216,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "GIGGLEUSDT": {
+    "state": "BEARISH",
+    "pdh": 19.91,
+    "pdl": 13.77,
+    "dsh": 21.23,
+    "dsl": 13.77,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "JSTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.15219,
+    "pdl": 0.13546,
+    "dsh": 0.15743,
+    "dsl": 0.13546,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -19993,21 +19975,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "VETUSDT": {
+   "ONEUSDT": {
     "state": "BEARISH",
-    "pdh": 0.004482,
-    "pdl": 0.003397,
-    "dsh": 0.004482,
-    "dsl": 0.003397,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "KOMAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.011791,
-    "pdl": 0.00577,
-    "dsh": 0.012621,
-    "dsl": 0.00577,
+    "pdh": 0.0009954,
+    "pdl": 0.000709,
+    "dsh": 0.0009954,
+    "dsl": 0.000709,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -20020,57 +19993,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "JSTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.15219,
-    "pdl": 0.13546,
-    "dsh": 0.15743,
-    "dsl": 0.13546,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "KITEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.10959,
-    "pdl": 0.09071,
-    "dsh": 0.10959,
-    "dsl": 0.09071,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
    "SWARMSUSDT": {
     "state": "BEARISH",
     "pdh": 0.007664,
     "pdl": 0.004576,
     "dsh": 0.007664,
     "dsl": 0.004576,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SAHARAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.004862,
-    "pdl": 0.003048,
-    "dsh": 0.004862,
-    "dsl": 0.003048,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CHZUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.00847,
-    "pdl": 0.00604,
-    "dsh": 0.00847,
-    "dsl": 0.00604,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "QUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02552,
-    "pdl": 0.0179,
-    "dsh": 0.02552,
-    "dsl": 0.0179,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -20083,41 +20011,32 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "KASUSDT": {
+   "VETUSDT": {
     "state": "BEARISH",
-    "pdh": 0.02505,
-    "pdl": 0.0199,
-    "dsh": 0.02577,
-    "dsl": 0.0199,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "DODOXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.042629,
-    "pdl": 0.035701,
-    "dsh": 0.042629,
-    "dsl": 0.035701,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "MANTRAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.001949,
-    "pdl": 0.00144,
-    "dsh": 0.00263,
-    "dsl": 0.00144,
+    "pdh": 0.004482,
+    "pdl": 0.003397,
+    "dsh": 0.004482,
+    "dsl": 0.003397,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "RUNEUSDT": {
+   "CHZUSDT": {
     "state": "BEARISH",
-    "pdh": 0.5321,
-    "pdl": 0.3795,
-    "dsh": 0.5321,
-    "dsl": 0.3795,
+    "pdh": 0.00847,
+    "pdl": 0.00604,
+    "dsh": 0.00847,
+    "dsl": 0.00604,
     "swept_pdh": false,
     "swept_pdl": false
+   },
+   "KITEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.10959,
+    "pdl": 0.09071,
+    "dsh": 0.10959,
+    "dsl": 0.09071,
+    "swept_pdh": false,
+    "swept_pdl": true
    },
    "ZAMAUSDT": {
     "state": "BEARISH",
@@ -20125,6 +20044,24 @@
     "pdl": 0.04164,
     "dsh": 0.05451,
     "dsl": 0.04164,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "CCUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.07378,
+    "pdl": 0.06261,
+    "dsh": 0.07378,
+    "dsl": 0.06261,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "KASUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02505,
+    "pdl": 0.0199,
+    "dsh": 0.02577,
+    "dsl": 0.0199,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -20137,6 +20074,33 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
+   "FOGOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.001583,
+    "pdl": 0.00101,
+    "dsh": 0.001711,
+    "dsl": 0.00101,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "HUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.006,
+    "pdl": 0.003084,
+    "dsh": 0.006,
+    "dsl": 0.003084,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MERLUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02704,
+    "pdl": 0.02312,
+    "dsh": 0.02704,
+    "dsl": 0.02312,
+    "swept_pdh": true,
+    "swept_pdl": true
+   },
    "ELSAUSDT": {
     "state": "BEARISH",
     "pdh": 0.08865,
@@ -20146,39 +20110,12 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "KAITOUSDT": {
+   "QUSDT": {
     "state": "BEARISH",
-    "pdh": 0.1522,
-    "pdl": 0.1048,
-    "dsh": 0.1522,
-    "dsl": 0.1048,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "1000LUNCUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.04112,
-    "pdl": 0.03329,
-    "dsh": 0.04112,
-    "dsl": 0.03329,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "TRBUSDT": {
-    "state": "BEARISH",
-    "pdh": 12.719,
-    "pdl": 9.98,
-    "dsh": 12.719,
-    "dsl": 9.98,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "DEXEUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.084,
-    "pdl": 0.764,
-    "dsh": 1.084,
-    "dsl": 0.764,
+    "pdh": 0.02552,
+    "pdl": 0.0179,
+    "dsh": 0.02552,
+    "dsl": 0.0179,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -20191,291 +20128,12 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "SENTUSDT": {
-    "state": "BULLISH",
-    "pdh": 0.02503,
-    "pdl": 0.02,
-    "dsh": 0.02503,
-    "dsl": 0.02,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "CFGUSDT": {
+   "NATGASUSDT": {
     "state": "BEARISH",
-    "pdh": 0.04713,
-    "pdl": 0.03373,
-    "dsh": 0.04713,
-    "dsl": 0.03373,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "WUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.008983,
-    "pdl": 0.006269,
-    "dsh": 0.008983,
-    "dsl": 0.006269,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "DYDXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.06964,
-    "pdl": 0.04776,
-    "dsh": 0.06964,
-    "dsl": 0.04776,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SIRENUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02547,
-    "pdl": 0.01615,
-    "dsh": 0.02547,
-    "dsl": 0.01615,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "LSKUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.12795,
-    "pdl": 0.09575,
-    "dsh": 0.12795,
-    "dsl": 0.09575,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "PLUMEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01012,
-    "pdl": 0.00751,
-    "dsh": 0.01012,
-    "dsl": 0.00751,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SUSHIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1538,
-    "pdl": 0.1019,
-    "dsh": 0.1538,
-    "dsl": 0.1019,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "USDCUSDT": {
-    "state": "BULLISH",
-    "pdh": 1.0013,
-    "pdl": 1.000288,
-    "dsh": 1.0013,
-    "dsl": 1.000288,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "SOPHUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.00082,
-    "pdl": 0.000525,
-    "dsh": 0.00082,
-    "dsl": 0.000525,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "TAGUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0006359,
-    "pdl": 0.0003835,
-    "dsh": 0.0006359,
-    "dsl": 0.0003835,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "HUMAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.005956,
-    "pdl": 0.004421,
-    "dsh": 0.005956,
-    "dsl": 0.004421,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MEGAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.04036,
-    "pdl": 0.03167,
-    "dsh": 0.04036,
-    "dsl": 0.03167,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SYNUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.09837,
-    "pdl": 0.05074,
-    "dsh": 0.09837,
-    "dsl": 0.05074,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "PIPPINUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01238,
-    "pdl": 0.00841,
-    "dsh": 0.01238,
-    "dsl": 0.00841,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ACEUSDT": {
-    "state": "BULLISH",
-    "pdh": 0.07817,
-    "pdl": 0.05948,
-    "dsh": 0.10413,
-    "dsl": 0.05948,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CYBERUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1912,
-    "pdl": 0.1483,
-    "dsh": 0.1912,
-    "dsl": 0.1483,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SPXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2723,
-    "pdl": 0.1944,
-    "dsh": 0.2723,
-    "dsl": 0.1944,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MOVEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.004725,
-    "pdl": 0.003504,
-    "dsh": 0.004725,
-    "dsl": 0.003504,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "HANAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.014,
-    "pdl": 0.00881,
-    "dsh": 0.014,
-    "dsl": 0.00881,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "RAVEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1134,
-    "pdl": 0.0642,
-    "dsh": 0.1134,
-    "dsl": 0.0642,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "FHEUSDT": {
-    "state": "BULLISH",
-    "pdh": 0.02182,
-    "pdl": 0.01362,
-    "dsh": 0.02182,
-    "dsl": 0.01362,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BEAMXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.003444,
-    "pdl": 0.002988,
-    "dsh": 0.003444,
-    "dsl": 0.002988,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "METUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1626,
-    "pdl": 0.1198,
-    "dsh": 0.1626,
-    "dsl": 0.1198,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "NEIROUSDT": {
-    "state": "BEARISH",
-    "pdh": 4.868e-05,
-    "pdl": 3.277e-05,
-    "dsh": 4.868e-05,
-    "dsl": 3.277e-05,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "AIOTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.10191,
-    "pdl": 0.07418,
-    "dsh": 0.10191,
-    "dsl": 0.07291,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "SAGAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0134,
-    "pdl": 0.00926,
-    "dsh": 0.01408,
-    "dsl": 0.00926,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BLURUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.003886,
-    "pdl": 0.002878,
-    "dsh": 0.011533,
-    "dsl": 0.002878,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SSVUSDT": {
-    "state": "BEARISH",
-    "pdh": 2.289,
-    "pdl": 1.73,
-    "dsh": 2.289,
-    "dsl": 1.73,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "LIGHTUSDT": {
-    "state": "BULLISH",
-    "pdh": 0.257,
-    "pdl": 0.1728,
-    "dsh": 0.257,
-    "dsl": 0.1728,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ROBOUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.002729,
-    "pdl": 0.00187,
-    "dsh": 0.002729,
-    "dsl": 0.00187,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "NAORISUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.03267,
-    "pdl": 0.02062,
-    "dsh": 0.03755,
-    "dsl": 0.02062,
+    "pdh": 3.73,
+    "pdl": 3.518,
+    "dsh": 3.73,
+    "dsl": 3.459,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -20488,14 +20146,176 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "RAREUSDT": {
+   "SYNUSDT": {
     "state": "BEARISH",
-    "pdh": 0.01204,
-    "pdl": 0.00919,
-    "dsh": 0.01204,
-    "dsl": 0.00919,
+    "pdh": 0.09837,
+    "pdl": 0.05074,
+    "dsh": 0.09837,
+    "dsl": 0.05074,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "RUNEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.5321,
+    "pdl": 0.3795,
+    "dsh": 0.5321,
+    "dsl": 0.3795,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SUSHIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1538,
+    "pdl": 0.1019,
+    "dsh": 0.1538,
+    "dsl": 0.1019,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "TRBUSDT": {
+    "state": "BEARISH",
+    "pdh": 12.719,
+    "pdl": 9.98,
+    "dsh": 12.719,
+    "dsl": 9.98,
     "swept_pdh": false,
     "swept_pdl": true
+   },
+   "CFGUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04713,
+    "pdl": 0.03373,
+    "dsh": 0.04713,
+    "dsl": 0.03373,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SAHARAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.004862,
+    "pdl": 0.003048,
+    "dsh": 0.004862,
+    "dsl": 0.003048,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MEGAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04036,
+    "pdl": 0.03167,
+    "dsh": 0.04036,
+    "dsl": 0.03167,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "KAITOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1522,
+    "pdl": 0.1048,
+    "dsh": 0.1522,
+    "dsl": 0.1048,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "PIPPINUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01238,
+    "pdl": 0.00841,
+    "dsh": 0.01238,
+    "dsl": 0.00841,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "PLUMEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01012,
+    "pdl": 0.00751,
+    "dsh": 0.01012,
+    "dsl": 0.00751,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "1000LUNCUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04112,
+    "pdl": 0.03329,
+    "dsh": 0.04112,
+    "dsl": 0.03329,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "LSKUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.12795,
+    "pdl": 0.09575,
+    "dsh": 0.12795,
+    "dsl": 0.09575,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "FHEUSDT": {
+    "state": "BULLISH",
+    "pdh": 0.02182,
+    "pdl": 0.01362,
+    "dsh": 0.02182,
+    "dsl": 0.01362,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SIRENUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02547,
+    "pdl": 0.01615,
+    "dsh": 0.02547,
+    "dsl": 0.01615,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SENTUSDT": {
+    "state": "BULLISH",
+    "pdh": 0.02503,
+    "pdl": 0.02,
+    "dsh": 0.02503,
+    "dsl": 0.02,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "SPXUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.2723,
+    "pdl": 0.1944,
+    "dsh": 0.2723,
+    "dsl": 0.1944,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MANTRAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.001949,
+    "pdl": 0.00144,
+    "dsh": 0.00263,
+    "dsl": 0.00144,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "HANAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.014,
+    "pdl": 0.00881,
+    "dsh": 0.014,
+    "dsl": 0.00881,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "NAORISUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03267,
+    "pdl": 0.02062,
+    "dsh": 0.03755,
+    "dsl": 0.02062,
+    "swept_pdh": false,
+    "swept_pdl": false
    },
    "LISTAUSDT": {
     "state": "BEARISH",
@@ -20503,150 +20323,15 @@
     "pdl": 0.06654,
     "dsh": 0.10799,
     "dsl": 0.06654,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
-   "TUTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01197,
-    "pdl": 0.00723,
-    "dsh": 0.01197,
-    "dsl": 0.00723,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BREVUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05554,
-    "pdl": 0.03887,
-    "dsh": 0.06278,
-    "dsl": 0.03887,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ZBTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05217,
-    "pdl": 0.0425,
-    "dsh": 0.0536,
-    "dsl": 0.0425,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "THETAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1291,
-    "pdl": 0.0984,
-    "dsh": 0.1291,
-    "dsl": 0.0984,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "TRIAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.002651,
-    "pdl": 0.00152,
-    "dsh": 0.00273,
-    "dsl": 0.00152,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "LUMIAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.06065,
-    "pdl": 0.03627,
-    "dsh": 0.06065,
-    "dsl": 0.03627,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ENSUSDT": {
-    "state": "BEARISH",
-    "pdh": 3.247,
-    "pdl": 2.51,
-    "dsh": 3.393,
-    "dsl": 2.51,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "0GUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0974,
-    "pdl": 0.068,
-    "dsh": 0.0974,
-    "dsl": 0.068,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "BILLUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.004574,
-    "pdl": 0.002853,
-    "dsh": 0.006172,
-    "dsl": 0.002853,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "NOMUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.001108,
-    "pdl": 0.000706,
-    "dsh": 0.001108,
-    "dsl": 0.000706,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "OPGUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1454,
-    "pdl": 0.1083,
-    "dsh": 0.1583,
-    "dsl": 0.1083,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BIOUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01417,
-    "pdl": 0.01012,
-    "dsh": 0.01417,
-    "dsl": 0.01012,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "REUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1943,
-    "pdl": 0.137,
-    "dsh": 0.1943,
-    "dsl": 0.137,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MUBARAKUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02359,
-    "pdl": 0.01859,
-    "dsh": 0.02359,
-    "dsl": 0.01859,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "THEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02399,
-    "pdl": 0.01676,
-    "dsh": 0.02399,
-    "dsl": 0.01676,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "FFUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.09558,
-    "pdl": 0.08278,
-    "dsh": 0.09558,
-    "dsl": 0.07881,
+   "USDCUSDT": {
+    "state": "BULLISH",
+    "pdh": 1.0013,
+    "pdl": 1.000288,
+    "dsh": 1.0013,
+    "dsl": 1.000288,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -20659,579 +20344,156 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "MOVRUSDT": {
+   "METUSDT": {
     "state": "BEARISH",
-    "pdh": 0.821,
-    "pdl": 0.5872,
-    "dsh": 0.821,
-    "dsl": 0.5872,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ERAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05381,
-    "pdl": 0.039,
-    "dsh": 0.05381,
-    "dsl": 0.039,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "BATUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.07092,
-    "pdl": 0.05327,
-    "dsh": 0.07714,
-    "dsl": 0.05327,
+    "pdh": 0.1626,
+    "pdl": 0.1198,
+    "dsh": 0.1626,
+    "dsl": 0.1198,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "AINUSDT": {
+   "HUMAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.085,
-    "pdl": 0.06283,
-    "dsh": 0.09763,
-    "dsl": 0.06283,
+    "pdh": 0.005956,
+    "pdl": 0.004421,
+    "dsh": 0.005956,
+    "dsl": 0.004421,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "1000SATSUSDT": {
-    "state": "BEARISH",
-    "pdh": 7.19e-06,
-    "pdl": 5.04e-06,
-    "dsh": 7.19e-06,
-    "dsl": 5.04e-06,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "PEOPLEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.004789,
-    "pdl": 0.003361,
-    "dsh": 0.005062,
-    "dsl": 0.003361,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "USUALUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.010205,
-    "pdl": 0.008132,
-    "dsh": 0.010205,
-    "dsl": 0.008132,
-    "swept_pdh": true,
-    "swept_pdl": false
-   },
-   "HOTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0003051,
-    "pdl": 0.0002476,
-    "dsh": 0.0003051,
-    "dsl": 0.0002476,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BARDUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0691,
-    "pdl": 0.0498,
-    "dsh": 0.0691,
-    "dsl": 0.0498,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BIRBUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05379,
-    "pdl": 0.04111,
-    "dsh": 0.0578,
-    "dsl": 0.04111,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "RSRUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.001169,
-    "pdl": 0.000931,
-    "dsh": 0.001211,
-    "dsl": 0.000931,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "4USDT": {
-    "state": "BEARISH",
-    "pdh": 0.008668,
-    "pdl": 0.005561,
-    "dsh": 0.008668,
-    "dsl": 0.005561,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MAGMAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2388,
-    "pdl": 0.202,
-    "dsh": 0.29876,
-    "dsl": 0.202,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "DOGSUSDT": {
-    "state": "BEARISH",
-    "pdh": 2.583e-05,
-    "pdl": 1.741e-05,
-    "dsh": 2.583e-05,
-    "dsl": 1.741e-05,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "IOSTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0005722,
-    "pdl": 0.0004219,
-    "dsh": 0.0005722,
-    "dsl": 0.0004219,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "USUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.003211,
-    "pdl": 0.001869,
-    "dsh": 0.003459,
-    "dsl": 0.001869,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "COTIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.007419,
-    "pdl": 0.005533,
-    "dsh": 0.007419,
-    "dsl": 0.005533,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MANAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05413,
-    "pdl": 0.04287,
-    "dsh": 0.05413,
-    "dsl": 0.04287,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ORCAUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.227,
-    "pdl": 0.957,
-    "dsh": 1.227,
-    "dsl": 0.957,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "OPNUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.03116,
-    "pdl": 0.01965,
-    "dsh": 0.03315,
-    "dsl": 0.01965,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "APRUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02944,
-    "pdl": 0.01864,
-    "dsh": 0.02944,
-    "dsl": 0.01864,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ALLOUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1263,
-    "pdl": 0.08902,
-    "dsh": 0.13887,
-    "dsl": 0.08902,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "BTRUSDT": {
+   "ACEUSDT": {
     "state": "BULLISH",
-    "pdh": 0.04495,
-    "pdl": 0.039,
-    "dsh": 0.04495,
-    "dsl": 0.039,
-    "swept_pdh": true,
-    "swept_pdl": false
-   },
-   "XANUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.00969,
-    "pdl": 0.00644,
-    "dsh": 0.00969,
-    "dsl": 0.00644,
+    "pdh": 0.07817,
+    "pdl": 0.05948,
+    "dsh": 0.10413,
+    "dsl": 0.05948,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "RLCUSDT": {
+   "TAGUSDT": {
     "state": "BEARISH",
-    "pdh": 0.2961,
-    "pdl": 0.2356,
-    "dsh": 0.2961,
-    "dsl": 0.2356,
+    "pdh": 0.0006359,
+    "pdl": 0.0003835,
+    "dsh": 0.0006359,
+    "dsl": 0.0003835,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "NEIROUSDT": {
+    "state": "BEARISH",
+    "pdh": 4.868e-05,
+    "pdl": 3.277e-05,
+    "dsh": 4.868e-05,
+    "dsl": 3.277e-05,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "SPKUSDT": {
+   "DYDXUSDT": {
     "state": "BEARISH",
-    "pdh": 0.01385,
-    "pdl": 0.01006,
-    "dsh": 0.01417,
-    "dsl": 0.01006,
+    "pdh": 0.06964,
+    "pdl": 0.04776,
+    "dsh": 0.06964,
+    "dsl": 0.04776,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "ENSOUSDT": {
+   "WUSDT": {
     "state": "BEARISH",
-    "pdh": 0.3666,
-    "pdl": 0.2672,
-    "dsh": 0.3666,
-    "dsl": 0.2672,
+    "pdh": 0.008983,
+    "pdl": 0.006269,
+    "dsh": 0.008983,
+    "dsl": 0.006269,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "XPINUSDT": {
+   "LUMIAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.0007097,
-    "pdl": 0.0005229,
-    "dsh": 0.0007097,
-    "dsl": 0.0005229,
+    "pdh": 0.06065,
+    "pdl": 0.03627,
+    "dsh": 0.06065,
+    "dsl": 0.03627,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "ICNTUSDT": {
+   "CYBERUSDT": {
     "state": "BEARISH",
-    "pdh": 0.2365,
-    "pdl": 0.1703,
-    "dsh": 0.3733,
-    "dsl": 0.1703,
+    "pdh": 0.1912,
+    "pdl": 0.1483,
+    "dsh": 0.1912,
+    "dsl": 0.1483,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "EGLDUSDT": {
+   "THETAUSDT": {
     "state": "BEARISH",
-    "pdh": 2.127,
-    "pdl": 1.581,
-    "dsh": 2.127,
-    "dsl": 1.581,
+    "pdh": 0.1291,
+    "pdl": 0.0984,
+    "dsh": 0.1291,
+    "dsl": 0.0984,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "SYRUPUSDT": {
+   "DEXEUSDT": {
     "state": "BEARISH",
-    "pdh": 0.07453,
-    "pdl": 0.05276,
-    "dsh": 0.07453,
-    "dsl": 0.05276,
+    "pdh": 1.084,
+    "pdl": 0.764,
+    "dsh": 1.084,
+    "dsl": 0.764,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "JASMYUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.003012,
-    "pdl": 0.002191,
-    "dsh": 0.003012,
-    "dsl": 0.002191,
+   "LIGHTUSDT": {
+    "state": "BULLISH",
+    "pdh": 0.257,
+    "pdl": 0.1728,
+    "dsh": 0.257,
+    "dsl": 0.1728,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "HYPERUSDT": {
+   "RAVEUSDT": {
     "state": "BEARISH",
-    "pdh": 0.03781,
-    "pdl": 0.02816,
-    "dsh": 0.03781,
-    "dsl": 0.02816,
+    "pdh": 0.1134,
+    "pdl": 0.0642,
+    "dsh": 0.1134,
+    "dsl": 0.0642,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "ARXUSDT": {
+   "BLURUSDT": {
     "state": "BEARISH",
-    "pdh": 0.1648,
-    "pdl": 0.1305,
-    "dsh": 0.1648,
-    "dsl": 0.1305,
+    "pdh": 0.003886,
+    "pdl": 0.002878,
+    "dsh": 0.011533,
+    "dsl": 0.002878,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "BANANAS31USDT": {
+   "SOPHUSDT": {
     "state": "BEARISH",
-    "pdh": 0.004997,
-    "pdl": 0.0036,
-    "dsh": 0.004997,
-    "dsl": 0.0036,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "SKYAIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.03005,
-    "pdl": 0.01852,
-    "dsh": 0.03005,
-    "dsl": 0.01852,
+    "pdh": 0.00082,
+    "pdl": 0.000525,
+    "dsh": 0.00082,
+    "dsl": 0.000525,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "GTCUSDT": {
+   "SAGAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.11764,
-    "pdl": 0.07902,
-    "dsh": 0.1277,
-    "dsl": 0.07902,
+    "pdh": 0.0134,
+    "pdl": 0.00926,
+    "dsh": 0.01408,
+    "dsl": 0.00926,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "YBUSDT": {
+   "ROBOUSDT": {
     "state": "BEARISH",
-    "pdh": 0.0747,
-    "pdl": 0.05852,
-    "dsh": 0.0747,
-    "dsl": 0.05852,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "SOMIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1289,
-    "pdl": 0.1124,
-    "dsh": 0.1289,
-    "dsl": 0.1124,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "CAPUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.09499,
-    "pdl": 0.08625,
-    "dsh": 0.09666,
-    "dsl": 0.08286,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "CYSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.04218,
-    "pdl": 0.02675,
-    "dsh": 0.04218,
-    "dsl": 0.02675,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "HOMEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.004323,
-    "pdl": 0.002838,
-    "dsh": 0.004323,
-    "dsl": 0.002838,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "EDUUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.03901,
-    "pdl": 0.0267,
-    "dsh": 0.04278,
-    "dsl": 0.0267,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ZILUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.000836,
-    "pdl": 0.000603,
-    "dsh": 0.000836,
-    "dsl": 0.000603,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "QTUMUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.6639,
-    "pdl": 0.5125,
-    "dsh": 0.6639,
-    "dsl": 0.5125,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "REZUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.002759,
-    "pdl": 0.002108,
-    "dsh": 0.002956,
-    "dsl": 0.002108,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "GPSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.008257,
-    "pdl": 0.005855,
-    "dsh": 0.008257,
-    "dsl": 0.005855,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BABYUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.00802,
-    "pdl": 0.005843,
-    "dsh": 0.00802,
-    "dsl": 0.005843,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "XTZUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2185,
-    "pdl": 0.1739,
-    "dsh": 0.2185,
-    "dsl": 0.1739,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ONUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0881,
-    "pdl": 0.0623,
-    "dsh": 0.0881,
-    "dsl": 0.0623,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "IMXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0886,
-    "pdl": 0.0677,
-    "dsh": 0.0886,
-    "dsl": 0.0677,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "RESOLVUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01227,
-    "pdl": 0.00846,
-    "dsh": 0.01227,
-    "dsl": 0.00846,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "NILUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.04261,
-    "pdl": 0.0301,
-    "dsh": 0.04261,
-    "dsl": 0.0301,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "BUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0996,
-    "pdl": 0.0752,
-    "dsh": 0.0996,
-    "dsl": 0.0752,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "RVNUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.000764,
-    "pdl": 0.000544,
-    "dsh": 0.000764,
-    "dsl": 0.000544,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "AVNTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05833,
-    "pdl": 0.04239,
-    "dsh": 0.05833,
-    "dsl": 0.04239,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "GWEIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.00926,
-    "pdl": 0.00739,
-    "dsh": 0.00926,
-    "dsl": 0.00739,
-    "swept_pdh": true,
-    "swept_pdl": false
-   },
-   "STOUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02059,
-    "pdl": 0.01294,
-    "dsh": 0.02059,
-    "dsl": 0.01294,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BASEDUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.04451,
-    "pdl": 0.03156,
-    "dsh": 0.04451,
-    "dsl": 0.03156,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "BLUAIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.006384,
-    "pdl": 0.004253,
-    "dsh": 0.006384,
-    "dsl": 0.004253,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "NEOUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.49,
-    "pdl": 1.116,
-    "dsh": 1.49,
-    "dsl": 1.116,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "GRTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0156,
-    "pdl": 0.01211,
-    "dsh": 0.0156,
-    "dsl": 0.01211,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "PHAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02827,
-    "pdl": 0.0199,
-    "dsh": 0.02897,
-    "dsl": 0.0199,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MOODENGUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02813,
-    "pdl": 0.02055,
-    "dsh": 0.02813,
-    "dsl": 0.02055,
+    "pdh": 0.002729,
+    "pdl": 0.00187,
+    "dsh": 0.002729,
+    "dsl": 0.00187,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -21244,12 +20506,759 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
+   "TUTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01197,
+    "pdl": 0.00723,
+    "dsh": 0.01197,
+    "dsl": 0.00723,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BTRUSDT": {
+    "state": "BULLISH",
+    "pdh": 0.04495,
+    "pdl": 0.039,
+    "dsh": 0.04495,
+    "dsl": 0.039,
+    "swept_pdh": true,
+    "swept_pdl": false
+   },
+   "MOVEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.004725,
+    "pdl": 0.003504,
+    "dsh": 0.004725,
+    "dsl": 0.003504,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "BEAMXUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.003444,
+    "pdl": 0.002988,
+    "dsh": 0.003444,
+    "dsl": 0.002988,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "ZBTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05217,
+    "pdl": 0.0425,
+    "dsh": 0.0536,
+    "dsl": 0.0425,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "MUBARAKUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02359,
+    "pdl": 0.01859,
+    "dsh": 0.02359,
+    "dsl": 0.01859,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BREVUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05554,
+    "pdl": 0.03887,
+    "dsh": 0.06278,
+    "dsl": 0.03887,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "COPPERUSDT": {
+    "state": "BEARISH",
+    "pdh": 5.709,
+    "pdl": 5.502,
+    "dsh": 5.778,
+    "dsl": 5.502,
+    "swept_pdh": true,
+    "swept_pdl": false
+   },
+   "OPGUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1454,
+    "pdl": 0.1083,
+    "dsh": 0.1583,
+    "dsl": 0.1083,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "NOMUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.001108,
+    "pdl": 0.000706,
+    "dsh": 0.001108,
+    "dsl": 0.000706,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ENSUSDT": {
+    "state": "BEARISH",
+    "pdh": 3.247,
+    "pdl": 2.51,
+    "dsh": 3.393,
+    "dsl": 2.51,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "ERAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05381,
+    "pdl": 0.039,
+    "dsh": 0.05381,
+    "dsl": 0.039,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "REUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1943,
+    "pdl": 0.137,
+    "dsh": 0.1943,
+    "dsl": 0.137,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "TRIAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.002651,
+    "pdl": 0.00152,
+    "dsh": 0.00273,
+    "dsl": 0.00152,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "0GUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0974,
+    "pdl": 0.068,
+    "dsh": 0.0974,
+    "dsl": 0.068,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "USUALUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.010205,
+    "pdl": 0.008132,
+    "dsh": 0.010205,
+    "dsl": 0.008132,
+    "swept_pdh": true,
+    "swept_pdl": false
+   },
+   "BIRBUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05379,
+    "pdl": 0.04111,
+    "dsh": 0.0578,
+    "dsl": 0.04111,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MANAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05413,
+    "pdl": 0.04287,
+    "dsh": 0.05413,
+    "dsl": 0.04287,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "COTIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.007419,
+    "pdl": 0.005533,
+    "dsh": 0.007419,
+    "dsl": 0.005533,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "PEOPLEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.004789,
+    "pdl": 0.003361,
+    "dsh": 0.005062,
+    "dsl": 0.003361,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "IOSTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0005722,
+    "pdl": 0.0004219,
+    "dsh": 0.0005722,
+    "dsl": 0.0004219,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "FFUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.09558,
+    "pdl": 0.08278,
+    "dsh": 0.09558,
+    "dsl": 0.07881,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "ZETAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02706,
+    "pdl": 0.02018,
+    "dsh": 0.02706,
+    "dsl": 0.02018,
+    "swept_pdh": true,
+    "swept_pdl": false
+   },
+   "BATUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.07092,
+    "pdl": 0.05327,
+    "dsh": 0.07714,
+    "dsl": 0.05327,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BIOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01417,
+    "pdl": 0.01012,
+    "dsh": 0.01417,
+    "dsl": 0.01012,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "OPNUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03116,
+    "pdl": 0.01965,
+    "dsh": 0.03315,
+    "dsl": 0.01965,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "CAPUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.09499,
+    "pdl": 0.08625,
+    "dsh": 0.09666,
+    "dsl": 0.08286,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "1000SATSUSDT": {
+    "state": "BEARISH",
+    "pdh": 7.19e-06,
+    "pdl": 5.04e-06,
+    "dsh": 7.19e-06,
+    "dsl": 5.04e-06,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "HOTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0003051,
+    "pdl": 0.0002476,
+    "dsh": 0.0003051,
+    "dsl": 0.0002476,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "GWEIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.00926,
+    "pdl": 0.00739,
+    "dsh": 0.00926,
+    "dsl": 0.00739,
+    "swept_pdh": true,
+    "swept_pdl": false
+   },
+   "SKYAIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03005,
+    "pdl": 0.01852,
+    "dsh": 0.03005,
+    "dsl": 0.01852,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "USUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.003211,
+    "pdl": 0.001869,
+    "dsh": 0.003459,
+    "dsl": 0.001869,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MAGMAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.2388,
+    "pdl": 0.202,
+    "dsh": 0.29876,
+    "dsl": 0.202,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "4USDT": {
+    "state": "BEARISH",
+    "pdh": 0.008668,
+    "pdl": 0.005561,
+    "dsh": 0.008668,
+    "dsl": 0.005561,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "AINUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.085,
+    "pdl": 0.06283,
+    "dsh": 0.09763,
+    "dsl": 0.06283,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ORCAUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.227,
+    "pdl": 0.957,
+    "dsh": 1.227,
+    "dsl": 0.957,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "APRUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02944,
+    "pdl": 0.01864,
+    "dsh": 0.02944,
+    "dsl": 0.01864,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "SSVUSDT": {
+    "state": "BEARISH",
+    "pdh": 2.289,
+    "pdl": 1.73,
+    "dsh": 2.289,
+    "dsl": 1.73,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ALLOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1263,
+    "pdl": 0.08902,
+    "dsh": 0.13887,
+    "dsl": 0.08902,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "RSRUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.001169,
+    "pdl": 0.000931,
+    "dsh": 0.001211,
+    "dsl": 0.000931,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "BARDUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0691,
+    "pdl": 0.0498,
+    "dsh": 0.0691,
+    "dsl": 0.0498,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SYRUPUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.07453,
+    "pdl": 0.05276,
+    "dsh": 0.07453,
+    "dsl": 0.05276,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BILLUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.004574,
+    "pdl": 0.002853,
+    "dsh": 0.006172,
+    "dsl": 0.002853,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "HYPERUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03781,
+    "pdl": 0.02816,
+    "dsh": 0.03781,
+    "dsl": 0.02816,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "MOVRUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.821,
+    "pdl": 0.5872,
+    "dsh": 0.821,
+    "dsl": 0.5872,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "THEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02399,
+    "pdl": 0.01676,
+    "dsh": 0.02399,
+    "dsl": 0.01676,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ICNTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.2365,
+    "pdl": 0.1703,
+    "dsh": 0.3733,
+    "dsl": 0.1703,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "RLCUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.2961,
+    "pdl": 0.2356,
+    "dsh": 0.2961,
+    "dsl": 0.2356,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "JASMYUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.003012,
+    "pdl": 0.002191,
+    "dsh": 0.003012,
+    "dsl": 0.002191,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ENSOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.3666,
+    "pdl": 0.2672,
+    "dsh": 0.3666,
+    "dsl": 0.2672,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SOMIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1289,
+    "pdl": 0.1124,
+    "dsh": 0.1289,
+    "dsl": 0.1124,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "EGLDUSDT": {
+    "state": "BEARISH",
+    "pdh": 2.127,
+    "pdl": 1.581,
+    "dsh": 2.127,
+    "dsl": 1.581,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BLUAIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.006384,
+    "pdl": 0.004253,
+    "dsh": 0.006384,
+    "dsl": 0.004253,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "CYSUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04218,
+    "pdl": 0.02675,
+    "dsh": 0.04218,
+    "dsl": 0.02675,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "RAREUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01204,
+    "pdl": 0.00919,
+    "dsh": 0.01204,
+    "dsl": 0.00919,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "HOMEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.004323,
+    "pdl": 0.002838,
+    "dsh": 0.004323,
+    "dsl": 0.002838,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "GTCUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.11764,
+    "pdl": 0.07902,
+    "dsh": 0.1277,
+    "dsl": 0.07902,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "DODOXUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.042629,
+    "pdl": 0.035701,
+    "dsh": 0.042629,
+    "dsl": 0.035701,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "XPINUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0007097,
+    "pdl": 0.0005229,
+    "dsh": 0.0007097,
+    "dsl": 0.0005229,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ONUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0881,
+    "pdl": 0.0623,
+    "dsh": 0.0881,
+    "dsl": 0.0623,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "BASEDUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04451,
+    "pdl": 0.03156,
+    "dsh": 0.04451,
+    "dsl": 0.03156,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "AVNTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05833,
+    "pdl": 0.04239,
+    "dsh": 0.05833,
+    "dsl": 0.04239,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "SPKUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01385,
+    "pdl": 0.01006,
+    "dsh": 0.01417,
+    "dsl": 0.01006,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "RESOLVUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01227,
+    "pdl": 0.00846,
+    "dsh": 0.01227,
+    "dsl": 0.00846,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "DOGSUSDT": {
+    "state": "BEARISH",
+    "pdh": 2.583e-05,
+    "pdl": 1.741e-05,
+    "dsh": 2.583e-05,
+    "dsl": 1.741e-05,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "NEOUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.49,
+    "pdl": 1.116,
+    "dsh": 1.49,
+    "dsl": 1.116,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MOODENGUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02813,
+    "pdl": 0.02055,
+    "dsh": 0.02813,
+    "dsl": 0.02055,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "GPSUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.008257,
+    "pdl": 0.005855,
+    "dsh": 0.008257,
+    "dsl": 0.005855,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "NILUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04261,
+    "pdl": 0.0301,
+    "dsh": 0.04261,
+    "dsl": 0.0301,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "YBUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0747,
+    "pdl": 0.05852,
+    "dsh": 0.0747,
+    "dsl": 0.05852,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "REZUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.002759,
+    "pdl": 0.002108,
+    "dsh": 0.002956,
+    "dsl": 0.002108,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "ZILUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.000836,
+    "pdl": 0.000603,
+    "dsh": 0.000836,
+    "dsl": 0.000603,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "KMNOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02213,
+    "pdl": 0.01823,
+    "dsh": 0.02213,
+    "dsl": 0.01823,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "GRTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0156,
+    "pdl": 0.01211,
+    "dsh": 0.0156,
+    "dsl": 0.01211,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0996,
+    "pdl": 0.0752,
+    "dsh": 0.0996,
+    "dsl": 0.0752,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
    "BICOUSDT": {
     "state": "BEARISH",
     "pdh": 0.01007,
     "pdl": 0.00657,
     "dsh": 0.01007,
     "dsl": 0.00657,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "STOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02059,
+    "pdl": 0.01294,
+    "dsh": 0.02059,
+    "dsl": 0.01294,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BANUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05351,
+    "pdl": 0.04421,
+    "dsh": 0.05351,
+    "dsl": 0.04421,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "BANANAS31USDT": {
+    "state": "BEARISH",
+    "pdh": 0.004997,
+    "pdl": 0.0036,
+    "dsh": 0.004997,
+    "dsl": 0.0036,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "QTUMUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.6639,
+    "pdl": 0.5125,
+    "dsh": 0.6639,
+    "dsl": 0.5125,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "RVNUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.000764,
+    "pdl": 0.000544,
+    "dsh": 0.000764,
+    "dsl": 0.000544,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "PHAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02827,
+    "pdl": 0.0199,
+    "dsh": 0.02897,
+    "dsl": 0.0199,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "XTZUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.2185,
+    "pdl": 0.1739,
+    "dsh": 0.2185,
+    "dsl": 0.1739,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "HEIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.07353,
+    "pdl": 0.04784,
+    "dsh": 0.07353,
+    "dsl": 0.04784,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -21262,12 +21271,12 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "BSBUSDT": {
+   "YFIUSDT": {
     "state": "BEARISH",
-    "pdh": 0.0706,
-    "pdl": 0.04549,
-    "dsh": 0.0706,
-    "dsl": 0.04549,
+    "pdh": 1548.0,
+    "pdl": 1202.0,
+    "dsh": 1601.0,
+    "dsl": 1202.0,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -21280,21 +21289,12 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "HEIUSDT": {
+   "AIOTUSDT": {
     "state": "BEARISH",
-    "pdh": 0.07353,
-    "pdl": 0.04784,
-    "dsh": 0.07353,
-    "dsl": 0.04784,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "YFIUSDT": {
-    "state": "BEARISH",
-    "pdh": 1548.0,
-    "pdl": 1202.0,
-    "dsh": 1601.0,
-    "dsl": 1202.0,
+    "pdh": 0.10191,
+    "pdl": 0.07418,
+    "dsh": 0.10191,
+    "dsl": 0.07291,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -21307,84 +21307,48 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "KMNOUSDT": {
+   "IMXUSDT": {
     "state": "BEARISH",
-    "pdh": 0.02213,
-    "pdl": 0.01823,
-    "dsh": 0.02213,
-    "dsl": 0.01823,
+    "pdh": 0.0886,
+    "pdl": 0.0677,
+    "dsh": 0.0886,
+    "dsl": 0.0677,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "COAIUSDT": {
+   "BSBUSDT": {
     "state": "BEARISH",
-    "pdh": 0.1934,
-    "pdl": 0.115,
-    "dsh": 0.1934,
-    "dsl": 0.115,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "IOUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0882,
-    "pdl": 0.0649,
-    "dsh": 0.0882,
-    "dsl": 0.0649,
+    "pdh": 0.0706,
+    "pdl": 0.04549,
+    "dsh": 0.0706,
+    "dsl": 0.04549,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "ATUSDT": {
+   "LINEAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.05434,
-    "pdl": 0.04023,
-    "dsh": 0.0665,
-    "dsl": 0.04023,
+    "pdh": 0.001681,
+    "pdl": 0.001293,
+    "dsh": 0.001681,
+    "dsl": 0.001293,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "MEUSDT": {
+   "EDGEUSDT": {
     "state": "BEARISH",
-    "pdh": 0.03199,
-    "pdl": 0.02327,
-    "dsh": 0.03199,
-    "dsl": 0.02327,
+    "pdh": 0.2182,
+    "pdl": 0.1456,
+    "dsh": 0.2182,
+    "dsl": 0.1456,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "GASUSDT": {
+   "B2USDT": {
     "state": "BEARISH",
-    "pdh": 1.014,
-    "pdl": 0.775,
-    "dsh": 1.014,
-    "dsl": 0.775,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "NXPCUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1213,
-    "pdl": 0.0871,
-    "dsh": 0.1293,
-    "dsl": 0.0871,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "2ZUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01556,
-    "pdl": 0.01069,
-    "dsh": 0.01556,
-    "dsl": 0.01069,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "PIXELUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.002915,
-    "pdl": 0.002014,
-    "dsh": 0.002915,
-    "dsl": 0.002014,
+    "pdh": 0.3965,
+    "pdl": 0.3081,
+    "dsh": 0.3965,
+    "dsl": 0.3081,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -21397,6 +21361,15 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
+   "IOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0882,
+    "pdl": 0.0649,
+    "dsh": 0.0882,
+    "dsl": 0.0649,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
    "MINAUSDT": {
     "state": "BEARISH",
     "pdh": 0.04046,
@@ -21406,12 +21379,21 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "EDGEUSDT": {
+   "BABYUSDT": {
     "state": "BEARISH",
-    "pdh": 0.2182,
-    "pdl": 0.1456,
-    "dsh": 0.2182,
-    "dsl": 0.1456,
+    "pdh": 0.00802,
+    "pdl": 0.005843,
+    "dsh": 0.00802,
+    "dsl": 0.005843,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "GASUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.014,
+    "pdl": 0.775,
+    "dsh": 1.014,
+    "dsl": 0.775,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -21433,138 +21415,12 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "TACUSDT": {
+   "MEUSDT": {
     "state": "BEARISH",
-    "pdh": 0.001119,
-    "pdl": 0.000692,
-    "dsh": 0.001119,
-    "dsl": 0.000692,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "TOWNSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.000833,
-    "pdl": 0.000533,
-    "dsh": 0.000833,
-    "dsl": 0.000533,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "KAIAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02697,
-    "pdl": 0.02071,
-    "dsh": 0.02697,
-    "dsl": 0.02071,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ARKMUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0697,
-    "pdl": 0.05328,
-    "dsh": 0.0697,
-    "dsl": 0.05328,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "DOSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0632,
-    "pdl": 0.04158,
-    "dsh": 0.1541,
-    "dsl": 0.04158,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "POPCATUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02853,
-    "pdl": 0.02052,
-    "dsh": 0.02917,
-    "dsl": 0.02052,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "BBUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.004671,
-    "pdl": 0.003154,
-    "dsh": 0.004977,
-    "dsl": 0.003154,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ZETAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02706,
-    "pdl": 0.02018,
-    "dsh": 0.02706,
-    "dsl": 0.02018,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "DOODUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.001304,
-    "pdl": 0.000924,
-    "dsh": 0.001304,
-    "dsl": 0.000924,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "TWTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2809,
-    "pdl": 0.1985,
-    "dsh": 0.2809,
-    "dsl": 0.1985,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "OPENUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.07581,
-    "pdl": 0.05771,
-    "dsh": 0.07581,
-    "dsl": 0.05771,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "POWERUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05865,
-    "pdl": 0.03444,
-    "dsh": 0.05865,
-    "dsl": 0.03444,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "GMXUSDT": {
-    "state": "BULLISH",
-    "pdh": 8.364,
-    "pdl": 6.821,
-    "dsh": 8.364,
-    "dsl": 6.821,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "GUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.002781,
-    "pdl": 0.001924,
-    "dsh": 0.002781,
-    "dsl": 0.001924,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "1INCHUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05343,
-    "pdl": 0.04259,
-    "dsh": 0.05475,
-    "dsl": 0.04259,
+    "pdh": 0.03199,
+    "pdl": 0.02327,
+    "dsh": 0.03199,
+    "dsl": 0.02327,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -21577,131 +21433,23 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "HEMIUSDT": {
+   "POPCATUSDT": {
     "state": "BEARISH",
-    "pdh": 0.003035,
-    "pdl": 0.002079,
-    "dsh": 0.003035,
-    "dsl": 0.002079,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SNXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1368,
-    "pdl": 0.1042,
-    "dsh": 0.1368,
-    "dsl": 0.1042,
+    "pdh": 0.02853,
+    "pdl": 0.02052,
+    "dsh": 0.02917,
+    "dsl": 0.02052,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "CLANKERUSDT": {
+   "TWTUSDT": {
     "state": "BEARISH",
-    "pdh": 9.53,
-    "pdl": 6.84,
-    "dsh": 9.53,
-    "dsl": 6.84,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "REDUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.094,
-    "pdl": 0.0701,
-    "dsh": 0.094,
-    "dsl": 0.0701,
+    "pdh": 0.2809,
+    "pdl": 0.1985,
+    "dsh": 0.2809,
+    "dsl": 0.1985,
     "swept_pdh": false,
     "swept_pdl": true
-   },
-   "BANUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05351,
-    "pdl": 0.04421,
-    "dsh": 0.05351,
-    "dsl": 0.04421,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "AXLUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02771,
-    "pdl": 0.0199,
-    "dsh": 0.03128,
-    "dsl": 0.0199,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "GRVTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1067,
-    "pdl": 0.0877,
-    "dsh": 0.1135,
-    "dsl": 0.0848,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "SOONUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2476,
-    "pdl": 0.189,
-    "dsh": 0.2476,
-    "dsl": 0.189,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "B2USDT": {
-    "state": "BEARISH",
-    "pdh": 0.3965,
-    "pdl": 0.3081,
-    "dsh": 0.3965,
-    "dsl": 0.3081,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ALICEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0974,
-    "pdl": 0.0678,
-    "dsh": 0.1013,
-    "dsl": 0.0678,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ALTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.004272,
-    "pdl": 0.003118,
-    "dsh": 0.004272,
-    "dsl": 0.003118,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "NMRUSDT": {
-    "state": "BEARISH",
-    "pdh": 7.154,
-    "pdl": 5.53,
-    "dsh": 7.154,
-    "dsl": 5.53,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "1000RATSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01114,
-    "pdl": 0.00756,
-    "dsh": 0.01114,
-    "dsl": 0.00756,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "AVAAIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.006355,
-    "pdl": 0.004488,
-    "dsh": 0.006355,
-    "dsl": 0.004488,
-    "swept_pdh": false,
-    "swept_pdl": false
    },
    "ZKPUSDT": {
     "state": "BEARISH",
@@ -21721,66 +21469,156 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "RIFUSDT": {
+   "KAIAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.03331,
-    "pdl": 0.02686,
-    "dsh": 0.03972,
-    "dsl": 0.02686,
+    "pdh": 0.02697,
+    "pdl": 0.02071,
+    "dsh": 0.02697,
+    "dsl": 0.02071,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "TUSDT": {
+   "SNXUSDT": {
     "state": "BEARISH",
-    "pdh": 0.003636,
-    "pdl": 0.002716,
-    "dsh": 0.003751,
-    "dsl": 0.002716,
+    "pdh": 0.1368,
+    "pdl": 0.1042,
+    "dsh": 0.1368,
+    "dsl": 0.1042,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "IDUSDT": {
+   "TACUSDT": {
     "state": "BEARISH",
-    "pdh": 0.01988,
-    "pdl": 0.01497,
-    "dsh": 0.01988,
-    "dsl": 0.01497,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "BRUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.3025,
-    "pdl": 0.2301,
-    "dsh": 0.371,
-    "dsl": 0.2301,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "TSTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01058,
-    "pdl": 0.0075,
-    "dsh": 0.01058,
-    "dsl": 0.0075,
+    "pdh": 0.001119,
+    "pdl": 0.000692,
+    "dsh": 0.001119,
+    "dsl": 0.000692,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "ARCUSDT": {
+   "XANUSDT": {
     "state": "BEARISH",
-    "pdh": 0.02574,
-    "pdl": 0.02104,
-    "dsh": 0.02574,
-    "dsl": 0.02104,
+    "pdh": 0.00969,
+    "pdl": 0.00644,
+    "dsh": 0.00969,
+    "dsl": 0.00644,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "AKTUSDT": {
+   "PIXELUSDT": {
     "state": "BEARISH",
-    "pdh": 0.4462,
-    "pdl": 0.3614,
-    "dsh": 0.4462,
-    "dsl": 0.3614,
+    "pdh": 0.002915,
+    "pdl": 0.002014,
+    "dsh": 0.002915,
+    "dsl": 0.002014,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ARKMUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0697,
+    "pdl": 0.05328,
+    "dsh": 0.0697,
+    "dsl": 0.05328,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "GMXUSDT": {
+    "state": "BULLISH",
+    "pdh": 8.364,
+    "pdl": 6.821,
+    "dsh": 8.364,
+    "dsl": 6.821,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "DOSUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0632,
+    "pdl": 0.04158,
+    "dsh": 0.1541,
+    "dsl": 0.04158,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "DOODUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.001304,
+    "pdl": 0.000924,
+    "dsh": 0.001304,
+    "dsl": 0.000924,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "2ZUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01556,
+    "pdl": 0.01069,
+    "dsh": 0.01556,
+    "dsl": 0.01069,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "1INCHUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05343,
+    "pdl": 0.04259,
+    "dsh": 0.05475,
+    "dsl": 0.04259,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "REDUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.094,
+    "pdl": 0.0701,
+    "dsh": 0.094,
+    "dsl": 0.0701,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "AVAAIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.006355,
+    "pdl": 0.004488,
+    "dsh": 0.006355,
+    "dsl": 0.004488,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "COAIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1934,
+    "pdl": 0.115,
+    "dsh": 0.1934,
+    "dsl": 0.115,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "EDUUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03901,
+    "pdl": 0.0267,
+    "dsh": 0.04278,
+    "dsl": 0.0267,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "HEMIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.003035,
+    "pdl": 0.002079,
+    "dsh": 0.003035,
+    "dsl": 0.002079,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "OPENUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.07581,
+    "pdl": 0.05771,
+    "dsh": 0.07581,
+    "dsl": 0.05771,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -21793,48 +21631,102 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
+   "BBUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.004671,
+    "pdl": 0.003154,
+    "dsh": 0.004977,
+    "dsl": 0.003154,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SOONUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.2476,
+    "pdl": 0.189,
+    "dsh": 0.2476,
+    "dsl": 0.189,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ATUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05434,
+    "pdl": 0.04023,
+    "dsh": 0.0665,
+    "dsl": 0.04023,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "ZESTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.10888,
+    "pdl": 0.09025,
+    "dsh": 0.10888,
+    "dsl": 0.09025,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "TOWNSUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.000833,
+    "pdl": 0.000533,
+    "dsh": 0.000833,
+    "dsl": 0.000533,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "GUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.002781,
+    "pdl": 0.001924,
+    "dsh": 0.002781,
+    "dsl": 0.001924,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "ALICEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0974,
+    "pdl": 0.0678,
+    "dsh": 0.1013,
+    "dsl": 0.0678,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ALTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.004272,
+    "pdl": 0.003118,
+    "dsh": 0.004272,
+    "dsl": 0.003118,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "RIFUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03331,
+    "pdl": 0.02686,
+    "dsh": 0.03972,
+    "dsl": 0.02686,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "CLANKERUSDT": {
+    "state": "BEARISH",
+    "pdh": 9.53,
+    "pdl": 6.84,
+    "dsh": 9.53,
+    "dsl": 6.84,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
    "TLMUSDT": {
     "state": "BEARISH",
     "pdh": 0.000893,
     "pdl": 0.000633,
     "dsh": 0.000893,
     "dsl": 0.000633,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "TURBOUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0005522,
-    "pdl": 0.0004087,
-    "dsh": 0.0005522,
-    "dsl": 0.0004087,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "GMTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.004908,
-    "pdl": 0.003731,
-    "dsh": 0.004908,
-    "dsl": 0.003731,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "KATUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.002768,
-    "pdl": 0.001899,
-    "dsh": 0.002768,
-    "dsl": 0.001899,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "FORMUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1495,
-    "pdl": 0.1033,
-    "dsh": 0.1495,
-    "dsl": 0.1033,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -21847,48 +21739,21 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "SLXUSDT": {
+   "GRIFFAINUSDT": {
     "state": "BEARISH",
-    "pdh": 0.02659,
-    "pdl": 0.01875,
-    "dsh": 0.02659,
-    "dsl": 0.01875,
+    "pdh": 0.01028,
+    "pdl": 0.006368,
+    "dsh": 0.01028,
+    "dsl": 0.006368,
     "swept_pdh": false,
-    "swept_pdl": true
+    "swept_pdl": false
    },
-   "NOTUSDT": {
+   "NMRUSDT": {
     "state": "BEARISH",
-    "pdh": 0.0002709,
-    "pdl": 0.0001959,
-    "dsh": 0.0002866,
-    "dsl": 0.0001959,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "LPTUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.026,
-    "pdl": 0.791,
-    "dsh": 1.058,
-    "dsl": 0.791,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ROSEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.004097,
-    "pdl": 0.00303,
-    "dsh": 0.004097,
-    "dsl": 0.00303,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "SHELLUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02733,
-    "pdl": 0.02152,
-    "dsh": 0.02733,
-    "dsl": 0.02152,
+    "pdh": 7.154,
+    "pdl": 5.53,
+    "dsh": 7.154,
+    "dsl": 5.53,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -21910,30 +21775,30 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "ZESTUSDT": {
+   "GRVTUSDT": {
     "state": "BEARISH",
-    "pdh": 0.10888,
-    "pdl": 0.09025,
-    "dsh": 0.10888,
-    "dsl": 0.09025,
+    "pdh": 0.1067,
+    "pdl": 0.0877,
+    "dsh": 0.1135,
+    "dsl": 0.0848,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "CELOUSDT": {
+   "AKTUSDT": {
     "state": "BEARISH",
-    "pdh": 0.05576,
-    "pdl": 0.04263,
-    "dsh": 0.05576,
-    "dsl": 0.04263,
+    "pdh": 0.4462,
+    "pdl": 0.3614,
+    "dsh": 0.4462,
+    "dsl": 0.3614,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "LINEAUSDT": {
+   "IDUSDT": {
     "state": "BEARISH",
-    "pdh": 0.001681,
-    "pdl": 0.001293,
-    "dsh": 0.001681,
-    "dsl": 0.001293,
+    "pdh": 0.01988,
+    "pdl": 0.01497,
+    "dsh": 0.01988,
+    "dsl": 0.01497,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -21946,21 +21811,57 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "MELANIAUSDT": {
+   "KATUSDT": {
     "state": "BEARISH",
-    "pdh": 0.04788,
-    "pdl": 0.0367,
-    "dsh": 0.04788,
-    "dsl": 0.0367,
+    "pdh": 0.002768,
+    "pdl": 0.001899,
+    "dsh": 0.002768,
+    "dsl": 0.001899,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "TUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.003636,
+    "pdl": 0.002716,
+    "dsh": 0.003751,
+    "dsl": 0.002716,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "1000RATSUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01114,
+    "pdl": 0.00756,
+    "dsh": 0.01114,
+    "dsl": 0.00756,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "TSTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01058,
+    "pdl": 0.0075,
+    "dsh": 0.01058,
+    "dsl": 0.0075,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "AIOUSDT": {
+   "FORMUSDT": {
     "state": "BEARISH",
-    "pdh": 0.0277,
-    "pdl": 0.01764,
-    "dsh": 0.0277,
-    "dsl": 0.01764,
+    "pdh": 0.1495,
+    "pdl": 0.1033,
+    "dsh": 0.1495,
+    "dsl": 0.1033,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "TURBOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0005522,
+    "pdl": 0.0004087,
+    "dsh": 0.0005522,
+    "dsl": 0.0004087,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -21973,21 +21874,39 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "GUNUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.001399,
-    "pdl": 0.000933,
-    "dsh": 0.001399,
-    "dsl": 0.000933,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
    "ONGUSDT": {
     "state": "BEARISH",
     "pdh": 0.04946,
     "pdl": 0.03719,
     "dsh": 0.04946,
     "dsl": 0.03719,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "LPTUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.026,
+    "pdl": 0.791,
+    "dsh": 1.058,
+    "dsl": 0.791,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "AXLUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02771,
+    "pdl": 0.0199,
+    "dsh": 0.03128,
+    "dsl": 0.0199,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "AIOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0277,
+    "pdl": 0.01764,
+    "dsh": 0.0277,
+    "dsl": 0.01764,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -22000,14 +21919,131 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "LUNA2USDT": {
+   "CELOUSDT": {
     "state": "BEARISH",
-    "pdh": 0.03006,
-    "pdl": 0.02331,
-    "dsh": 0.03006,
-    "dsl": 0.02331,
+    "pdh": 0.05576,
+    "pdl": 0.04263,
+    "dsh": 0.05576,
+    "dsl": 0.04263,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "BRUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.3025,
+    "pdl": 0.2301,
+    "dsh": 0.371,
+    "dsl": 0.2301,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "GMTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.004908,
+    "pdl": 0.003731,
+    "dsh": 0.004908,
+    "dsl": 0.003731,
     "swept_pdh": false,
     "swept_pdl": false
+   },
+   "SHELLUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02733,
+    "pdl": 0.02152,
+    "dsh": 0.02733,
+    "dsl": 0.02152,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "MELANIAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04788,
+    "pdl": 0.0367,
+    "dsh": 0.04788,
+    "dsl": 0.0367,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ROSEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.004097,
+    "pdl": 0.00303,
+    "dsh": 0.004097,
+    "dsl": 0.00303,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "SLXUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02659,
+    "pdl": 0.01875,
+    "dsh": 0.02659,
+    "dsl": 0.01875,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "NXPCUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1213,
+    "pdl": 0.0871,
+    "dsh": 0.1293,
+    "dsl": 0.0871,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "COWUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0976,
+    "pdl": 0.0769,
+    "dsh": 0.0976,
+    "dsl": 0.0769,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "FLOCKUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02734,
+    "pdl": 0.01934,
+    "dsh": 0.02734,
+    "dsl": 0.01934,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "NOTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0002709,
+    "pdl": 0.0001959,
+    "dsh": 0.0002866,
+    "dsl": 0.0001959,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "FLOWUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01342,
+    "pdl": 0.0104,
+    "dsh": 0.01342,
+    "dsl": 0.0104,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "PHAROSUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.6517,
+    "pdl": 0.5423,
+    "dsh": 0.7567,
+    "dsl": 0.5423,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "CVCUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01497,
+    "pdl": 0.0115,
+    "dsh": 0.0181,
+    "dsl": 0.0115,
+    "swept_pdh": false,
+    "swept_pdl": true
    },
    "SUNUSDT": {
     "state": "BEARISH",
@@ -22027,120 +22063,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "MERLUSDT": {
+   "LUNA2USDT": {
     "state": "BEARISH",
-    "pdh": 0.02704,
-    "pdl": 0.02312,
-    "dsh": 0.02704,
-    "dsl": 0.02312,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "FLOWUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01342,
-    "pdl": 0.0104,
-    "dsh": 0.01342,
-    "dsl": 0.0104,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "FLOCKUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02734,
-    "pdl": 0.01934,
-    "dsh": 0.02734,
-    "dsl": 0.01934,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "BROCCOLI714USDT": {
-    "state": "BEARISH",
-    "pdh": 0.01197,
-    "pdl": 0.00832,
-    "dsh": 0.01339,
-    "dsl": 0.00832,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "KSMUSDT": {
-    "state": "BEARISH",
-    "pdh": 2.413,
-    "pdl": 1.818,
-    "dsh": 2.413,
-    "dsl": 1.818,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "KERNELUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.04066,
-    "pdl": 0.03,
-    "dsh": 0.04066,
-    "dsl": 0.03,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "METISUSDT": {
-    "state": "BEARISH",
-    "pdh": 2.121,
-    "pdl": 1.544,
-    "dsh": 2.121,
-    "dsl": 1.544,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CATIUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.03617,
-    "pdl": 0.02415,
-    "dsh": 0.03617,
-    "dsl": 0.02415,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CHILLGUYUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.007756,
-    "pdl": 0.005147,
-    "dsh": 0.008132,
-    "dsl": 0.005147,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "COWUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0976,
-    "pdl": 0.0769,
-    "dsh": 0.0976,
-    "dsl": 0.0769,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ATHUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.003408,
-    "pdl": 0.00222,
-    "dsh": 0.003408,
-    "dsl": 0.00222,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "PRLUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.06547,
-    "pdl": 0.04874,
-    "dsh": 0.06547,
-    "dsl": 0.04874,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "EDENUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.04067,
-    "pdl": 0.02948,
-    "dsh": 0.04067,
-    "dsl": 0.02948,
+    "pdh": 0.03006,
+    "pdl": 0.02331,
+    "dsh": 0.03006,
+    "dsl": 0.02331,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -22153,12 +22081,66 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "DYMUSDT": {
+   "ARKUSDT": {
     "state": "BEARISH",
-    "pdh": 0.01037,
-    "pdl": 0.00754,
-    "dsh": 0.01098,
-    "dsl": 0.00754,
+    "pdh": 0.1217,
+    "pdl": 0.0962,
+    "dsh": 0.1217,
+    "dsl": 0.0962,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "CATIUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03617,
+    "pdl": 0.02415,
+    "dsh": 0.03617,
+    "dsl": 0.02415,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "KSMUSDT": {
+    "state": "BEARISH",
+    "pdh": 2.413,
+    "pdl": 1.818,
+    "dsh": 2.413,
+    "dsl": 1.818,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "CHILLGUYUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.007756,
+    "pdl": 0.005147,
+    "dsh": 0.008132,
+    "dsl": 0.005147,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "GUNUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.001399,
+    "pdl": 0.000933,
+    "dsh": 0.001399,
+    "dsl": 0.000933,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "BROCCOLI714USDT": {
+    "state": "BEARISH",
+    "pdh": 0.01197,
+    "pdl": 0.00832,
+    "dsh": 0.01339,
+    "dsl": 0.00832,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "PROVEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1192,
+    "pdl": 0.0972,
+    "dsh": 0.1192,
+    "dsl": 0.0972,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22171,138 +22153,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "GRIFFAINUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01028,
-    "pdl": 0.006368,
-    "dsh": 0.01028,
-    "dsl": 0.006368,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CVCUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01497,
-    "pdl": 0.0115,
-    "dsh": 0.0181,
-    "dsl": 0.0115,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "PHAROSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.6517,
-    "pdl": 0.5423,
-    "dsh": 0.7567,
-    "dsl": 0.5423,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "MANTAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.03219,
-    "pdl": 0.02336,
-    "dsh": 0.03649,
-    "dsl": 0.02336,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "C98USDT": {
-    "state": "BEARISH",
-    "pdh": 0.00865,
-    "pdl": 0.00623,
-    "dsh": 0.00865,
-    "dsl": 0.00623,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ARKUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1217,
-    "pdl": 0.0962,
-    "dsh": 0.1217,
-    "dsl": 0.0962,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "PLAYUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.006457,
-    "pdl": 0.00406,
-    "dsh": 0.006457,
-    "dsl": 0.00406,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "1MBABYDOGEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0002416,
-    "pdl": 0.0001841,
-    "dsh": 0.0002416,
-    "dsl": 0.0001841,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "GLMUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.08866,
-    "pdl": 0.0692,
-    "dsh": 0.08866,
-    "dsl": 0.0692,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "LAYERUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.03936,
-    "pdl": 0.02869,
-    "dsh": 0.03936,
-    "dsl": 0.02869,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "BELUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.08595,
-    "pdl": 0.05926,
-    "dsh": 0.08595,
-    "dsl": 0.05926,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
    "POWRUSDT": {
     "state": "BEARISH",
     "pdh": 0.03868,
     "pdl": 0.03094,
     "dsh": 0.03868,
     "dsl": 0.03094,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "WCTUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02726,
-    "pdl": 0.02113,
-    "dsh": 0.02932,
-    "dsl": 0.02113,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "DUSKUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.05903,
-    "pdl": 0.04639,
-    "dsh": 0.05903,
-    "dsl": 0.04639,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "PROVEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1192,
-    "pdl": 0.0972,
-    "dsh": 0.1192,
-    "dsl": 0.0972,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22315,66 +22171,30 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "DEEPUSDT": {
+   "KERNELUSDT": {
     "state": "BEARISH",
-    "pdh": 0.01177,
-    "pdl": 0.00856,
-    "dsh": 0.01177,
-    "dsl": 0.00856,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "OGNUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01786,
-    "pdl": 0.01431,
-    "dsh": 0.0184,
-    "dsl": 0.01431,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "API3USDT": {
-    "state": "BEARISH",
-    "pdh": 0.1656,
-    "pdl": 0.1294,
-    "dsh": 0.1656,
-    "dsl": 0.1294,
+    "pdh": 0.04066,
+    "pdl": 0.03,
+    "dsh": 0.04066,
+    "dsl": 0.03,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "SKRUSDT": {
+   "PRLUSDT": {
     "state": "BEARISH",
-    "pdh": 0.008918,
-    "pdl": 0.006949,
-    "dsh": 0.008918,
-    "dsl": 0.006949,
+    "pdh": 0.06547,
+    "pdl": 0.04874,
+    "dsh": 0.06547,
+    "dsl": 0.04874,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "SQDUSDT": {
+   "C98USDT": {
     "state": "BEARISH",
-    "pdh": 0.01281,
-    "pdl": 0.01004,
-    "dsh": 0.01373,
-    "dsl": 0.01004,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "GENIUSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2564,
-    "pdl": 0.2203,
-    "dsh": 0.2564,
-    "dsl": 0.2203,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CHRUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01265,
-    "pdl": 0.00937,
-    "dsh": 0.01265,
-    "dsl": 0.00937,
+    "pdh": 0.00865,
+    "pdl": 0.00623,
+    "dsh": 0.00865,
+    "dsl": 0.00623,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22387,120 +22207,12 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "AIGENSYNUSDT": {
+   "DEEPUSDT": {
     "state": "BEARISH",
-    "pdh": 0.01369,
-    "pdl": 0.00984,
-    "dsh": 0.01369,
-    "dsl": 0.00984,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "STBLUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01893,
-    "pdl": 0.01457,
-    "dsh": 0.01893,
-    "dsl": 0.01457,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "MASKUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2644,
-    "pdl": 0.2059,
-    "dsh": 0.2652,
-    "dsl": 0.2059,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "AGLDUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.1267,
-    "pdl": 0.0953,
-    "dsh": 0.1267,
-    "dsl": 0.0953,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "COOKIEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.007155,
-    "pdl": 0.005016,
-    "dsh": 0.007155,
-    "dsl": 0.005016,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "MIRAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02928,
-    "pdl": 0.02133,
-    "dsh": 0.02928,
-    "dsl": 0.02133,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "TURTLEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02671,
-    "pdl": 0.02007,
-    "dsh": 0.02813,
-    "dsl": 0.02007,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ANIMEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.002128,
-    "pdl": 0.001649,
-    "dsh": 0.002128,
-    "dsl": 0.001649,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "YGGUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0212,
-    "pdl": 0.01619,
-    "dsh": 0.02192,
-    "dsl": 0.01619,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SAFEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.07817,
-    "pdl": 0.05075,
-    "dsh": 0.07817,
-    "dsl": 0.05075,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.06277,
-    "pdl": 0.04006,
-    "dsh": 0.06277,
-    "dsl": 0.04006,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ZORAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.003996,
-    "pdl": 0.003072,
-    "dsh": 0.003996,
-    "dsl": 0.003072,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "XVGUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.001476,
-    "pdl": 0.001123,
-    "dsh": 0.001476,
-    "dsl": 0.001123,
+    "pdh": 0.01177,
+    "pdl": 0.00856,
+    "dsh": 0.01177,
+    "dsl": 0.00856,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22513,6 +22225,186 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
+   "AGLDUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1267,
+    "pdl": 0.0953,
+    "dsh": 0.1267,
+    "dsl": 0.0953,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "DUSKUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.05903,
+    "pdl": 0.04639,
+    "dsh": 0.05903,
+    "dsl": 0.04639,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "DYMUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01037,
+    "pdl": 0.00754,
+    "dsh": 0.01098,
+    "dsl": 0.00754,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "BELUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.08595,
+    "pdl": 0.05926,
+    "dsh": 0.08595,
+    "dsl": 0.05926,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "WCTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02726,
+    "pdl": 0.02113,
+    "dsh": 0.02932,
+    "dsl": 0.02113,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "OGNUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01786,
+    "pdl": 0.01431,
+    "dsh": 0.0184,
+    "dsl": 0.01431,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "EDENUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04067,
+    "pdl": 0.02948,
+    "dsh": 0.04067,
+    "dsl": 0.02948,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "AIGENSYNUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01369,
+    "pdl": 0.00984,
+    "dsh": 0.01369,
+    "dsl": 0.00984,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "METISUSDT": {
+    "state": "BEARISH",
+    "pdh": 2.121,
+    "pdl": 1.544,
+    "dsh": 2.121,
+    "dsl": 1.544,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "STBLUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01893,
+    "pdl": 0.01457,
+    "dsh": 0.01893,
+    "dsl": 0.01457,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "LAYERUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03936,
+    "pdl": 0.02869,
+    "dsh": 0.03936,
+    "dsl": 0.02869,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "SAFEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.07817,
+    "pdl": 0.05075,
+    "dsh": 0.07817,
+    "dsl": 0.05075,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SQDUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01281,
+    "pdl": 0.01004,
+    "dsh": 0.01373,
+    "dsl": 0.01004,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "MASKUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.2644,
+    "pdl": 0.2059,
+    "dsh": 0.2652,
+    "dsl": 0.2059,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "GLMUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.08866,
+    "pdl": 0.0692,
+    "dsh": 0.08866,
+    "dsl": 0.0692,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "ATHUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.003408,
+    "pdl": 0.00222,
+    "dsh": 0.003408,
+    "dsl": 0.00222,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "MIRAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02928,
+    "pdl": 0.02133,
+    "dsh": 0.02928,
+    "dsl": 0.02133,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "PLAYUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.006457,
+    "pdl": 0.00406,
+    "dsh": 0.006457,
+    "dsl": 0.00406,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "XVGUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.001476,
+    "pdl": 0.001123,
+    "dsh": 0.001476,
+    "dsl": 0.001123,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "1MBABYDOGEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0002416,
+    "pdl": 0.0001841,
+    "dsh": 0.0002416,
+    "dsl": 0.0001841,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
    "SIGNUSDT": {
     "state": "BEARISH",
     "pdh": 0.008941,
@@ -22522,12 +22414,102 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "HOLOUSDT": {
+   "MANTAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.03878,
-    "pdl": 0.0289,
-    "dsh": 0.03878,
-    "dsl": 0.0289,
+    "pdh": 0.03219,
+    "pdl": 0.02336,
+    "dsh": 0.03649,
+    "dsl": 0.02336,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "TURTLEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02671,
+    "pdl": 0.02007,
+    "dsh": 0.02813,
+    "dsl": 0.02007,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "API3USDT": {
+    "state": "BEARISH",
+    "pdh": 0.1656,
+    "pdl": 0.1294,
+    "dsh": 0.1656,
+    "dsl": 0.1294,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ANIMEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.002128,
+    "pdl": 0.001649,
+    "dsh": 0.002128,
+    "dsl": 0.001649,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "COOKIEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.007155,
+    "pdl": 0.005016,
+    "dsh": 0.007155,
+    "dsl": 0.005016,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ARCUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02574,
+    "pdl": 0.02104,
+    "dsh": 0.02574,
+    "dsl": 0.02104,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SKRUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.008918,
+    "pdl": 0.006949,
+    "dsh": 0.008918,
+    "dsl": 0.006949,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "YGGUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0212,
+    "pdl": 0.01619,
+    "dsh": 0.02192,
+    "dsl": 0.01619,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "CHRUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01265,
+    "pdl": 0.00937,
+    "dsh": 0.01265,
+    "dsl": 0.00937,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "TRUTHUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.014711,
+    "pdl": 0.012603,
+    "dsh": 0.014711,
+    "dsl": 0.012603,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "ZORAUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.003996,
+    "pdl": 0.003072,
+    "dsh": 0.003996,
+    "dsl": 0.003072,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22540,12 +22522,39 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "ORDERUSDT": {
+   "GENIUSUSDT": {
     "state": "BEARISH",
-    "pdh": 0.02527,
-    "pdl": 0.01705,
-    "dsh": 0.02527,
-    "dsl": 0.01705,
+    "pdh": 0.2564,
+    "pdl": 0.2203,
+    "dsh": 0.2564,
+    "dsl": 0.2203,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "AIXBTUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.01225,
+    "pdl": 0.00924,
+    "dsh": 0.01225,
+    "dsl": 0.00924,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "HOLOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03878,
+    "pdl": 0.0289,
+    "dsh": 0.03878,
+    "dsl": 0.0289,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "BSVUSDT": {
+    "state": "BEARISH",
+    "pdh": 13.3,
+    "pdl": 10.55,
+    "dsh": 13.76,
+    "dsl": 10.55,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -22557,60 +22566,6 @@
     "dsl": 0.057,
     "swept_pdh": false,
     "swept_pdl": true
-   },
-   "ZRXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0752,
-    "pdl": 0.0592,
-    "dsh": 0.0763,
-    "dsl": 0.0592,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ASRUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.6034,
-    "pdl": 0.4627,
-    "dsh": 0.6034,
-    "dsl": 0.4627,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "BSVUSDT": {
-    "state": "BEARISH",
-    "pdh": 13.3,
-    "pdl": 10.55,
-    "dsh": 13.76,
-    "dsl": 10.55,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "IOTXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.002191,
-    "pdl": 0.001666,
-    "dsh": 0.002191,
-    "dsl": 0.001666,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "POLYXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02486,
-    "pdl": 0.01866,
-    "dsh": 0.02486,
-    "dsl": 0.01866,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "CROSSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.13459,
-    "pdl": 0.10116,
-    "dsh": 0.13459,
-    "dsl": 0.10116,
-    "swept_pdh": false,
-    "swept_pdl": false
    },
    "ACHUSDT": {
     "state": "BEARISH",
@@ -22630,30 +22585,66 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "USTCUSDT": {
+   "ASRUSDT": {
     "state": "BEARISH",
-    "pdh": 0.00359,
-    "pdl": 0.002699,
-    "dsh": 0.003826,
-    "dsl": 0.002699,
+    "pdh": 0.6034,
+    "pdl": 0.4627,
+    "dsh": 0.6034,
+    "dsl": 0.4627,
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "AIXBTUSDT": {
+   "ZRXUSDT": {
     "state": "BEARISH",
-    "pdh": 0.01225,
-    "pdl": 0.00924,
-    "dsh": 0.01225,
-    "dsl": 0.00924,
+    "pdh": 0.0752,
+    "pdl": 0.0592,
+    "dsh": 0.0763,
+    "dsl": 0.0592,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "HIVEUSDT": {
+   "ORDERUSDT": {
     "state": "BEARISH",
-    "pdh": 0.03285,
-    "pdl": 0.02553,
-    "dsh": 0.03385,
-    "dsl": 0.02553,
+    "pdh": 0.02527,
+    "pdl": 0.01705,
+    "dsh": 0.02527,
+    "dsl": 0.01705,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "POLYXUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.02486,
+    "pdl": 0.01866,
+    "dsh": 0.02486,
+    "dsl": 0.01866,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "IOTXUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.002191,
+    "pdl": 0.001666,
+    "dsh": 0.002191,
+    "dsl": 0.001666,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "CROSSUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.13459,
+    "pdl": 0.10116,
+    "dsh": 0.13459,
+    "dsl": 0.10116,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "SOLVUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.003941,
+    "pdl": 0.003067,
+    "dsh": 0.003941,
+    "dsl": 0.003067,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22666,6 +22657,15 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
+   "FLUIDUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.374,
+    "pdl": 1.079,
+    "dsh": 1.374,
+    "dsl": 1.079,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
    "AZTECUSDT": {
     "state": "BEARISH",
     "pdh": 0.00821,
@@ -22674,6 +22674,33 @@
     "dsl": 0.00591,
     "swept_pdh": false,
     "swept_pdl": true
+   },
+   "HIVEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.03285,
+    "pdl": 0.02553,
+    "dsh": 0.03385,
+    "dsl": 0.02553,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "CUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.06277,
+    "pdl": 0.04006,
+    "dsh": 0.06277,
+    "dsl": 0.04006,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "USTCUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.00359,
+    "pdl": 0.002699,
+    "dsh": 0.003826,
+    "dsl": 0.002699,
+    "swept_pdh": false,
+    "swept_pdl": false
    },
    "KNCUSDT": {
     "state": "BEARISH",
@@ -22702,6 +22729,24 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
+   "CTRUSDT": {
+    "state": "BULLISH",
+    "pdh": 0.01728,
+    "pdl": 0.014273,
+    "dsh": 0.01728,
+    "dsl": 0.014273,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "ALPINEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.2345,
+    "pdl": 0.1712,
+    "dsh": 0.2439,
+    "dsl": 0.1712,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
    "MAVIAUSDT": {
     "state": "BEARISH",
     "pdh": 0.02044,
@@ -22711,12 +22756,12 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "SOLVUSDT": {
+   "AEVOUSDT": {
     "state": "BEARISH",
-    "pdh": 0.003941,
-    "pdl": 0.003067,
-    "dsh": 0.003941,
-    "dsl": 0.003067,
+    "pdh": 0.01557,
+    "pdl": 0.01157,
+    "dsh": 0.01605,
+    "dsl": 0.01157,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22729,30 +22774,21 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "ALPINEUSDT": {
+   "UMAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.2345,
-    "pdl": 0.1712,
-    "dsh": 0.2439,
-    "dsl": 0.1712,
+    "pdh": 0.2236,
+    "pdl": 0.1713,
+    "dsh": 0.2236,
+    "dsl": 0.1713,
     "swept_pdh": false,
-    "swept_pdl": false
+    "swept_pdl": true
    },
-   "TRUTHUSDT": {
+   "ARPAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.014711,
-    "pdl": 0.012603,
-    "dsh": 0.014711,
-    "dsl": 0.012603,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "CTRUSDT": {
-    "state": "BULLISH",
-    "pdh": 0.01728,
-    "pdl": 0.014273,
-    "dsh": 0.01728,
-    "dsl": 0.014273,
+    "pdh": 0.007386,
+    "pdl": 0.005993,
+    "dsh": 0.007386,
+    "dsl": 0.005993,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22765,39 +22801,21 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
+   "DATAIPUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.07,
+    "pdl": 0.0498,
+    "dsh": 0.07,
+    "dsl": 0.0498,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
    "ANKRUSDT": {
     "state": "BEARISH",
     "pdh": 0.003007,
     "pdl": 0.002325,
     "dsh": 0.003007,
     "dsl": 0.002325,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "AEVOUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01557,
-    "pdl": 0.01157,
-    "dsh": 0.01605,
-    "dsl": 0.01157,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "SAPIENUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.03143,
-    "pdl": 0.02347,
-    "dsh": 0.03143,
-    "dsl": 0.02347,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "ARPAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.007386,
-    "pdl": 0.005993,
-    "dsh": 0.007386,
-    "dsl": 0.005993,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22810,42 +22828,6 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "OGUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.57,
-    "pdl": 1.208,
-    "dsh": 1.647,
-    "dsl": 1.208,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "DATAIPUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.07,
-    "pdl": 0.0498,
-    "dsh": 0.07,
-    "dsl": 0.0498,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "UMAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2236,
-    "pdl": 0.1713,
-    "dsh": 0.2236,
-    "dsl": 0.1713,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "FLUIDUSDT": {
-    "state": "BEARISH",
-    "pdh": 1.374,
-    "pdl": 1.079,
-    "dsh": 1.374,
-    "dsl": 1.079,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
    "1000XECUSDT": {
     "state": "BEARISH",
     "pdh": 0.004917,
@@ -22855,21 +22837,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "AWEUSDT": {
+   "SAPIENUSDT": {
     "state": "BEARISH",
-    "pdh": 0.04489,
-    "pdl": 0.03283,
-    "dsh": 0.04849,
-    "dsl": 0.03283,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "AVAUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.2083,
-    "pdl": 0.1607,
-    "dsh": 0.2083,
-    "dsl": 0.1607,
+    "pdh": 0.03143,
+    "pdl": 0.02347,
+    "dsh": 0.03143,
+    "dsl": 0.02347,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -22891,24 +22864,6 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "AUCTIONUSDT": {
-    "state": "BEARISH",
-    "pdh": 2.398,
-    "pdl": 1.871,
-    "dsh": 2.512,
-    "dsl": 1.871,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "SPELLUSDT": {
-    "state": "BEARISH",
-    "pdh": 5.62e-05,
-    "pdl": 4.41e-05,
-    "dsh": 5.62e-05,
-    "dsl": 4.41e-05,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
    "BANDUSDT": {
     "state": "BEARISH",
     "pdh": 0.1472,
@@ -22918,12 +22873,48 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "1000CATUSDT": {
+   "XNYUSDT": {
     "state": "BEARISH",
-    "pdh": 0.001334,
-    "pdl": 0.00096,
-    "dsh": 0.001334,
-    "dsl": 0.00096,
+    "pdh": 0.004248,
+    "pdl": 0.003,
+    "dsh": 0.004569,
+    "dsl": 0.003,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "AUCTIONUSDT": {
+    "state": "BEARISH",
+    "pdh": 2.398,
+    "pdl": 1.871,
+    "dsh": 2.512,
+    "dsl": 1.871,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "1000000MOGUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.07682,
+    "pdl": 0.06191,
+    "dsh": 0.07682,
+    "dsl": 0.06191,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "OGUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.57,
+    "pdl": 1.208,
+    "dsh": 1.647,
+    "dsl": 1.208,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "AWEUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04489,
+    "pdl": 0.03283,
+    "dsh": 0.04849,
+    "dsl": 0.03283,
     "swept_pdh": false,
     "swept_pdl": false
    },
@@ -22945,12 +22936,21 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "1000000MOGUSDT": {
+   "AVAUSDT": {
     "state": "BEARISH",
-    "pdh": 0.07682,
-    "pdl": 0.06191,
-    "dsh": 0.07682,
-    "dsl": 0.06191,
+    "pdh": 0.2083,
+    "pdl": 0.1607,
+    "dsh": 0.2083,
+    "dsl": 0.1607,
+    "swept_pdh": false,
+    "swept_pdl": false
+   },
+   "STEEMUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04211,
+    "pdl": 0.03353,
+    "dsh": 0.04211,
+    "dsl": 0.03353,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -22963,6 +22963,24 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
+   "CELRUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.001805,
+    "pdl": 0.001405,
+    "dsh": 0.001805,
+    "dsl": 0.001405,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "LQTYUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1354,
+    "pdl": 0.1016,
+    "dsh": 0.1354,
+    "dsl": 0.1016,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
    "BANANAUSDT": {
     "state": "BEARISH",
     "pdh": 2.655,
@@ -22972,21 +22990,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "STEEMUSDT": {
+   "WETUSDT": {
     "state": "BEARISH",
-    "pdh": 0.04211,
-    "pdl": 0.03353,
-    "dsh": 0.04211,
-    "dsl": 0.03353,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "CELRUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.001805,
-    "pdl": 0.001405,
-    "dsh": 0.001805,
-    "dsl": 0.001405,
+    "pdh": 0.03609,
+    "pdl": 0.02858,
+    "dsh": 0.03609,
+    "dsl": 0.02858,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -23008,12 +23017,12 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "RPLUSDT": {
+   "JOEUSDT": {
     "state": "BEARISH",
-    "pdh": 1.214,
-    "pdl": 0.944,
-    "dsh": 1.214,
-    "dsl": 0.944,
+    "pdh": 0.01873,
+    "pdl": 0.01406,
+    "dsh": 0.01951,
+    "dsl": 0.01406,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -23026,14 +23035,14 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "LQTYUSDT": {
+   "CARVUSDT": {
     "state": "BEARISH",
-    "pdh": 0.1354,
-    "pdl": 0.1016,
-    "dsh": 0.1354,
-    "dsl": 0.1016,
+    "pdh": 0.02317,
+    "pdl": 0.01693,
+    "dsh": 0.02414,
+    "dsl": 0.01693,
     "swept_pdh": false,
-    "swept_pdl": true
+    "swept_pdl": false
    },
    "ACUUSDT": {
     "state": "BEARISH",
@@ -23053,41 +23062,14 @@
     "swept_pdh": false,
     "swept_pdl": false
    },
-   "WETUSDT": {
+   "1000CATUSDT": {
     "state": "BEARISH",
-    "pdh": 0.03609,
-    "pdl": 0.02858,
-    "dsh": 0.03609,
-    "dsl": 0.02858,
+    "pdh": 0.001334,
+    "pdl": 0.00096,
+    "dsh": 0.001334,
+    "dsl": 0.00096,
     "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "FLUXUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.04654,
-    "pdl": 0.03607,
-    "dsh": 0.04654,
-    "dsl": 0.03607,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "ALCHUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.02758,
-    "pdl": 0.01843,
-    "dsh": 0.02758,
-    "dsl": 0.01843,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "CETUSUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01484,
-    "pdl": 0.01158,
-    "dsh": 0.01484,
-    "dsl": 0.01158,
-    "swept_pdh": false,
-    "swept_pdl": true
+    "swept_pdl": false
    },
    "MOCAUSDT": {
     "state": "BEARISH",
@@ -23095,6 +23077,15 @@
     "pdl": 0.004153,
     "dsh": 0.00529,
     "dsl": 0.004153,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "RPLUSDT": {
+    "state": "BEARISH",
+    "pdh": 1.214,
+    "pdl": 0.944,
+    "dsh": 1.214,
+    "dsl": 0.944,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -23107,6 +23098,24 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
+   "DOLOUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0177,
+    "pdl": 0.0138,
+    "dsh": 0.0177,
+    "dsl": 0.0138,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "FLUXUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.04654,
+    "pdl": 0.03607,
+    "dsh": 0.04654,
+    "dsl": 0.03607,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
    "ASTRUSDT": {
     "state": "BEARISH",
     "pdh": 0.004187,
@@ -23116,41 +23125,23 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "CARVUSDT": {
+   "CETUSUSDT": {
     "state": "BEARISH",
-    "pdh": 0.02317,
-    "pdl": 0.01693,
-    "dsh": 0.02414,
-    "dsl": 0.01693,
-    "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "JOEUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.01873,
-    "pdl": 0.01406,
-    "dsh": 0.01951,
-    "dsl": 0.01406,
+    "pdh": 0.01484,
+    "pdl": 0.01158,
+    "dsh": 0.01484,
+    "dsl": 0.01158,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "XNYUSDT": {
+   "MTLUSDT": {
     "state": "BEARISH",
-    "pdh": 0.004248,
-    "pdl": 0.003,
-    "dsh": 0.004569,
-    "dsl": 0.003,
+    "pdh": 0.1941,
+    "pdl": 0.153,
+    "dsh": 0.2031,
+    "dsl": 0.153,
     "swept_pdh": false,
-    "swept_pdl": false
-   },
-   "SLPUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0004011,
-    "pdl": 0.0003078,
-    "dsh": 0.0004011,
-    "dsl": 0.0003078,
-    "swept_pdh": false,
-    "swept_pdl": false
+    "swept_pdl": true
    },
    "WAXPUSDT": {
     "state": "BEARISH",
@@ -23158,15 +23149,6 @@
     "pdl": 0.002619,
     "dsh": 0.003196,
     "dsl": 0.002619,
-    "swept_pdh": false,
-    "swept_pdl": true
-   },
-   "DOLOUSDT": {
-    "state": "BEARISH",
-    "pdh": 0.0177,
-    "pdl": 0.0138,
-    "dsh": 0.0177,
-    "dsl": 0.0138,
     "swept_pdh": false,
     "swept_pdl": true
    },
@@ -23178,6 +23160,24 @@
     "dsl": 0.168,
     "swept_pdh": false,
     "swept_pdl": true
+   },
+   "FRAXUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.1853,
+    "pdl": 0.1514,
+    "dsh": 0.1853,
+    "dsl": 0.1514,
+    "swept_pdh": false,
+    "swept_pdl": true
+   },
+   "SLPUSDT": {
+    "state": "BEARISH",
+    "pdh": 0.0004011,
+    "pdl": 0.0003078,
+    "dsh": 0.0004011,
+    "dsl": 0.0003078,
+    "swept_pdh": false,
+    "swept_pdl": false
    },
    "PUNDIXUSDT": {
     "state": "BEARISH",
@@ -23197,26 +23197,26 @@
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "MTLUSDT": {
+   "SPELLUSDT": {
     "state": "BEARISH",
-    "pdh": 0.1941,
-    "pdl": 0.153,
-    "dsh": 0.2031,
-    "dsl": 0.153,
+    "pdh": 5.62e-05,
+    "pdl": 4.41e-05,
+    "dsh": 5.62e-05,
+    "dsl": 4.41e-05,
     "swept_pdh": false,
     "swept_pdl": true
    },
-   "FRAXUSDT": {
+   "ALCHUSDT": {
     "state": "BEARISH",
-    "pdh": 0.1853,
-    "pdl": 0.1514,
-    "dsh": 0.1853,
-    "dsl": 0.1514,
+    "pdh": 0.02758,
+    "pdl": 0.01843,
+    "dsh": 0.02758,
+    "dsl": 0.01843,
     "swept_pdh": false,
     "swept_pdl": true
    }
   },
-  "t": "2026-12-06 02:31"
+  "t": "2026-12-06 02:34"
  },
- "updated": "2026-12-06 02:31:29.557167+05:30"
+ "updated": "2026-12-06 02:34:52.205614+05:30"
 }
