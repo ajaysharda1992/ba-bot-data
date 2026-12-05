@@ -4389,7 +4389,7 @@
     "f240": 47.555964686831004
    }
   ],
-  "t": "2026-12-05 23:31"
+  "t": "2026-12-05 23:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 284
    }
   ],
-  "t": "2026-12-05 23:31"
+  "t": "2026-12-05 23:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-05",
@@ -13926,41 +13926,13 @@
    "stale_bos": 154,
    "not_in_zone": 81,
    "no_4h_structure": 8,
-   "no_choch_fresh": 3,
    "no_choch_struct": 2,
-   "t": "2026-12-05 23:19",
+   "no_choch_fresh": 3,
+   "t": "2026-12-05 23:34",
    "signals": 1,
    "universe": 504
   },
   "feed": [
-   {
-    "t": "2026-12-05 23:06",
-    "kind": "CROSS",
-    "sym": "CARVUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.017815 rr 1.93 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-05 23:06",
-    "kind": "CROSS",
-    "sym": "SLPUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.00032505 rr 1.76 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-05 23:06",
-    "kind": "CROSS",
-    "sym": "WAXPUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.0025835 rr 2.08 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-05 23:06",
-    "kind": "CROSS",
-    "sym": "BNTUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.1696 rr 1.77 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-05 23:06",
     "kind": "CROSS",
@@ -14212,6 +14184,34 @@
     "sym": "CETUSUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.011965 rr 1.84 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-05 23:34",
+    "kind": "RADAR",
+    "sym": "PAXGUSDT",
+    "dir": "SHORT",
+    "text": "REJECTING 3766.91 | px 3752.59"
+   },
+   {
+    "t": "2026-12-05 23:34",
+    "kind": "CROSS",
+    "sym": "THETAUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.10375 rr 1.53 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-05 23:34",
+    "kind": "CROSS",
+    "sym": "MAGICUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.05914 rr 2.48 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-05 23:34",
+    "kind": "CROSS",
+    "sym": "ATUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.03982 rr 2.66 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -15222,8 +15222,8 @@
    },
    "PAXGUSDT": {
     "key": "SHORT:3766.91",
-    "stage": "IN_ZONE",
-    "ts": 1796492968.976696
+    "stage": "REJECTING",
+    "ts": 1796493873.5838892
    },
    "SAFEUSDT": {
     "key": "LONG:0.06806",
@@ -17222,8 +17222,8 @@
     "ts": 1796486677.552088
    },
    "MAGICUSDT": {
-    "key": "MAGICUSDT|SHORT|1796488199999",
-    "ts": 1796489374.2198787
+    "key": "MAGICUSDT|LONG|1796489999999",
+    "ts": 1796493873.5838892
    },
    "LABUSDT": {
     "key": "LABUSDT|SHORT|1796461199999",
@@ -17566,8 +17566,8 @@
     "ts": 1796492069.8106978
    },
    "THETAUSDT": {
-    "key": "THETAUSDT|SHORT|1796486399999",
-    "ts": 1796489374.2198787
+    "key": "THETAUSDT|LONG|1796489999999",
+    "ts": 1796493873.5838892
    },
    "PNUTUSDT": {
     "key": "PNUTUSDT|LONG|1796491799999",
@@ -17702,8 +17702,8 @@
     "ts": 1796473166.636925
    },
    "ATUSDT": {
-    "key": "ATUSDT|SHORT|1796460299999",
-    "ts": 1796460578.217537
+    "key": "ATUSDT|LONG|1796493599999",
+    "ts": 1796493873.5838892
    },
    "GWEIUSDT": {
     "key": "GWEIUSDT|SHORT|1796424299999",
@@ -23216,7 +23216,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-05 23:31"
+  "t": "2026-12-05 23:34"
  },
- "updated": "2026-12-05 23:31:20.974267+05:30"
+ "updated": "2026-12-05 23:34:36.548871+05:30"
 }
