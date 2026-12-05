@@ -4389,7 +4389,7 @@
     "f240": 43.742813030888286
    }
   ],
-  "t": "2026-12-05 07:31"
+  "t": "2026-12-05 07:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 293
    }
   ],
-  "t": "2026-12-05 07:31"
+  "t": "2026-12-05 07:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-05",
@@ -13925,20 +13925,14 @@
    "magnet_no_sweep": 361,
    "stale_bos": 33,
    "not_in_zone": 69,
-   "no_choch_struct": 2,
+   "no_choch_fresh": 1,
+   "no_choch_struct": 1,
    "magnet_overshoot": 1,
-   "t": "2026-12-05 07:19",
+   "t": "2026-12-05 07:34",
    "signals": 0,
    "universe": 466
   },
   "feed": [
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "RSRUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0010995 rr 5.36 (with 4H trend)"
-   },
    {
     "t": "2026-12-05 05:34",
     "kind": "CROSS",
@@ -14211,6 +14205,13 @@
     "sym": "BTRUSDT",
     "dir": "LONG",
     "text": "MAGNET APPROACHING 0.04033 | px 0.04113"
+   },
+   {
+    "t": "2026-12-05 07:34",
+    "kind": "RADAR",
+    "sym": "FFUSDT",
+    "dir": "LONG",
+    "text": "REJECTING 0.07881 | px 0.08105"
    }
   ],
   "radar_state": {
@@ -14556,8 +14557,8 @@
    },
    "FFUSDT": {
     "key": "LONG:0.07881",
-    "stage": "IN_ZONE",
-    "ts": 1796425473.5900912
+    "stage": "REJECTING",
+    "ts": 1796436270.8085735
    },
    "PHAUSDT": {
     "key": "SHORT:0.02897",
@@ -22918,7 +22919,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-05 07:31"
+  "t": "2026-12-05 07:34"
  },
- "updated": "2026-12-05 07:31:16.153404+05:30"
+ "updated": "2026-12-05 07:34:31.742023+05:30"
 }
