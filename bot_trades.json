@@ -4389,7 +4389,7 @@
     "f240": 47.736956215771166
    }
   ],
-  "t": "2026-12-05 06:01"
+  "t": "2026-12-05 06:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 297
    }
   ],
-  "t": "2026-12-05 06:01"
+  "t": "2026-12-05 06:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-05",
@@ -13925,35 +13925,13 @@
    "magnet_no_sweep": 361,
    "stale_bos": 33,
    "not_in_zone": 69,
-   "no_choch_fresh": 1,
-   "no_choch_struct": 1,
+   "no_choch_struct": 2,
    "magnet_overshoot": 1,
-   "t": "2026-12-05 05:49",
+   "t": "2026-12-05 06:04",
    "signals": 0,
    "universe": 466
   },
   "feed": [
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "RAREUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.010515 rr 2.79 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "RENDERUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.135 rr 4.48 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "SSVUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 2.009 rr 3.33 (with 4H trend)"
-   },
    {
     "t": "2026-12-05 05:34",
     "kind": "CROSS",
@@ -14212,6 +14190,27 @@
     "sym": "BTRUSDT",
     "dir": "LONG",
     "text": "MAGNET APPROACHING 0.04033 | px 0.04102"
+   },
+   {
+    "t": "2026-12-05 06:04",
+    "kind": "RADAR",
+    "sym": "STRKUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.0442 | px 0.03498"
+   },
+   {
+    "t": "2026-12-05 06:04",
+    "kind": "RADAR",
+    "sym": "OUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET SWEEPING 0.6839 | px 0.7079"
+   },
+   {
+    "t": "2026-12-05 06:04",
+    "kind": "RADAR",
+    "sym": "KAVAUSDT",
+    "dir": "LONG",
+    "text": "MAGNET REJECTING 0.02646 | px 0.0267"
    }
   ],
   "radar_state": {
@@ -14266,9 +14265,9 @@
     "ts": 1795505672.769127
    },
    "STRKUSDT": {
-    "key": "LONG:0.02444",
-    "stage": "IN_ZONE",
-    "ts": 1796360675.0722654
+    "key": "SHORT:0.0442",
+    "stage": "APPROACHING",
+    "ts": 1796430874.41899
    },
    "RENDERUSDT": {
     "key": "LONG:1.187",
@@ -15002,8 +15001,8 @@
    },
    "KAVAUSDT": {
     "key": "LONG:0.02646",
-    "stage": "APPROACHING",
-    "ts": 1796429966.5781438
+    "stage": "REJECTING",
+    "ts": 1796430874.41899
    },
    "IOTAUSDT": {
     "key": "SHORT:0.03362",
@@ -15247,8 +15246,8 @@
    },
    "OUSDT": {
     "key": "SHORT:0.6839",
-    "stage": "APPROACHING",
-    "ts": 1796406575.8763933
+    "stage": "SWEEPING",
+    "ts": 1796430874.41899
    },
    "SKRUSDT": {
     "key": "SHORT:0.009867",
@@ -22919,7 +22918,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-05 06:01"
+  "t": "2026-12-05 06:04"
  },
- "updated": "2026-12-05 06:01:06.525220+05:30"
+ "updated": "2026-12-05 06:04:36.610010+05:30"
 }
