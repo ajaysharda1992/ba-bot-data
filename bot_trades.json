@@ -4389,7 +4389,7 @@
     "f240": 45.64546473795812
    }
   ],
-  "t": "2026-12-05 06:16"
+  "t": "2026-12-05 06:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 297
    }
   ],
-  "t": "2026-12-05 06:16"
+  "t": "2026-12-05 06:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-05",
@@ -13927,39 +13927,11 @@
    "not_in_zone": 69,
    "no_choch_struct": 2,
    "magnet_overshoot": 1,
-   "t": "2026-12-05 06:04",
+   "t": "2026-12-05 06:19",
    "signals": 0,
    "universe": 466
   },
   "feed": [
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "PENDLEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.075 rr 5.89 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "CAKEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.34715 rr 4.73 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "CHIPUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.02295 rr 6.24 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-05 05:34",
-    "kind": "CROSS",
-    "sym": "KAITOUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.1358 rr 5.43 (with 4H trend)"
-   },
    {
     "t": "2026-12-05 05:34",
     "kind": "CROSS",
@@ -14211,6 +14183,34 @@
     "sym": "KAVAUSDT",
     "dir": "LONG",
     "text": "MAGNET REJECTING 0.02646 | px 0.0267"
+   },
+   {
+    "t": "2026-12-05 06:19",
+    "kind": "CROSS",
+    "sym": "XAGUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 46.215 rr 2.79 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-05 06:19",
+    "kind": "RADAR",
+    "sym": "AIOTUSDT",
+    "dir": "LONG",
+    "text": "REJECTING 0.07291 | px 0.07644"
+   },
+   {
+    "t": "2026-12-05 06:19",
+    "kind": "RADAR",
+    "sym": "KAVAUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 0.02646 | px 0.02625"
+   },
+   {
+    "t": "2026-12-05 06:19",
+    "kind": "RADAR",
+    "sym": "SOMIUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.1061 | px 0.1132"
    }
   ],
   "radar_state": {
@@ -14666,8 +14666,8 @@
    },
    "SOMIUSDT": {
     "key": "LONG:0.1061",
-    "stage": "APPROACHING",
-    "ts": 1796414679.5456474
+    "stage": "IN_ZONE",
+    "ts": 1796431760.0610347
    },
    "XTZUSDT": {
     "key": "LONG:0.2146",
@@ -15001,8 +15001,8 @@
    },
    "KAVAUSDT": {
     "key": "LONG:0.02646",
-    "stage": "REJECTING",
-    "ts": 1796430874.41899
+    "stage": "SWEEPING",
+    "ts": 1796431760.0610347
    },
    "IOTAUSDT": {
     "key": "SHORT:0.03362",
@@ -15211,8 +15211,8 @@
    },
    "AIOTUSDT": {
     "key": "LONG:0.07291",
-    "stage": "IN_ZONE",
-    "ts": 1796418279.4973073
+    "stage": "REJECTING",
+    "ts": 1796431760.0610347
    },
    "METUSDT": {
     "key": "LONG:0.2592",
@@ -16709,8 +16709,8 @@
     "ts": 1796425473.5900912
    },
    "XAGUSDT": {
-    "key": "XAGUSDT|LONG|1796400899999",
-    "ts": 1796404771.1083243
+    "key": "XAGUSDT|LONG|1796431499999",
+    "ts": 1796431760.0610347
    },
    "BZUSDT": {
     "key": "BZUSDT|SHORT|1796424299999",
@@ -22918,7 +22918,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-05 06:16"
+  "t": "2026-12-05 06:19"
  },
- "updated": "2026-12-05 06:16:13.154073+05:30"
+ "updated": "2026-12-05 06:19:22.859957+05:30"
 }
