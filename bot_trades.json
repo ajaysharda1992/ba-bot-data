@@ -4389,7 +4389,7 @@
     "f240": 52.93383235097323
    }
   ],
-  "t": "2026-12-08 12:16"
+  "t": "2026-12-08 12:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 279
    }
   ],
-  "t": "2026-12-08 12:16"
+  "t": "2026-12-08 12:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-08",
@@ -13927,56 +13927,14 @@
    "stale_bos": 125,
    "not_in_zone": 113,
    "no_4h_structure": 7,
+   "no_choch_struct": 2,
    "no_choch_fresh": 3,
    "magnet_overshoot": 1,
-   "no_choch_struct": 2,
-   "t": "2026-12-08 12:04",
+   "t": "2026-12-08 12:19",
    "signals": 0,
    "universe": 395
   },
   "feed": [
-   {
-    "t": "2026-12-08 11:49",
-    "kind": "CROSS",
-    "sym": "SAHARAUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.00369 rr 2.33 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-08 11:49",
-    "kind": "CROSS",
-    "sym": "PLUMEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.008775 rr 4.65 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-08 11:49",
-    "kind": "CROSS",
-    "sym": "AIXBTUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.01058 rr 2.39 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-08 11:49",
-    "kind": "CROSS",
-    "sym": "DEXEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.9245 rr 5.79 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-08 11:49",
-    "kind": "CROSS",
-    "sym": "ORCAUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 1.0495 rr 4.55 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-08 11:49",
-    "kind": "CROSS",
-    "sym": "EDGEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.15395 rr 1.51 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-08 11:49",
     "kind": "CROSS",
@@ -14214,6 +14172,48 @@
     "sym": "METISUSDT",
     "dir": "LONG",
     "text": "EM1 entry 1.8025 rr 2.42 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-08 12:19",
+    "kind": "RADAR",
+    "sym": "BLESSUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.009699 | px 0.016974"
+   },
+   {
+    "t": "2026-12-08 12:19",
+    "kind": "CROSS",
+    "sym": "STABLEUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0164075 rr 6.51 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-08 12:19",
+    "kind": "RADAR",
+    "sym": "PENDLEUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.8644 | px 0.9371"
+   },
+   {
+    "t": "2026-12-08 12:19",
+    "kind": "RADAR",
+    "sym": "BASEDUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.04451 | px 0.03761"
+   },
+   {
+    "t": "2026-12-08 12:19",
+    "kind": "CROSS",
+    "sym": "KMNOUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.018865 rr 1.87 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-08 12:19",
+    "kind": "CROSS",
+    "sym": "UBUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.08954 rr 2.93 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -15074,8 +15074,8 @@
    },
    "BLESSUSDT": {
     "key": "LONG:0.009699",
-    "stage": "APPROACHING",
-    "ts": 1796711669.9716642
+    "stage": "IN_ZONE",
+    "ts": 1796712572.3482578
    },
    "TUSDT": {
     "key": "LONG:0.00341",
@@ -15284,8 +15284,8 @@
    },
    "PENDLEUSDT": {
     "key": "LONG:0.8644",
-    "stage": "IN_ZONE",
-    "ts": 1796703565.1356063
+    "stage": "APPROACHING",
+    "ts": 1796712572.3482578
    },
    "SPACEUSDT": {
     "key": "SHORT:0.007317",
@@ -15363,9 +15363,9 @@
     "ts": 1796253559.544495
    },
    "BASEDUSDT": {
-    "key": "LONG:0.03591",
+    "key": "SHORT:0.04451",
     "stage": "APPROACHING",
-    "ts": 1796427261.3944387
+    "ts": 1796712572.3482578
    },
    "UBUSDT": {
     "key": "LONG:0.10225",
@@ -17077,8 +17077,8 @@
     "ts": 1796709867.023115
    },
    "KMNOUSDT": {
-    "key": "KMNOUSDT|SHORT|1796703299999",
-    "ts": 1796703565.1356063
+    "key": "KMNOUSDT|LONG|1796709599999",
+    "ts": 1796712572.3482578
    },
    "1000LUNCUSDT": {
     "key": "1000LUNCUSDT|LONG|1796701499999",
@@ -17557,8 +17557,8 @@
     "ts": 1796708976.0091665
    },
    "UBUSDT": {
-    "key": "UBUSDT|SHORT|1796698799999",
-    "ts": 1796703565.1356063
+    "key": "UBUSDT|LONG|1796710499999",
+    "ts": 1796712572.3482578
    },
    "DOODUSDT": {
     "key": "DOODUSDT|LONG|1796677199999",
@@ -17801,8 +17801,8 @@
     "ts": 1796693668.8734667
    },
    "STABLEUSDT": {
-    "key": "STABLEUSDT|LONG|1796701499999",
-    "ts": 1796701759.0753665
+    "key": "STABLEUSDT|SHORT|1796712299999",
+    "ts": 1796712572.3482578
    },
    "ZEREBROUSDT": {
     "key": "ZEREBROUSDT|LONG|1796656499999",
@@ -22287,7 +22287,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-08 12:16"
+  "t": "2026-12-08 12:19"
  },
- "updated": "2026-12-08 12:16:13.917459+05:30"
+ "updated": "2026-12-08 12:19:36.662728+05:30"
 }
