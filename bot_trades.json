@@ -4389,7 +4389,7 @@
     "f240": 52.56986442074677
    }
   ],
-  "t": "2026-12-09 12:16"
+  "t": "2026-12-09 12:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 242
    }
   ],
-  "t": "2026-12-09 12:16"
+  "t": "2026-12-09 12:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-09",
@@ -13926,48 +13926,13 @@
    "no_4h_structure": 3,
    "not_in_zone": 40,
    "magnet_no_sweep": 149,
-   "no_choch_struct": 3,
-   "no_choch_fresh": 1,
-   "t": "2026-12-09 12:04",
+   "no_choch_fresh": 3,
+   "no_choch_struct": 1,
+   "t": "2026-12-09 12:19",
    "signals": 0,
    "universe": 388
   },
   "feed": [
-   {
-    "t": "2026-12-09 11:34",
-    "kind": "RADAR",
-    "sym": "AWEUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 0.03517 | px 0.04077"
-   },
-   {
-    "t": "2026-12-09 11:34",
-    "kind": "CROSS",
-    "sym": "AKTUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.41045 rr 7.52 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-09 11:34",
-    "kind": "CROSS",
-    "sym": "BASEDUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.036105 rr 8.4 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-09 11:34",
-    "kind": "CROSS",
-    "sym": "RAVEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.07735 rr 3.6 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-09 11:34",
-    "kind": "CROSS",
-    "sym": "BEAMXUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.003397 rr 5.04 (with 4H trend)"
-   },
    {
     "t": "2026-12-09 11:49",
     "kind": "CROSS",
@@ -14212,6 +14177,41 @@
     "sym": "CHZUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.007035 rr 8.31 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-09 12:19",
+    "kind": "RADAR",
+    "sym": "UNIUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 3.473 | px 3.782"
+   },
+   {
+    "t": "2026-12-09 12:19",
+    "kind": "CROSS",
+    "sym": "PROVEUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.105 rr 1.54 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-09 12:19",
+    "kind": "RADAR",
+    "sym": "ERAUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.03753 | px 0.04714"
+   },
+   {
+    "t": "2026-12-09 12:19",
+    "kind": "RADAR",
+    "sym": "PARTIUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.0281 | px 0.02969"
+   },
+   {
+    "t": "2026-12-09 12:19",
+    "kind": "CROSS",
+    "sym": "ORCAUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 1.0255 rr 13.24 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -15127,8 +15127,8 @@
    },
    "PARTIUSDT": {
     "key": "LONG:0.0281",
-    "stage": "APPROACHING",
-    "ts": 1796789062.9096978
+    "stage": "IN_ZONE",
+    "ts": 1796798981.091421
    },
    "BRUSDT": {
     "key": "SHORT:0.264",
@@ -15332,8 +15332,8 @@
    },
    "ERAUSDT": {
     "key": "LONG:0.03753",
-    "stage": "IN_ZONE",
-    "ts": 1796784568.7833736
+    "stage": "APPROACHING",
+    "ts": 1796798981.091421
    },
    "AEROUSDT": {
     "key": "LONG:0.2781",
@@ -16162,8 +16162,8 @@
    },
    "UNIUSDT": {
     "key": "LONG:3.473",
-    "stage": "APPROACHING",
-    "ts": 1796788171.81252
+    "stage": "IN_ZONE",
+    "ts": 1796798981.091421
    },
    "VTHOUSDT": {
     "key": "LONG:0.0003998",
@@ -17172,8 +17172,8 @@
     "ts": 1796789970.7770607
    },
    "PROVEUSDT": {
-    "key": "PROVEUSDT|SHORT|1796777999999",
-    "ts": 1796779172.9286165
+    "key": "PROVEUSDT|SHORT|1796794199999",
+    "ts": 1796798981.091421
    },
    "ARKUSDT": {
     "key": "ARKUSDT|SHORT|1796783399999",
@@ -17380,8 +17380,8 @@
     "ts": 1796780064.7106924
    },
    "ORCAUSDT": {
-    "key": "ORCAUSDT|SHORT|1796782499999",
-    "ts": 1796782770.9926832
+    "key": "ORCAUSDT|LONG|1796798699999",
+    "ts": 1796798981.091421
    },
    "IMXUSDT": {
     "key": "IMXUSDT|SHORT|1796779799999",
@@ -18903,7 +18903,7 @@
     "dsh": 0.16998,
     "dsl": 0.10501,
     "swept_pdh": false,
-    "swept_pdl": false
+    "swept_pdl": true
    },
    "RIVERUSDT": {
     "state": "BEARISH",
@@ -19226,7 +19226,7 @@
     "pdl": 0.036,
     "dsh": 0.04342,
     "dsl": 0.02811,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "ARBUSDT": {
@@ -19704,7 +19704,7 @@
     "dsh": 0.0005045,
     "dsl": 0.000319,
     "swept_pdh": false,
-    "swept_pdl": false
+    "swept_pdl": true
    },
    "FARTCOINUSDT": {
     "state": "BEARISH",
@@ -22227,7 +22227,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-09 12:16"
+  "t": "2026-12-09 12:19"
  },
- "updated": "2026-12-09 12:16:20.133127+05:30"
+ "updated": "2026-12-09 12:19:44.986535+05:30"
 }
