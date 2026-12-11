@@ -4389,7 +4389,7 @@
     "f240": 51.034368422254474
    }
   ],
-  "t": "2026-12-12 01:31"
+  "t": "2026-12-12 01:33"
  },
  "liq": {
   "setups": [
@@ -4754,10 +4754,10 @@
     "_leg_end": 284
    }
   ],
-  "t": "2026-12-12 01:31"
+  "t": "2026-12-12 01:33"
  },
  "day_r": 0.0,
- "cur_day": "2026-12-11",
+ "cur_day": "2026-12-12",
  "qml_day_r": 0.0,
  "qml_cur_day": "2026-12-12",
  "live": {
@@ -22211,7 +22211,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-12 01:31"
+  "t": "2026-12-12 01:33"
  },
  "sweep4h": {
   "sent": {
@@ -22260,79 +22260,14 @@
    "MONUSDT|1796990399999": 1796990577.1901689,
    "ETCUSDT|1797004799999": 1797004960.5367076,
    "PARTIUSDT|1797004799999": 1797004961.1294763,
-   "KMNOUSDT|1797004799999": 1797004961.713437
+   "KMNOUSDT|1797004799999": 1797004961.713437,
+   "BARDUSDT|1797019199999": 1797019406.391716,
+   "SQDUSDT|1797019199999": 1797019406.9932199,
+   "ATOMUSDT|1797019199999": 1797019407.5723987,
+   "OPNUSDT|1797019199999": 1797019408.1458197,
+   "OPGUSDT|1797019199999": 1797019408.8599563
   },
   "log": [
-   {
-    "t": "2026-12-10 09:33",
-    "sym": "ARIAUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.18893,
-    "sl": 0.203414665,
-    "tp": 0.15996067,
-    "mode": "close",
-    "volX": 1.55,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-10 09:33",
-    "sym": "TAUSDT",
-    "dir": "LONG",
-    "align": "CROSS",
-    "major": true,
-    "qualified": false,
-    "entry": 0.0845375,
-    "sl": 0.081088185,
-    "tp": 0.09143613,
-    "mode": "limit55",
-    "volX": 2.44,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-10 13:32",
-    "sym": "NILUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.04103,
-    "sl": 0.0383424,
-    "tp": 0.0464052,
-    "mode": "close",
-    "volX": 1.9,
-    "state4": "BULLISH"
-   },
-   {
-    "t": "2026-12-10 13:32",
-    "sym": "NOMUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.001131,
-    "sl": 0.0009535675,
-    "tp": 0.001485865,
-    "mode": "limit55",
-    "volX": 39.5,
-    "state4": "BULLISH"
-   },
-   {
-    "t": "2026-12-10 17:32",
-    "sym": "CAPUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.094,
-    "sl": 0.090514025,
-    "tp": 0.10097195,
-    "mode": "close",
-    "volX": 1.77,
-    "state4": "BULLISH"
-   },
    {
     "t": "2026-12-10 17:32",
     "sym": "SEIUSDT",
@@ -22822,8 +22757,78 @@
     "mode": "close",
     "volX": 1.82,
     "state4": "BEARISH"
+   },
+   {
+    "t": "2026-12-12 01:33",
+    "sym": "BARDUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.0736885,
+    "sl": 0.069365795,
+    "tp": 0.08233391,
+    "mode": "limit55",
+    "volX": 5.09,
+    "state4": "BULLISH"
+   },
+   {
+    "t": "2026-12-12 01:33",
+    "sym": "SQDUSDT",
+    "dir": "SHORT",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.0133565,
+    "sl": 0.0162243,
+    "tp": 0.0076209,
+    "mode": "limit55",
+    "volX": 7.62,
+    "state4": "BEARISH"
+   },
+   {
+    "t": "2026-12-12 01:33",
+    "sym": "ATOMUSDT",
+    "dir": "SHORT",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 1.002,
+    "sl": 1.0385555,
+    "tp": 0.928889,
+    "mode": "close",
+    "volX": 1.77,
+    "state4": "BULLISH"
+   },
+   {
+    "t": "2026-12-12 01:33",
+    "sym": "OPNUSDT",
+    "dir": "SHORT",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 0.0268,
+    "sl": 0.02850269,
+    "tp": 0.02339462,
+    "mode": "close",
+    "volX": 2.14,
+    "state4": "BULLISH"
+   },
+   {
+    "t": "2026-12-12 01:33",
+    "sym": "OPGUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 0.1324,
+    "sl": 0.12591085,
+    "tp": 0.1453783,
+    "mode": "close",
+    "volX": 1.71,
+    "state4": "BEARISH"
    }
   ]
  },
- "updated": "2026-12-12 01:31:09.271178+05:30"
+ "updated": "2026-12-12 01:33:28.860275+05:30"
 }
