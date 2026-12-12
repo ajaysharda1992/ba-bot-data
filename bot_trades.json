@@ -4389,7 +4389,7 @@
     "f240": 47.531590432494525
    }
   ],
-  "t": "2026-12-12 09:31"
+  "t": "2026-12-12 09:32"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 252
    }
   ],
-  "t": "2026-12-12 09:31"
+  "t": "2026-12-12 09:32"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-12",
@@ -22342,7 +22342,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-12 09:31"
+  "t": "2026-12-12 09:32"
  },
  "sweep4h": {
   "sent": {
@@ -22400,79 +22400,14 @@
    "ATUSDT|1797033599999": 1797033785.7317681,
    "BTWUSDT|1797033599999": 1797033786.341216,
    "CHILLGUYUSDT|1797033599999": 1797033786.9200988,
-   "ORCAUSDT|1797033599999": 1797033787.5075896
+   "ORCAUSDT|1797033599999": 1797033787.5075896,
+   "ATUSDT|1797047999999": 1797048173.3517866,
+   "BTWUSDT|1797047999999": 1797048173.9341652,
+   "BABYUSDT|1797047999999": 1797048174.529667,
+   "BSBUSDT|1797047999999": 1797048175.1180015,
+   "OUSDT|1797047999999": 1797048175.7242172
   },
   "log": [
-   {
-    "t": "2026-12-10 21:33",
-    "sym": "ZAMAUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": true,
-    "entry": 0.0411185,
-    "sl": 0.04290426,
-    "tp": 0.03754698,
-    "mode": "limit55",
-    "volX": 2.81,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-10 21:33",
-    "sym": "XAUUSDT",
-    "dir": "SHORT",
-    "align": "CROSS",
-    "major": false,
-    "qualified": false,
-    "entry": 3783.346,
-    "sl": 3849.766,
-    "tp": 3650.506,
-    "mode": "limit55",
-    "volX": 3.21,
-    "state4": "BULLISH"
-   },
-   {
-    "t": "2026-12-10 21:33",
-    "sym": "XAGUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 45.3905,
-    "sl": 46.940305,
-    "tp": 42.29089,
-    "mode": "limit55",
-    "volX": 2.95,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-10 21:33",
-    "sym": "PAXGUSDT",
-    "dir": "SHORT",
-    "align": "CROSS",
-    "major": false,
-    "qualified": false,
-    "entry": 3757.275,
-    "sl": 3818.15866,
-    "tp": 3635.50768,
-    "mode": "limit55",
-    "volX": 2.46,
-    "state4": "BULLISH"
-   },
-   {
-    "t": "2026-12-10 21:33",
-    "sym": "PONSUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": true,
-    "qualified": false,
-    "entry": 0.126855,
-    "sl": 0.14792155,
-    "tp": 0.0847219,
-    "mode": "limit55",
-    "volX": 6.5,
-    "state4": "BEARISH"
-   },
    {
     "t": "2026-12-11 01:33",
     "sym": "XPLUSDT",
@@ -22962,8 +22897,78 @@
     "mode": "close",
     "volX": 2.32,
     "state4": "BEARISH"
+   },
+   {
+    "t": "2026-12-12 09:32",
+    "sym": "ATUSDT",
+    "dir": "LONG",
+    "align": "NONE",
+    "major": false,
+    "qualified": false,
+    "entry": 0.15191,
+    "sl": 0.14020937,
+    "tp": 0.17531126,
+    "mode": "close",
+    "volX": 2.38,
+    "state4": "NONE"
+   },
+   {
+    "t": "2026-12-12 09:32",
+    "sym": "BTWUSDT",
+    "dir": "SHORT",
+    "align": "CROSS",
+    "major": true,
+    "qualified": false,
+    "entry": 4.448735,
+    "sl": 4.9524175,
+    "tp": 3.44137,
+    "mode": "limit55",
+    "volX": 1.67,
+    "state4": "BULLISH"
+   },
+   {
+    "t": "2026-12-12 09:32",
+    "sym": "BABYUSDT",
+    "dir": "SHORT",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.005241,
+    "sl": 0.006039045,
+    "tp": 0.00364491,
+    "mode": "close",
+    "volX": 4.58,
+    "state4": "BEARISH"
+   },
+   {
+    "t": "2026-12-12 09:32",
+    "sym": "BSBUSDT",
+    "dir": "SHORT",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 0.06138,
+    "sl": 0.06527777,
+    "tp": 0.05358446,
+    "mode": "close",
+    "volX": 3.35,
+    "state4": "BULLISH"
+   },
+   {
+    "t": "2026-12-12 09:32",
+    "sym": "OUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 0.679,
+    "sl": 0.6400385,
+    "tp": 0.756923,
+    "mode": "close",
+    "volX": 1.88,
+    "state4": "BEARISH"
    }
   ]
  },
- "updated": "2026-12-12 09:31:09.906997+05:30"
+ "updated": "2026-12-12 09:32:55.724716+05:30"
 }
