@@ -4389,7 +4389,7 @@
     "f240": 58.45754718530731
    }
   ],
-  "t": "2026-12-13 19:31"
+  "t": "2026-12-13 19:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 281
    }
   ],
-  "t": "2026-12-13 19:31"
+  "t": "2026-12-13 19:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-13",
@@ -13933,60 +13933,11 @@
    "not_in_zone": 11,
    "no_choch_struct": 1,
    "poi_misaligned": 1,
-   "t": "2026-12-13 19:19",
+   "t": "2026-12-13 19:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-13 17:49",
-    "kind": "CROSS",
-    "sym": "HEIUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.042875 rr 3.25 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-13 17:49",
-    "kind": "CROSS",
-    "sym": "TIAUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.2381 rr 2.89 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-13 18:04",
-    "kind": "CROSS",
-    "sym": "IDOLUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.027701 rr 3.58 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-13 18:04",
-    "kind": "CROSS",
-    "sym": "DOODUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.001097 rr 1.85 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-13 18:04",
-    "kind": "CROSS",
-    "sym": "ETCUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 4.884 rr 1.98 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-13 18:04",
-    "kind": "CROSS",
-    "sym": "TRUSTUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.07463 rr 8.79 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-13 18:04",
-    "kind": "RADAR",
-    "sym": "EULUSDT",
-    "dir": "SHORT",
-    "text": "IN ZONE 0.7562 | px 0.7594"
-   },
    {
     "t": "2026-12-13 18:19",
     "kind": "CROSS",
@@ -14217,6 +14168,55 @@
     "sym": "ETHFIUSDT",
     "dir": "LONG",
     "text": "APPROACHING 0.3314 | px 0.3559"
+   },
+   {
+    "t": "2026-12-13 19:34",
+    "kind": "CROSS",
+    "sym": "STRKUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.03807 rr 1.61 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-13 19:34",
+    "kind": "RADAR",
+    "sym": "EULUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.7562 | px 0.7581"
+   },
+   {
+    "t": "2026-12-13 19:34",
+    "kind": "RADAR",
+    "sym": "WLDUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET APPROACHING 0.2105 | px 0.2087"
+   },
+   {
+    "t": "2026-12-13 19:34",
+    "kind": "RADAR",
+    "sym": "CFXUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET REJECTING 0.02916 | px 0.02904"
+   },
+   {
+    "t": "2026-12-13 19:34",
+    "kind": "RADAR",
+    "sym": "TRUMPUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.783 | px 0.747"
+   },
+   {
+    "t": "2026-12-13 19:34",
+    "kind": "CROSS",
+    "sym": "BCHUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 185.3 rr 4.15 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-13 19:34",
+    "kind": "CROSS",
+    "sym": "KITEUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.07279 rr 1.72 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -14727,8 +14727,8 @@
    },
    "EULUSDT": {
     "key": "SHORT:0.7562",
-    "stage": "APPROACHING",
-    "ts": 1797169761.9588847
+    "stage": "IN_ZONE",
+    "ts": 1797170662.0617676
    },
    "GUNUSDT": {
     "key": "SHORT:0.001507",
@@ -15863,7 +15863,7 @@
    "WLDUSDT": {
     "key": "SHORT:0.2105",
     "stage": "APPROACHING",
-    "ts": 1797148158.4229386
+    "ts": 1797170662.0617676
    },
    "ONDOUSDT": {
     "key": "LONG:0.2701",
@@ -15907,8 +15907,8 @@
    },
    "TRUMPUSDT": {
     "key": "SHORT:0.783",
-    "stage": "IN_ZONE",
-    "ts": 1797169761.9588847
+    "stage": "APPROACHING",
+    "ts": 1797170662.0617676
    },
    "QNTUSDT": {
     "key": "LONG:111.33",
@@ -16562,8 +16562,8 @@
    },
    "CFXUSDT": {
     "key": "SHORT:0.02916",
-    "stage": "SWEEPING",
-    "ts": 1797169761.9588847
+    "stage": "REJECTING",
+    "ts": 1797170662.0617676
    },
    "SANTOSUSDT": {
     "key": "SHORT:0.3569",
@@ -16855,8 +16855,8 @@
     "ts": 1797142773.664126
    },
    "KITEUSDT": {
-    "key": "KITEUSDT|SHORT|1797149699999",
-    "ts": 1797149963.515835
+    "key": "KITEUSDT|SHORT|1797170399999",
+    "ts": 1797170662.0617676
    },
    "HOTUSDT": {
     "key": "HOTUSDT|SHORT|1797080399999",
@@ -17931,8 +17931,8 @@
     "ts": 1797128366.2441525
    },
    "BCHUSDT": {
-    "key": "BCHUSDT|SHORT|1797153299999",
-    "ts": 1797153550.2991726
+    "key": "BCHUSDT|LONG|1797170399999",
+    "ts": 1797170662.0617676
    },
    "APTUSDT": {
     "key": "APTUSDT|SHORT|1797162299999",
@@ -18463,8 +18463,8 @@
     "ts": 1797131964.1040971
    },
    "STRKUSDT": {
-    "key": "STRKUSDT|SHORT|1797162299999",
-    "ts": 1797162559.6279454
+    "key": "STRKUSDT|LONG|1797166799999",
+    "ts": 1797170662.0617676
    },
    "NAORISUSDT": {
     "key": "NAORISUSDT|SHORT|1797114599999",
@@ -19649,7 +19649,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-13 19:31"
+  "t": "2026-12-13 19:34"
  },
  "sweep4h": {
   "sent": {
@@ -20353,5 +20353,5 @@
    }
   ]
  },
- "updated": "2026-12-13 19:31:14.940562+05:30"
+ "updated": "2026-12-13 19:34:26.368982+05:30"
 }
