@@ -4389,7 +4389,7 @@
     "f240": 49.793418601924785
    }
   ],
-  "t": "2026-12-13 17:01"
+  "t": "2026-12-13 17:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 275
    }
   ],
-  "t": "2026-12-13 17:01"
+  "t": "2026-12-13 17:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-13",
@@ -13933,25 +13933,11 @@
    "no_choch_struct": 1,
    "not_in_zone": 15,
    "poi_misaligned": 1,
-   "t": "2026-12-13 16:49",
+   "t": "2026-12-13 17:04",
    "signals": 2,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-13 14:34",
-    "kind": "CROSS",
-    "sym": "BTWUSDT",
-    "dir": "SHORT",
-    "text": "EM3 entry 4.3215 rr 3.07 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-13 14:34",
-    "kind": "CROSS",
-    "sym": "XRPUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.7895 rr 5.17 (with 4H trend)"
-   },
    {
     "t": "2026-12-13 14:34",
     "kind": "CROSS",
@@ -14217,6 +14203,20 @@
     "sym": "HBARUSDT",
     "dir": "SHORT",
     "text": "APPROACHING 0.04928 | px 0.04745"
+   },
+   {
+    "t": "2026-12-13 17:04",
+    "kind": "RADAR",
+    "sym": "FILUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET APPROACHING 0.4122 | px 0.4073"
+   },
+   {
+    "t": "2026-12-13 17:04",
+    "kind": "RADAR",
+    "sym": "HBARUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.04928 | px 0.04756"
    }
   ],
   "radar_state": {
@@ -14721,9 +14721,9 @@
     "ts": 1796348074.5601735
    },
    "FILUSDT": {
-    "key": "LONG:0.3662",
+    "key": "SHORT:0.4122",
     "stage": "APPROACHING",
-    "ts": 1796875468.6803699
+    "ts": 1797161649.7661505
    },
    "EULUSDT": {
     "key": "SHORT:0.7562",
@@ -16267,8 +16267,8 @@
    },
    "HBARUSDT": {
     "key": "SHORT:0.04928",
-    "stage": "APPROACHING",
-    "ts": 1797160757.9958267
+    "stage": "IN_ZONE",
+    "ts": 1797161649.7661505
    },
    "ALGOUSDT": {
     "key": "SHORT:0.08383",
@@ -19645,7 +19645,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-13 17:01"
+  "t": "2026-12-13 17:04"
  },
  "sweep4h": {
   "sent": {
@@ -20324,5 +20324,5 @@
    }
   ]
  },
- "updated": "2026-12-13 17:01:03.469775+05:30"
+ "updated": "2026-12-13 17:04:11.025940+05:30"
 }
