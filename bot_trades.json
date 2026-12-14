@@ -4389,7 +4389,7 @@
     "f240": 38.629545328133794
    }
   ],
-  "t": "2026-12-14 10:01"
+  "t": "2026-12-14 10:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 286
    }
   ],
-  "t": "2026-12-14 10:01"
+  "t": "2026-12-14 10:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-14",
@@ -13928,31 +13928,17 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "not_in_zone": 12,
+   "not_in_zone": 13,
    "stale_bos": 39,
    "magnet_no_sweep": 41,
-   "no_choch_struct": 2,
+   "no_choch_struct": 1,
    "no_4h_structure": 1,
-   "no_choch_fresh": 3,
-   "t": "2026-12-14 09:49",
-   "signals": 1,
+   "no_choch_fresh": 4,
+   "t": "2026-12-14 10:04",
+   "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-14 08:04",
-    "kind": "CROSS",
-    "sym": "FARTCOINUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.058205 rr 1.64 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-14 08:04",
-    "kind": "RADAR",
-    "sym": "ETHFIUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 0.3314 | px 0.3548"
-   },
    {
     "t": "2026-12-14 08:04",
     "kind": "CROSS",
@@ -14218,6 +14204,20 @@
     "sym": "ETHFIUSDT",
     "dir": "LONG",
     "text": "IN ZONE 0.3314 | px 0.3528"
+   },
+   {
+    "t": "2026-12-14 10:04",
+    "kind": "RADAR",
+    "sym": "FIGHTUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET REJECTING 0.039264 | px 0.038772"
+   },
+   {
+    "t": "2026-12-14 10:04",
+    "kind": "RADAR",
+    "sym": "ETHFIUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.3314 | px 0.3542"
    }
   ],
   "radar_state": {
@@ -14543,8 +14543,8 @@
    },
    "ETHFIUSDT": {
     "key": "LONG:0.3314",
-    "stage": "IN_ZONE",
-    "ts": 1797221962.2571979
+    "stage": "APPROACHING",
+    "ts": 1797222851.6340709
    },
    "HAEDALUSDT": {
     "key": "SHORT:0.0286",
@@ -16603,8 +16603,8 @@
    },
    "FIGHTUSDT": {
     "key": "SHORT:0.039264",
-    "stage": "APPROACHING",
-    "ts": 1797205751.9943056
+    "stage": "REJECTING",
+    "ts": 1797222851.6340709
    },
    "BATUSDT": {
     "key": "LONG:0.05483",
@@ -19654,7 +19654,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-14 10:01"
+  "t": "2026-12-14 10:04"
  },
  "sweep4h": {
   "sent": {
@@ -20468,5 +20468,5 @@
    }
   ]
  },
- "updated": "2026-12-14 10:01:18.424384+05:30"
+ "updated": "2026-12-14 10:04:12.995073+05:30"
 }
