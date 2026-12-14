@@ -4389,7 +4389,7 @@
     "f240": 55.824585372200765
    }
   ],
-  "t": "2026-12-14 07:16"
+  "t": "2026-12-14 07:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 253
    }
   ],
-  "t": "2026-12-14 07:16"
+  "t": "2026-12-14 07:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-14",
@@ -13928,44 +13928,16 @@
   "funnel": {
    "evaluated": 99,
    "stale_bos": 50,
-   "not_in_zone": 13,
-   "no_choch_struct": 3,
+   "not_in_zone": 14,
+   "no_choch_struct": 2,
    "magnet_no_sweep": 30,
    "no_4h_structure": 1,
    "no_choch_fresh": 1,
-   "t": "2026-12-14 07:04",
+   "t": "2026-12-14 07:19",
    "signals": 1,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-14 05:49",
-    "kind": "RADAR",
-    "sym": "AVAXUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 5.518 | px 5.758"
-   },
-   {
-    "t": "2026-12-14 06:04",
-    "kind": "CROSS",
-    "sym": "ETCUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 4.9455 rr 2.13 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-14 06:04",
-    "kind": "RADAR",
-    "sym": "WLDUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET APPROACHING 0.2105 | px 0.2087"
-   },
-   {
-    "t": "2026-12-14 06:04",
-    "kind": "RADAR",
-    "sym": "ARBUSDT",
-    "dir": "SHORT",
-    "text": "IN ZONE 0.10475 | px 0.09975"
-   },
    {
     "t": "2026-12-14 06:04",
     "kind": "RADAR",
@@ -14217,6 +14189,34 @@
     "sym": "HBARUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.04728 rr 1.62 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-14 07:19",
+    "kind": "CROSS",
+    "sym": "PIEVERSEUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 4.8976 rr 2.92 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-14 07:19",
+    "kind": "CROSS",
+    "sym": "PREDICTUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.7879 rr 8.31 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-14 07:19",
+    "kind": "CROSS",
+    "sym": "WLFIUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.0063 rr 4.77 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-14 07:19",
+    "kind": "RADAR",
+    "sym": "ETHFIUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.3314 | px 0.3537"
    }
   ],
   "radar_state": {
@@ -14542,8 +14542,8 @@
    },
    "ETHFIUSDT": {
     "key": "LONG:0.3314",
-    "stage": "IN_ZONE",
-    "ts": 1797200359.297831
+    "stage": "APPROACHING",
+    "ts": 1797212947.0562172
    },
    "HAEDALUSDT": {
     "key": "SHORT:0.0286",
@@ -16811,8 +16811,8 @@
     "ts": 1797210249.332984
    },
    "PIEVERSEUSDT": {
-    "key": "PIEVERSEUSDT|SHORT|1797201899999",
-    "ts": 1797202148.415476
+    "key": "PIEVERSEUSDT|SHORT|1797211799999",
+    "ts": 1797212947.0562172
    },
    "CYBERUSDT": {
     "key": "CYBERUSDT|SHORT|1797113699999",
@@ -17767,8 +17767,8 @@
     "ts": 1797194962.4342213
    },
    "WLFIUSDT": {
-    "key": "WLFIUSDT|SHORT|1797207299999",
-    "ts": 1797208463.0056963
+    "key": "WLFIUSDT|LONG|1797211799999",
+    "ts": 1797212947.0562172
    },
    "ICPUSDT": {
     "key": "ICPUSDT|SHORT|1797113699999",
@@ -18747,8 +18747,8 @@
     "ts": 1797165260.257557
    },
    "PREDICTUSDT": {
-    "key": "PREDICTUSDT|LONG|1797195599999",
-    "ts": 1797195856.5116277
+    "key": "PREDICTUSDT|SHORT|1797212699999",
+    "ts": 1797212947.0562172
    }
   },
   "daily": {
@@ -19653,7 +19653,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-14 07:16"
+  "t": "2026-12-14 07:19"
  },
  "sweep4h": {
   "sent": {
@@ -20430,5 +20430,5 @@
    }
   ]
  },
- "updated": "2026-12-14 07:16:26.668264+05:30"
+ "updated": "2026-12-14 07:19:09.454171+05:30"
 }
