@@ -4389,7 +4389,7 @@
     "f240": 50.78498604582292
    }
   ],
-  "t": "2026-12-15 00:46"
+  "t": "2026-12-15 00:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 260
    }
   ],
-  "t": "2026-12-15 00:46"
+  "t": "2026-12-15 00:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-14",
@@ -13930,22 +13930,15 @@
    "stale_bos": 38,
    "not_in_zone": 14,
    "magnet_no_sweep": 39,
-   "no_choch_struct": 4,
-   "no_choch_fresh": 2,
+   "no_choch_struct": 2,
+   "no_choch_fresh": 4,
    "no_4h_structure": 1,
    "bad_data": 1,
-   "t": "2026-12-15 00:34",
+   "t": "2026-12-15 00:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-14 21:49",
-    "kind": "CROSS",
-    "sym": "CKBUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.00122355 rr 1.58 (with 4H trend)"
-   },
    {
     "t": "2026-12-14 21:49",
     "kind": "RADAR",
@@ -14218,6 +14211,13 @@
     "sym": "1000PEPEUSDT",
     "dir": "SHORT",
     "text": "APPROACHING 0.003733 | px 0.0035722"
+   },
+   {
+    "t": "2026-12-15 00:49",
+    "kind": "RADAR",
+    "sym": "1000PEPEUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.003733 | px 0.0035845"
    }
   ],
   "radar_state": {
@@ -15783,8 +15783,8 @@
    },
    "1000PEPEUSDT": {
     "key": "SHORT:0.003733",
-    "stage": "APPROACHING",
-    "ts": 1797275061.3360238
+    "stage": "IN_ZONE",
+    "ts": 1797275950.8710976
    },
    "XMRUSDT": {
     "key": "SHORT:363.81",
@@ -19654,7 +19654,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-15 00:46"
+  "t": "2026-12-15 00:49"
  },
  "sweep4h": {
   "sent": {
@@ -20535,5 +20535,5 @@
    }
   ]
  },
- "updated": "2026-12-15 00:46:29.987433+05:30"
+ "updated": "2026-12-15 00:49:11.517047+05:30"
 }
