@@ -4389,7 +4389,7 @@
     "f240": 49.82933036558853
    }
   ],
-  "t": "2026-12-14 17:31"
+  "t": "2026-12-14 17:32"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 248
    }
   ],
-  "t": "2026-12-14 17:31"
+  "t": "2026-12-14 17:32"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-14",
@@ -19653,7 +19653,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-14 17:31"
+  "t": "2026-12-14 17:32"
  },
  "sweep4h": {
   "sent": {
@@ -19775,79 +19775,14 @@
    "AIOTUSDT|1797235199999": 1797235371.2589767,
    "EDENUSDT|1797235199999": 1797235371.8574872,
    "TRUTHUSDT|1797235199999": 1797235372.442706,
-   "APTUSDT|1797235199999": 1797235373.035317
+   "APTUSDT|1797235199999": 1797235373.035317,
+   "PENDLEUSDT|1797249599999": 1797249761.7639918,
+   "ETHUSDT|1797249599999": 1797249762.3858812,
+   "EDENUSDT|1797249599999": 1797249762.99226,
+   "BZUSDT|1797249599999": 1797249763.584133,
+   "SKYAIUSDT|1797249599999": 1797249764.211066
   },
   "log": [
-   {
-    "t": "2026-12-13 05:32",
-    "sym": "LISTAUSDT",
-    "dir": "LONG",
-    "align": "CROSS",
-    "major": false,
-    "qualified": false,
-    "entry": 0.08006,
-    "sl": 0.078691785,
-    "tp": 0.08279643,
-    "mode": "close",
-    "volX": 2.13,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-13 05:32",
-    "sym": "VELVETUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.0671595,
-    "sl": 0.07018512,
-    "tp": 0.06110826,
-    "mode": "limit55",
-    "volX": 4.27,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-13 05:32",
-    "sym": "USTCUSDT",
-    "dir": "SHORT",
-    "align": "CROSS",
-    "major": false,
-    "qualified": false,
-    "entry": 0.003214,
-    "sl": 0.0032859215,
-    "tp": 0.003070157,
-    "mode": "close",
-    "volX": 2.6,
-    "state4": "BULLISH"
-   },
-   {
-    "t": "2026-12-13 09:33",
-    "sym": "SKYAIUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.04128,
-    "sl": 0.050345405,
-    "tp": 0.02314919,
-    "mode": "close",
-    "volX": 1.53,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-13 09:33",
-    "sym": "BLESSUSDT",
-    "dir": "LONG",
-    "align": "CROSS",
-    "major": false,
-    "qualified": false,
-    "entry": 0.01361705,
-    "sl": 0.012239613,
-    "tp": 0.016371924,
-    "mode": "limit55",
-    "volX": 3.68,
-    "state4": "BEARISH"
-   },
    {
     "t": "2026-12-13 09:33",
     "sym": "FLUXUSDT",
@@ -20493,8 +20428,98 @@
     "drawR": 0.49,
     "draw_qual": false,
     "precise": null
+   },
+   {
+    "t": "2026-12-14 17:32",
+    "sym": "PENDLEUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.9558,
+    "sl": 0.934596,
+    "tp": 0.998208,
+    "mode": "limit55",
+    "volX": 2.96,
+    "state4": "BULLISH",
+    "draw": "PDH",
+    "drawR": 0.72,
+    "draw_qual": true,
+    "precise": null
+   },
+   {
+    "t": "2026-12-14 17:32",
+    "sym": "ETHUSDT",
+    "dir": "SHORT",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 1465.935,
+    "sl": 1492.204955,
+    "tp": 1413.39509,
+    "mode": "limit55",
+    "volX": 1.65,
+    "state4": "BEARISH",
+    "draw": "PDL",
+    "drawR": 0.34,
+    "draw_qual": false,
+    "precise": null
+   },
+   {
+    "t": "2026-12-14 17:32",
+    "sym": "EDENUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.14416,
+    "sl": 0.118132535,
+    "tp": 0.19621493,
+    "mode": "close",
+    "volX": 1.85,
+    "state4": "BULLISH",
+    "draw": null,
+    "drawR": null,
+    "draw_qual": false,
+    "precise": null
+   },
+   {
+    "t": "2026-12-14 17:32",
+    "sym": "BZUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 84.0155,
+    "sl": 83.224975,
+    "tp": 85.59655,
+    "mode": "limit55",
+    "volX": 3.06,
+    "state4": "BULLISH",
+    "draw": null,
+    "drawR": null,
+    "draw_qual": false,
+    "precise": null
+   },
+   {
+    "t": "2026-12-14 17:32",
+    "sym": "SKYAIUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.0540535,
+    "sl": 0.045641435,
+    "tp": 0.07087763,
+    "mode": "limit55",
+    "volX": 3.2,
+    "state4": "BULLISH",
+    "draw": null,
+    "drawR": null,
+    "draw_qual": false,
+    "precise": null
    }
   ]
  },
- "updated": "2026-12-14 17:31:17.192762+05:30"
+ "updated": "2026-12-14 17:32:44.211426+05:30"
 }
