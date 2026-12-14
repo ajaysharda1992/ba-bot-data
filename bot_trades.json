@@ -4389,7 +4389,7 @@
     "f240": 48.50480489406386
    }
   ],
-  "t": "2026-12-14 13:31"
+  "t": "2026-12-14 13:32"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 265
    }
   ],
-  "t": "2026-12-14 13:31"
+  "t": "2026-12-14 13:32"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-14",
@@ -19652,7 +19652,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-14 13:31"
+  "t": "2026-12-14 13:32"
  },
  "sweep4h": {
   "sent": {
@@ -19769,79 +19769,14 @@
    "ONDOUSDT|1797220799999": 1797220979.8957133,
    "NIGHTUSDT|1797220799999": 1797220980.5056217,
    "BEAMXUSDT|1797220799999": 1797220981.247737,
-   "XAUUSDT|1797220799999": 1797220981.9676282
+   "XAUUSDT|1797220799999": 1797220981.9676282,
+   "1000RATSUSDT|1797235199999": 1797235370.6674428,
+   "AIOTUSDT|1797235199999": 1797235371.2589767,
+   "EDENUSDT|1797235199999": 1797235371.8574872,
+   "TRUTHUSDT|1797235199999": 1797235372.442706,
+   "APTUSDT|1797235199999": 1797235373.035317
   },
   "log": [
-   {
-    "t": "2026-12-12 21:33",
-    "sym": "C98USDT",
-    "dir": "LONG",
-    "align": "CROSS",
-    "major": false,
-    "qualified": false,
-    "entry": 0.00732035,
-    "sl": 0.007091347,
-    "tp": 0.007778356,
-    "mode": "limit55",
-    "volX": 4.69,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-13 01:33",
-    "sym": "IDOLUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.0267707,
-    "sl": 0.024207634,
-    "tp": 0.031896832,
-    "mode": "limit55",
-    "volX": 15.4,
-    "state4": "BULLISH"
-   },
-   {
-    "t": "2026-12-13 01:33",
-    "sym": "UBUSDT",
-    "dir": "LONG",
-    "align": "CROSS",
-    "major": false,
-    "qualified": false,
-    "entry": 0.07401,
-    "sl": 0.068507085,
-    "tp": 0.08501583,
-    "mode": "close",
-    "volX": 2.43,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-13 05:32",
-    "sym": "TRUTHUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.008322,
-    "sl": 0.00865296,
-    "tp": 0.00766008,
-    "mode": "close",
-    "volX": 1.74,
-    "state4": "BEARISH"
-   },
-   {
-    "t": "2026-12-13 05:32",
-    "sym": "SAGAUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.01261,
-    "sl": 0.01303953,
-    "tp": 0.01175094,
-    "mode": "close",
-    "volX": 1.59,
-    "state4": "BEARISH"
-   },
    {
     "t": "2026-12-13 05:32",
     "sym": "LISTAUSDT",
@@ -20463,8 +20398,102 @@
      "price": 3732.77,
      "tp4": 3631.49524
     }
+   },
+   {
+    "t": "2026-12-14 13:32",
+    "sym": "1000RATSUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.0110145,
+    "sl": 0.01056413,
+    "tp": 0.01191524,
+    "mode": "limit55",
+    "volX": 2.61,
+    "state4": "BULLISH",
+    "draw": "PDH",
+    "drawR": 0.57,
+    "draw_qual": true,
+    "precise": null
+   },
+   {
+    "t": "2026-12-14 13:32",
+    "sym": "AIOTUSDT",
+    "dir": "SHORT",
+    "align": "WITH",
+    "major": false,
+    "qualified": true,
+    "entry": 0.07336,
+    "sl": 0.0757134,
+    "tp": 0.0686532,
+    "mode": "close",
+    "volX": 1.69,
+    "state4": "BEARISH",
+    "draw": null,
+    "drawR": null,
+    "draw_qual": false,
+    "precise": {
+     "level": "PDC",
+     "price": 0.07487,
+     "tp4": 0.0714964
+    }
+   },
+   {
+    "t": "2026-12-14 13:32",
+    "sym": "EDENUSDT",
+    "dir": "SHORT",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 0.1321,
+    "sl": 0.14784143,
+    "tp": 0.10061714,
+    "mode": "close",
+    "volX": 1.52,
+    "state4": "BULLISH",
+    "draw": "PDL",
+    "drawR": 3.88,
+    "draw_qual": false,
+    "precise": null
+   },
+   {
+    "t": "2026-12-14 13:32",
+    "sym": "TRUTHUSDT",
+    "dir": "SHORT",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.00663185,
+    "sl": 0.0081251695,
+    "tp": 0.003645211,
+    "mode": "limit55",
+    "volX": 16.41,
+    "state4": "BEARISH",
+    "draw": null,
+    "drawR": null,
+    "draw_qual": false,
+    "precise": null
+   },
+   {
+    "t": "2026-12-14 13:32",
+    "sym": "APTUSDT",
+    "dir": "SHORT",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.334,
+    "sl": 0.3441154,
+    "tp": 0.3137692,
+    "mode": "close",
+    "volX": 1.63,
+    "state4": "BEARISH",
+    "draw": "PDL",
+    "drawR": 0.49,
+    "draw_qual": false,
+    "precise": null
    }
   ]
  },
- "updated": "2026-12-14 13:31:06.184183+05:30"
+ "updated": "2026-12-14 13:32:53.036087+05:30"
 }
