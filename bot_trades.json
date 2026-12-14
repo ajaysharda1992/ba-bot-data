@@ -4389,7 +4389,7 @@
     "f240": 46.19089511832068
    }
   ],
-  "t": "2026-12-14 10:31"
+  "t": "2026-12-14 10:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 286
    }
   ],
-  "t": "2026-12-14 10:31"
+  "t": "2026-12-14 10:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-14",
@@ -13928,52 +13928,17 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "not_in_zone": 13,
+   "not_in_zone": 14,
    "stale_bos": 39,
    "magnet_no_sweep": 41,
    "no_choch_struct": 2,
    "no_4h_structure": 1,
-   "no_choch_fresh": 3,
-   "t": "2026-12-14 10:19",
+   "no_choch_fresh": 2,
+   "t": "2026-12-14 10:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-14 08:19",
-    "kind": "RADAR",
-    "sym": "ETHUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET APPROACHING 1494 | px 1484.05"
-   },
-   {
-    "t": "2026-12-14 08:19",
-    "kind": "CROSS",
-    "sym": "FIGHTUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.037793 rr 1.67 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-14 08:19",
-    "kind": "RADAR",
-    "sym": "ENAUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET APPROACHING 0.10498 | px 0.10405"
-   },
-   {
-    "t": "2026-12-14 08:19",
-    "kind": "RADAR",
-    "sym": "FILUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET APPROACHING 0.4122 | px 0.4084"
-   },
-   {
-    "t": "2026-12-14 08:19",
-    "kind": "CROSS",
-    "sym": "ACTUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.0091095 rr 2.65 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-14 08:19",
     "kind": "RADAR",
@@ -14218,6 +14183,41 @@
     "sym": "IOTXUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.0032395 rr 1.91 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-14 10:34",
+    "kind": "CROSS",
+    "sym": "ICNTUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.3345 rr 2.33 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-14 10:34",
+    "kind": "CROSS",
+    "sym": "SUIUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.5768 rr 2.66 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-14 10:34",
+    "kind": "RADAR",
+    "sym": "AVAXUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 5.518 | px 5.752"
+   },
+   {
+    "t": "2026-12-14 10:34",
+    "kind": "CROSS",
+    "sym": "XPLUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.026585 rr 2.7 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-14 10:34",
+    "kind": "RADAR",
+    "sym": "TIAUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET SWEEPING 0.2449 | px 0.2453"
    }
   ],
   "radar_state": {
@@ -14228,8 +14228,8 @@
    },
    "AVAXUSDT": {
     "key": "LONG:5.518",
-    "stage": "IN_ZONE",
-    "ts": 1797217446.1538775
+    "stage": "APPROACHING",
+    "ts": 1797224651.5678387
    },
    "GRAMUSDT": {
     "key": "LONG:0.877",
@@ -14243,8 +14243,8 @@
    },
    "TIAUSDT": {
     "key": "SHORT:0.2449",
-    "stage": "APPROACHING",
-    "ts": 1797219247.2916586
+    "stage": "SWEEPING",
+    "ts": 1797224651.5678387
    },
    "LITUSDT": {
     "key": "SHORT:2.255",
@@ -17332,8 +17332,8 @@
     "ts": 1797196751.1466858
    },
    "XPLUSDT": {
-    "key": "XPLUSDT|LONG|1797182999999",
-    "ts": 1797185053.296989
+    "key": "XPLUSDT|LONG|1797224399999",
+    "ts": 1797224651.5678387
    },
    "PENGUUSDT": {
     "key": "PENGUUSDT|SHORT|1797210899999",
@@ -17740,8 +17740,8 @@
     "ts": 1797145461.2103713
    },
    "ICNTUSDT": {
-    "key": "ICNTUSDT|SHORT|1797212699999",
-    "ts": 1797215653.277697
+    "key": "ICNTUSDT|LONG|1797223499999",
+    "ts": 1797224651.5678387
    },
    "PARTIUSDT": {
     "key": "PARTIUSDT|LONG|1797138899999",
@@ -18352,8 +18352,8 @@
     "ts": 1796561373.7176793
    },
    "SUIUSDT": {
-    "key": "SUIUSDT|LONG|1797187499999",
-    "ts": 1797187751.8067474
+    "key": "SUIUSDT|LONG|1797224399999",
+    "ts": 1797224651.5678387
    },
    "RECALLUSDT": {
     "key": "RECALLUSDT|LONG|1797116399999",
@@ -19654,7 +19654,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-14 10:31"
+  "t": "2026-12-14 10:34"
  },
  "sweep4h": {
   "sent": {
@@ -20468,5 +20468,5 @@
    }
   ]
  },
- "updated": "2026-12-14 10:31:04.343791+05:30"
+ "updated": "2026-12-14 10:34:14.785007+05:30"
 }
