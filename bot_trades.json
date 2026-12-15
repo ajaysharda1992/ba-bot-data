@@ -4389,7 +4389,7 @@
     "f240": 54.422279462642564
    }
   ],
-  "t": "2026-12-16 01:31"
+  "t": "2026-12-16 01:32"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 295
    }
   ],
-  "t": "2026-12-16 01:31"
+  "t": "2026-12-16 01:32"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-16",
@@ -19653,7 +19653,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-16 01:31"
+  "t": "2026-12-16 01:32"
  },
  "sweep4h": {
   "sent": {
@@ -19815,99 +19815,14 @@
    "ENAUSDT|1797350399999": 1797350566.025939,
    "NATGASUSDT|1797350399999": 1797350566.667328,
    "FETUSDT|1797350399999": 1797350567.3626912,
-   "OPGUSDT|1797350399999": 1797350567.9758546
+   "OPGUSDT|1797350399999": 1797350567.9758546,
+   "AVAXUSDT|1797364799999": 1797364962.569239,
+   "ZKUSDT|1797364799999": 1797364963.1439767,
+   "XNYUSDT|1797364799999": 1797364964.8830152,
+   "OPUSDT|1797364799999": 1797364965.4647055,
+   "ATOMUSDT|1797364799999": 1797364966.0432527
   },
   "log": [
-   {
-    "t": "2026-12-14 17:32",
-    "sym": "PENDLEUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.9558,
-    "sl": 0.934596,
-    "tp": 0.998208,
-    "mode": "limit55",
-    "volX": 2.96,
-    "state4": "BULLISH",
-    "draw": "PDH",
-    "drawR": 0.72,
-    "draw_qual": true,
-    "precise": null
-   },
-   {
-    "t": "2026-12-14 17:32",
-    "sym": "ETHUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 1465.935,
-    "sl": 1492.204955,
-    "tp": 1413.39509,
-    "mode": "limit55",
-    "volX": 1.65,
-    "state4": "BEARISH",
-    "draw": "PDL",
-    "drawR": 0.34,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-14 17:32",
-    "sym": "EDENUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.14416,
-    "sl": 0.118132535,
-    "tp": 0.19621493,
-    "mode": "close",
-    "volX": 1.85,
-    "state4": "BULLISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-14 17:32",
-    "sym": "BZUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 84.0155,
-    "sl": 83.224975,
-    "tp": 85.59655,
-    "mode": "limit55",
-    "volX": 3.06,
-    "state4": "BULLISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-14 17:32",
-    "sym": "SKYAIUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.0540535,
-    "sl": 0.045641435,
-    "tp": 0.07087763,
-    "mode": "limit55",
-    "volX": 3.2,
-    "state4": "BULLISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
    {
     "t": "2026-12-14 21:33",
     "sym": "PROMUSDT",
@@ -20549,8 +20464,102 @@
     "drawR": 1.04,
     "draw_qual": true,
     "precise": null
+   },
+   {
+    "t": "2026-12-16 01:32",
+    "sym": "AVAXUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 5.601,
+    "sl": 5.4388295,
+    "tp": 5.925341,
+    "mode": "close",
+    "volX": 2.01,
+    "state4": "BEARISH",
+    "draw": "PDH",
+    "drawR": 1.31,
+    "draw_qual": true,
+    "precise": null
+   },
+   {
+    "t": "2026-12-16 01:32",
+    "sym": "ZKUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": true,
+    "qualified": false,
+    "entry": 0.005552,
+    "sl": 0.0052930485,
+    "tp": 0.006069903,
+    "mode": "close",
+    "volX": 1.91,
+    "state4": "BEARISH",
+    "draw": "PDH",
+    "drawR": 1.31,
+    "draw_qual": true,
+    "precise": null
+   },
+   {
+    "t": "2026-12-16 01:32",
+    "sym": "XNYUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 0.003603,
+    "sl": 0.003470786,
+    "tp": 0.003867428,
+    "mode": "close",
+    "volX": 2.27,
+    "state4": "BEARISH",
+    "draw": "PDH",
+    "drawR": 1.27,
+    "draw_qual": true,
+    "precise": null
+   },
+   {
+    "t": "2026-12-16 01:32",
+    "sym": "OPUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 0.0604,
+    "sl": 0.05865189,
+    "tp": 0.06389622,
+    "mode": "close",
+    "volX": 1.54,
+    "state4": "BEARISH",
+    "draw": "PDH",
+    "drawR": 1.82,
+    "draw_qual": false,
+    "precise": {
+     "level": "PDC",
+     "price": 0.05951,
+     "tp4": 0.06294244
+    }
+   },
+   {
+    "t": "2026-12-16 01:32",
+    "sym": "ATOMUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": true,
+    "qualified": false,
+    "entry": 0.933,
+    "sl": 0.914626,
+    "tp": 0.969748,
+    "mode": "close",
+    "volX": 1.83,
+    "state4": "BEARISH",
+    "draw": "PDH",
+    "drawR": 3.54,
+    "draw_qual": false,
+    "precise": null
    }
   ]
  },
- "updated": "2026-12-16 01:31:17.636407+05:30"
+ "updated": "2026-12-16 01:32:46.043610+05:30"
 }
