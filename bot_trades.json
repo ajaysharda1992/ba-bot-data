@@ -4389,7 +4389,7 @@
     "f240": 54.0656499212958
    }
   ],
-  "t": "2026-12-16 00:46"
+  "t": "2026-12-16 00:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 295
    }
   ],
-  "t": "2026-12-16 00:46"
+  "t": "2026-12-16 00:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-15",
@@ -13932,46 +13932,11 @@
    "not_in_zone": 12,
    "stale_bos": 26,
    "no_4h_structure": 1,
-   "t": "2026-12-16 00:34",
+   "t": "2026-12-16 00:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-15 23:04",
-    "kind": "RADAR",
-    "sym": "IDOLUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 0.032253 | px 0.026629"
-   },
-   {
-    "t": "2026-12-15 23:04",
-    "kind": "RADAR",
-    "sym": "FARTCOINUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 0.05996 | px 0.0563"
-   },
-   {
-    "t": "2026-12-15 23:19",
-    "kind": "CROSS",
-    "sym": "HYPEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 61.3335 rr 1.94 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-15 23:19",
-    "kind": "CROSS",
-    "sym": "NATGASUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 3.3625 rr 2.0 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-15 23:19",
-    "kind": "CROSS",
-    "sym": "CFGUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.050025 rr 13.07 (with 4H trend)"
-   },
    {
     "t": "2026-12-15 23:19",
     "kind": "RADAR",
@@ -14216,6 +14181,41 @@
     "sym": "CFXUSDT",
     "dir": "SHORT",
     "text": "MAGNET APPROACHING 0.02962 | px 0.02912"
+   },
+   {
+    "t": "2026-12-16 00:49",
+    "kind": "RADAR",
+    "sym": "XAUUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET APPROACHING 3722.55 | px 3720.66"
+   },
+   {
+    "t": "2026-12-16 00:49",
+    "kind": "RADAR",
+    "sym": "HYPEUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET APPROACHING 64.81 | px 64.286"
+   },
+   {
+    "t": "2026-12-16 00:49",
+    "kind": "CROSS",
+    "sym": "XMRUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 349.035 rr 2.23 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-16 00:49",
+    "kind": "CROSS",
+    "sym": "LUMIAUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.041365 rr 1.5 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-16 00:49",
+    "kind": "CROSS",
+    "sym": "TRUTHUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.0060255 rr 1.61 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -15261,8 +15261,8 @@
    },
    "XAUUSDT": {
     "key": "SHORT:3722.55",
-    "stage": "SWEEPING",
-    "ts": 1797361459.2081373
+    "stage": "APPROACHING",
+    "ts": 1797362355.8674412
    },
    "BZUSDT": {
     "key": "LONG:91.2",
@@ -15630,9 +15630,9 @@
     "ts": 1796630659.3440611
    },
    "HYPEUSDT": {
-    "key": "SHORT:64.7",
-    "stage": "IN_ZONE",
-    "ts": 1797273261.4920933
+    "key": "SHORT:64.81",
+    "stage": "APPROACHING",
+    "ts": 1797362355.8674412
    },
    "1INCHUSDT": {
     "key": "SHORT:0.06379",
@@ -17690,8 +17690,8 @@
     "ts": 1797081568.8603823
    },
    "TRUTHUSDT": {
-    "key": "TRUTHUSDT|LONG|1797291899999",
-    "ts": 1797292161.441956
+    "key": "TRUTHUSDT|LONG|1797359399999",
+    "ts": 1797362355.8674412
    },
    "TSTUSDT": {
     "key": "TSTUSDT|SHORT|1797145199999",
@@ -17918,8 +17918,8 @@
     "ts": 1797125658.027678
    },
    "LUMIAUSDT": {
-    "key": "LUMIAUSDT|LONG|1797121799999",
-    "ts": 1797123866.6209269
+    "key": "LUMIAUSDT|LONG|1797359399999",
+    "ts": 1797362355.8674412
    },
    "STOUSDT": {
     "key": "STOUSDT|SHORT|1797020999999",
@@ -18022,8 +18022,8 @@
     "ts": 1797359655.287768
    },
    "XMRUSDT": {
-    "key": "XMRUSDT|SHORT|1797345899999",
-    "ts": 1797346146.9173589
+    "key": "XMRUSDT|LONG|1797362099999",
+    "ts": 1797362355.8674412
    },
    "SYRUPUSDT": {
     "key": "SYRUPUSDT|SHORT|1797134399999",
@@ -19652,7 +19652,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-16 00:46"
+  "t": "2026-12-16 00:49"
  },
  "sweep4h": {
   "sent": {
@@ -20551,5 +20551,5 @@
    }
   ]
  },
- "updated": "2026-12-16 00:46:27.020692+05:30"
+ "updated": "2026-12-16 00:49:19.003908+05:30"
 }
