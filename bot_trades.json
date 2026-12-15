@@ -4389,7 +4389,7 @@
     "f240": 47.76316058420557
    }
   ],
-  "t": "2026-12-15 17:46"
+  "t": "2026-12-15 17:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 247
    }
   ],
-  "t": "2026-12-15 17:46"
+  "t": "2026-12-15 17:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-15",
@@ -13933,46 +13933,11 @@
    "not_in_zone": 11,
    "no_4h_structure": 1,
    "bad_data": 2,
-   "t": "2026-12-15 17:34",
+   "t": "2026-12-15 17:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-15 15:19",
-    "kind": "RADAR",
-    "sym": "OPUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 0.06359 | px 0.06011"
-   },
-   {
-    "t": "2026-12-15 15:19",
-    "kind": "CROSS",
-    "sym": "ZETAUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.0226 rr 1.89 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-15 15:34",
-    "kind": "RADAR",
-    "sym": "BTWUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 4.945 | px 3.7966"
-   },
-   {
-    "t": "2026-12-15 15:34",
-    "kind": "RADAR",
-    "sym": "MEMEUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET SWEEPING 0.00038 | px 0.0003815"
-   },
-   {
-    "t": "2026-12-15 15:34",
-    "kind": "CROSS",
-    "sym": "CKBUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0013071 rr 3.0 (with 4H trend)"
-   },
    {
     "t": "2026-12-15 15:49",
     "kind": "CROSS",
@@ -14217,6 +14182,41 @@
     "sym": "ZROUSDT",
     "dir": "SHORT",
     "text": "MAGNET REJECTING 0.6373 | px 0.629"
+   },
+   {
+    "t": "2026-12-15 17:49",
+    "kind": "RADAR",
+    "sym": "EDENUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.07105 | px 0.077"
+   },
+   {
+    "t": "2026-12-15 17:49",
+    "kind": "CROSS",
+    "sym": "TAIKOUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.05098 rr 14.76 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-15 17:49",
+    "kind": "CROSS",
+    "sym": "MANTRAUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.00136 rr 10.48 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-15 17:49",
+    "kind": "CROSS",
+    "sym": "UNIUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 3.7685 rr 1.58 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-15 17:49",
+    "kind": "CROSS",
+    "sym": "SKYAIUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.051165 rr 1.71 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -16412,8 +16412,8 @@
    },
    "EDENUSDT": {
     "key": "LONG:0.07105",
-    "stage": "REJECTING",
-    "ts": 1797335356.6673303
+    "stage": "APPROACHING",
+    "ts": 1797337155.984247
    },
    "HIVEUSDT": {
     "key": "SHORT:0.03682",
@@ -17303,8 +17303,8 @@
     "ts": 1797117565.7135715
    },
    "TAIKOUSDT": {
-    "key": "TAIKOUSDT|SHORT|1797284699999",
-    "ts": 1797288554.97678
+    "key": "TAIKOUSDT|LONG|1797336899999",
+    "ts": 1797337155.984247
    },
    "AKTUSDT": {
     "key": "AKTUSDT|SHORT|1797051599999",
@@ -17363,8 +17363,8 @@
     "ts": 1797117565.7135715
    },
    "SKYAIUSDT": {
-    "key": "SKYAIUSDT|LONG|1797286499999",
-    "ts": 1797290359.0537944
+    "key": "SKYAIUSDT|SHORT|1797335099999",
+    "ts": 1797337155.984247
    },
    "SLXUSDT": {
     "key": "SLXUSDT|SHORT|1797114599999",
@@ -17647,8 +17647,8 @@
     "ts": 1797294858.7178028
    },
    "MANTRAUSDT": {
-    "key": "MANTRAUSDT|SHORT|1797281999999",
-    "ts": 1797286751.7717166
+    "key": "MANTRAUSDT|LONG|1797332399999",
+    "ts": 1797337155.984247
    },
    "SOMIUSDT": {
     "key": "SOMIUSDT|SHORT|1797107399999",
@@ -18191,8 +18191,8 @@
     "ts": 1797086059.5291812
    },
    "UNIUSDT": {
-    "key": "UNIUSDT|LONG|1797310799999",
-    "ts": 1797311061.8642662
+    "key": "UNIUSDT|LONG|1797331499999",
+    "ts": 1797337155.984247
    },
    "ZROUSDT": {
     "key": "ZROUSDT|LONG|1797310799999",
@@ -19653,7 +19653,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-15 17:46"
+  "t": "2026-12-15 17:49"
  },
  "sweep4h": {
   "sent": {
@@ -20551,5 +20551,5 @@
    }
   ]
  },
- "updated": "2026-12-15 17:46:46.032038+05:30"
+ "updated": "2026-12-15 17:49:27.918033+05:30"
 }
