@@ -4389,7 +4389,7 @@
     "f240": 50.500429251871225
    }
   ],
-  "t": "2026-12-16 00:01"
+  "t": "2026-12-16 00:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 288
    }
   ],
-  "t": "2026-12-16 00:01"
+  "t": "2026-12-16 00:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-15",
@@ -13932,53 +13932,11 @@
    "not_in_zone": 12,
    "stale_bos": 26,
    "no_4h_structure": 1,
-   "t": "2026-12-15 23:49",
+   "t": "2026-12-16 00:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-15 21:49",
-    "kind": "CROSS",
-    "sym": "PREDICTUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.7073 rr 3.68 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-15 21:49",
-    "kind": "CROSS",
-    "sym": "CKBUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.00128825 rr 2.28 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-15 21:49",
-    "kind": "CROSS",
-    "sym": "HBARUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.046165 rr 1.52 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-15 21:49",
-    "kind": "CROSS",
-    "sym": "KAIAUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.02828 rr 3.28 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-15 22:04",
-    "kind": "CROSS",
-    "sym": "MONUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.00757 rr 3.29 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-15 22:04",
-    "kind": "CROSS",
-    "sym": "LITUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 1.99175 rr 2.63 (with 4H trend)"
-   },
    {
     "t": "2026-12-15 22:04",
     "kind": "CROSS",
@@ -14216,6 +14174,48 @@
     "sym": "CFXUSDT",
     "dir": "SHORT",
     "text": "MAGNET SWEEPING 0.02962 | px 0.02971"
+   },
+   {
+    "t": "2026-12-16 00:04",
+    "kind": "RADAR",
+    "sym": "XAUUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET REJECTING 3722.55 | px 3721.33"
+   },
+   {
+    "t": "2026-12-16 00:04",
+    "kind": "RADAR",
+    "sym": "XAGUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET REJECTING 43.4 | px 43.21"
+   },
+   {
+    "t": "2026-12-16 00:04",
+    "kind": "RADAR",
+    "sym": "STRKUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET APPROACHING 0.04643 | px 0.04521"
+   },
+   {
+    "t": "2026-12-16 00:04",
+    "kind": "CROSS",
+    "sym": "ACTUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.007516 rr 1.75 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-16 00:04",
+    "kind": "CROSS",
+    "sym": "FARTCOINUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.05537 rr 1.51 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-16 00:04",
+    "kind": "RADAR",
+    "sym": "CFXUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET REJECTING 0.02962 | px 0.02928"
    }
   ],
   "radar_state": {
@@ -14271,8 +14271,8 @@
    },
    "STRKUSDT": {
     "key": "SHORT:0.04643",
-    "stage": "IN_ZONE",
-    "ts": 1797319146.7288127
+    "stage": "APPROACHING",
+    "ts": 1797359655.287768
    },
    "RENDERUSDT": {
     "key": "SHORT:1.142",
@@ -15241,8 +15241,8 @@
    },
    "XAGUSDT": {
     "key": "SHORT:43.4",
-    "stage": "APPROACHING",
-    "ts": 1797341648.45677
+    "stage": "REJECTING",
+    "ts": 1797359655.287768
    },
    "ADAUSDT": {
     "key": "LONG:0.1238",
@@ -15261,8 +15261,8 @@
    },
    "XAUUSDT": {
     "key": "SHORT:3722.55",
-    "stage": "SWEEPING",
-    "ts": 1797357846.831439
+    "stage": "REJECTING",
+    "ts": 1797359655.287768
    },
    "BZUSDT": {
     "key": "LONG:91.2",
@@ -16561,8 +16561,8 @@
    },
    "CFXUSDT": {
     "key": "SHORT:0.02962",
-    "stage": "SWEEPING",
-    "ts": 1797358758.8688476
+    "stage": "REJECTING",
+    "ts": 1797359655.287768
    },
    "SANTOSUSDT": {
     "key": "SHORT:0.3569",
@@ -17890,8 +17890,8 @@
     "ts": 1797279555.6926908
    },
    "FARTCOINUSDT": {
-    "key": "FARTCOINUSDT|LONG|1797215399999",
-    "ts": 1797215653.277697
+    "key": "FARTCOINUSDT|LONG|1797353999999",
+    "ts": 1797359655.287768
    },
    "ATOMUSDT": {
     "key": "ATOMUSDT|SHORT|1797117299999",
@@ -18018,8 +18018,8 @@
     "ts": 1797139169.5520687
    },
    "ACTUSDT": {
-    "key": "ACTUSDT|SHORT|1797353999999",
-    "ts": 1797354261.6546986
+    "key": "ACTUSDT|LONG|1797359399999",
+    "ts": 1797359655.287768
    },
    "XMRUSDT": {
     "key": "XMRUSDT|SHORT|1797345899999",
@@ -19652,7 +19652,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-16 00:01"
+  "t": "2026-12-16 00:04"
  },
  "sweep4h": {
   "sent": {
@@ -20551,5 +20551,5 @@
    }
   ]
  },
- "updated": "2026-12-16 00:01:27.260897+05:30"
+ "updated": "2026-12-16 00:04:19.116534+05:30"
 }
