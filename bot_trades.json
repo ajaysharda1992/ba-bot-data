@@ -4389,7 +4389,7 @@
     "f240": 49.85828537571056
    }
   ],
-  "t": "2026-12-17 04:16"
+  "t": "2026-12-17 04:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 273
    }
   ],
-  "t": "2026-12-17 04:16"
+  "t": "2026-12-17 04:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-17",
@@ -13934,32 +13934,11 @@
    "bad_data": 1,
    "no_choch_struct": 1,
    "magnet_overshoot": 1,
-   "t": "2026-12-17 04:04",
+   "t": "2026-12-17 04:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-17 02:04",
-    "kind": "CROSS",
-    "sym": "ARKUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.13385 rr 13.32 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-17 02:04",
-    "kind": "CROSS",
-    "sym": "NATGASUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 3.352 rr 1.53 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-17 02:04",
-    "kind": "RADAR",
-    "sym": "SKYAIUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 0.03531 | px 0.05039"
-   },
    {
     "t": "2026-12-17 02:19",
     "kind": "RADAR",
@@ -14218,6 +14197,27 @@
     "sym": "FETUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.07905 rr 13.33 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-17 04:19",
+    "kind": "RADAR",
+    "sym": "ALGOUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.10524 | px 0.09742"
+   },
+   {
+    "t": "2026-12-17 04:19",
+    "kind": "CROSS",
+    "sym": "ICPUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 1.3425 rr 1.88 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-17 04:19",
+    "kind": "CROSS",
+    "sym": "1000FLOKIUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0151 rr 1.98 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -16273,8 +16273,8 @@
    },
    "ALGOUSDT": {
     "key": "SHORT:0.10524",
-    "stage": "APPROACHING",
-    "ts": 1797460458.374846
+    "stage": "IN_ZONE",
+    "ts": 1797461347.763346
    },
    "AVNTUSDT": {
     "key": "SHORT:0.06387",
@@ -16988,8 +16988,8 @@
     "ts": 1797138261.49414
    },
    "1000FLOKIUSDT": {
-    "key": "1000FLOKIUSDT|SHORT|1797117299999",
-    "ts": 1797117565.7135715
+    "key": "1000FLOKIUSDT|SHORT|1797461099999",
+    "ts": 1797461347.763346
    },
    "VETUSDT": {
     "key": "VETUSDT|SHORT|1797114599999",
@@ -17772,8 +17772,8 @@
     "ts": 1797435252.767142
    },
    "ICPUSDT": {
-    "key": "ICPUSDT|SHORT|1797455699999",
-    "ts": 1797455952.698999
+    "key": "ICPUSDT|LONG|1797459299999",
+    "ts": 1797461347.763346
    },
    "BMTUSDT": {
     "key": "BMTUSDT|LONG|1797088499999",
@@ -19654,7 +19654,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-17 04:16"
+  "t": "2026-12-17 04:19"
  },
  "sweep4h": {
   "sent": {
@@ -20597,5 +20597,5 @@
    }
   ]
  },
- "updated": "2026-12-17 04:16:32.316550+05:30"
+ "updated": "2026-12-17 04:19:09.593020+05:30"
 }
