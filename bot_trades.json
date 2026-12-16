@@ -4389,7 +4389,7 @@
     "f240": 56.006227451134016
    }
   ],
-  "t": "2026-12-16 08:31"
+  "t": "2026-12-16 08:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 266
    }
   ],
-  "t": "2026-12-16 08:31"
+  "t": "2026-12-16 08:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-16",
@@ -13932,46 +13932,11 @@
    "stale_bos": 27,
    "no_4h_structure": 1,
    "no_choch_struct": 1,
-   "t": "2026-12-16 08:19",
+   "t": "2026-12-16 08:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-16 07:34",
-    "kind": "CROSS",
-    "sym": "ADAUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.11985 rr 2.8 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-16 07:34",
-    "kind": "CROSS",
-    "sym": "SUIUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.53105 rr 3.35 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-16 07:34",
-    "kind": "CROSS",
-    "sym": "TAOUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 144.48 rr 11.85 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-16 07:34",
-    "kind": "CROSS",
-    "sym": "PUMPUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.0023155 rr 3.56 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-16 07:34",
-    "kind": "CROSS",
-    "sym": "AVAXUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 5.514 rr 2.5 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-16 07:34",
     "kind": "CROSS",
@@ -14216,6 +14181,41 @@
     "sym": "PREDICTUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.69775 rr 3.19 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-16 08:34",
+    "kind": "CROSS",
+    "sym": "OUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 1.01015 rr 2.03 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-16 08:34",
+    "kind": "CROSS",
+    "sym": "SKYAIUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.053935 rr 10.97 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-16 08:34",
+    "kind": "CROSS",
+    "sym": "ASTERUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.3943 rr 1.63 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-16 08:34",
+    "kind": "CROSS",
+    "sym": "FARTCOINUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.058495 rr 2.45 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-16 08:34",
+    "kind": "RADAR",
+    "sym": "CRVUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.1352 | px 0.1248"
    }
   ],
   "radar_state": {
@@ -16331,8 +16331,8 @@
    },
    "CRVUSDT": {
     "key": "SHORT:0.1352",
-    "stage": "APPROACHING",
-    "ts": 1797386648.3486009
+    "stage": "IN_ZONE",
+    "ts": 1797390262.5640883
    },
    "RAYSOLUSDT": {
     "key": "SHORT:1.4647",
@@ -17362,8 +17362,8 @@
     "ts": 1797117565.7135715
    },
    "SKYAIUSDT": {
-    "key": "SKYAIUSDT|LONG|1797372899999",
-    "ts": 1797373151.253663
+    "key": "SKYAIUSDT|SHORT|1797389999999",
+    "ts": 1797390262.5640883
    },
    "SLXUSDT": {
     "key": "SLXUSDT|SHORT|1797114599999",
@@ -17890,8 +17890,8 @@
     "ts": 1797279555.6926908
    },
    "FARTCOINUSDT": {
-    "key": "FARTCOINUSDT|LONG|1797353999999",
-    "ts": 1797359655.287768
+    "key": "FARTCOINUSDT|LONG|1797387299999",
+    "ts": 1797390262.5640883
    },
    "ATOMUSDT": {
     "key": "ATOMUSDT|SHORT|1797117299999",
@@ -18030,8 +18030,8 @@
     "ts": 1797138261.49414
    },
    "OUSDT": {
-    "key": "OUSDT|SHORT|1797371999999",
-    "ts": 1797374063.6357462
+    "key": "OUSDT|SHORT|1797387299999",
+    "ts": 1797390262.5640883
    },
    "TWTUSDT": {
     "key": "TWTUSDT|LONG|1796908499999",
@@ -18130,8 +18130,8 @@
     "ts": 1797231853.9359078
    },
    "ASTERUSDT": {
-    "key": "ASTERUSDT|LONG|1797324299999",
-    "ts": 1797324556.9876957
+    "key": "ASTERUSDT|LONG|1797385499999",
+    "ts": 1797390262.5640883
    },
    "PLUMEUSDT": {
     "key": "PLUMEUSDT|SHORT|1797096599999",
@@ -19652,7 +19652,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-16 08:31"
+  "t": "2026-12-16 08:34"
  },
  "sweep4h": {
   "sent": {
@@ -20562,5 +20562,5 @@
    }
   ]
  },
- "updated": "2026-12-16 08:31:16.540230+05:30"
+ "updated": "2026-12-16 08:34:25.525912+05:30"
 }
