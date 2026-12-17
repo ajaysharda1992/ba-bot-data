@@ -4389,7 +4389,7 @@
     "f240": 49.60883695882903
    }
   ],
-  "t": "2026-12-18 02:16"
+  "t": "2026-12-18 02:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 280
    }
   ],
-  "t": "2026-12-18 02:16"
+  "t": "2026-12-18 02:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-18",
@@ -13933,32 +13933,11 @@
    "no_4h_structure": 2,
    "no_choch_struct": 1,
    "no_choch_fresh": 1,
-   "t": "2026-12-18 02:04",
+   "t": "2026-12-18 02:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-18 00:19",
-    "kind": "RADAR",
-    "sym": "XAGUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET REJECTING 43.51 | px 43.46"
-   },
-   {
-    "t": "2026-12-18 00:19",
-    "kind": "CROSS",
-    "sym": "BTWUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 3.58865 rr 2.57 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-18 00:19",
-    "kind": "CROSS",
-    "sym": "FFUSDT",
-    "dir": "SHORT",
-    "text": "EM3 entry 0.04497 rr 7.37 (with 4H trend)"
-   },
    {
     "t": "2026-12-18 00:19",
     "kind": "RADAR",
@@ -14217,6 +14196,27 @@
     "sym": "ESPORTSUSDT",
     "dir": "LONG",
     "text": "EM3 entry 0.007227 rr 10.08 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-18 02:19",
+    "kind": "RADAR",
+    "sym": "XRPUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET APPROACHING 0.7948 | px 0.787"
+   },
+   {
+    "t": "2026-12-18 02:19",
+    "kind": "CROSS",
+    "sym": "XRPUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.7707 rr 1.53 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-18 02:19",
+    "kind": "CROSS",
+    "sym": "POWERUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.126535 rr 9.74 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -16161,9 +16161,9 @@
     "ts": 1797378562.5692084
    },
    "XRPUSDT": {
-    "key": "LONG:0.7615",
-    "stage": "REJECTING",
-    "ts": 1797272349.7203965
+    "key": "SHORT:0.7948",
+    "stage": "APPROACHING",
+    "ts": 1797540553.1912837
    },
    "UNIUSDT": {
     "key": "LONG:3.473",
@@ -17863,8 +17863,8 @@
     "ts": 1797131964.1040971
    },
    "XRPUSDT": {
-    "key": "XRPUSDT|SHORT|1797376499999",
-    "ts": 1797376757.3943472
+    "key": "XRPUSDT|LONG|1797535799999",
+    "ts": 1797540553.1912837
    },
    "IRYSUSDT": {
     "key": "IRYSUSDT|SHORT|1797143399999",
@@ -17987,8 +17987,8 @@
     "ts": 1796962770.6535995
    },
    "POWERUSDT": {
-    "key": "POWERUSDT|LONG|1797384599999",
-    "ts": 1797385756.1757057
+    "key": "POWERUSDT|LONG|1797540299999",
+    "ts": 1797540553.1912837
    },
    "LITUSDT": {
     "key": "LITUSDT|SHORT|1797516899999",
@@ -19653,7 +19653,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-18 02:16"
+  "t": "2026-12-18 02:19"
  },
  "sweep4h": {
   "sent": {
@@ -20627,5 +20627,5 @@
    }
   ]
  },
- "updated": "2026-12-18 02:16:16.241790+05:30"
+ "updated": "2026-12-18 02:19:14.969353+05:30"
 }
