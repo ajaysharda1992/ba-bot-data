@@ -4389,7 +4389,7 @@
     "f240": 54.94456621743144
    }
   ],
-  "t": "2026-12-17 15:16"
+  "t": "2026-12-17 15:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 271
    }
   ],
-  "t": "2026-12-17 15:16"
+  "t": "2026-12-17 15:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-17",
@@ -13929,30 +13929,16 @@
    "evaluated": 99,
    "stale_bos": 44,
    "magnet_no_sweep": 35,
-   "no_choch_struct": 2,
+   "no_choch_struct": 3,
    "not_in_zone": 14,
    "poi_misaligned": 1,
    "no_4h_structure": 1,
    "bad_data": 1,
-   "t": "2026-12-17 15:04",
-   "signals": 1,
+   "t": "2026-12-17 15:19",
+   "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-17 13:19",
-    "kind": "CROSS",
-    "sym": "INITUSDT",
-    "dir": "SHORT",
-    "text": "EM3 entry 0.20991 rr 6.56 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-17 13:19",
-    "kind": "CROSS",
-    "sym": "XLMUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.115485 rr 1.96 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-17 13:19",
     "kind": "RADAR",
@@ -14218,6 +14204,20 @@
     "sym": "APTUSDT",
     "dir": "SHORT",
     "text": "MAGNET SWEEPING 0.3333 | px 0.3335"
+   },
+   {
+    "t": "2026-12-17 15:19",
+    "kind": "RADAR",
+    "sym": "FIGHTUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.025641 | px 0.036442"
+   },
+   {
+    "t": "2026-12-17 15:19",
+    "kind": "CROSS",
+    "sym": "TRUTHUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0074885 rr 2.98 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -16602,9 +16602,9 @@
     "ts": 1795952966.216881
    },
    "FIGHTUSDT": {
-    "key": "SHORT:0.039264",
-    "stage": "SWEEPING",
-    "ts": 1797259745.7962513
+    "key": "LONG:0.025641",
+    "stage": "APPROACHING",
+    "ts": 1797500959.5521948
    },
    "BATUSDT": {
     "key": "LONG:0.05483",
@@ -17692,8 +17692,8 @@
     "ts": 1797081568.8603823
    },
    "TRUTHUSDT": {
-    "key": "TRUTHUSDT|SHORT|1797443099999",
-    "ts": 1797443357.7205317
+    "key": "TRUTHUSDT|SHORT|1797500699999",
+    "ts": 1797500959.5521948
    },
    "TSTUSDT": {
     "key": "TSTUSDT|SHORT|1797145199999",
@@ -19654,7 +19654,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-17 15:16"
+  "t": "2026-12-17 15:19"
  },
  "sweep4h": {
   "sent": {
@@ -20605,5 +20605,5 @@
    }
   ]
  },
- "updated": "2026-12-17 15:16:09.978726+05:30"
+ "updated": "2026-12-17 15:19:21.181712+05:30"
 }
