@@ -4389,7 +4389,7 @@
     "f240": 49.71033124779885
    }
   ],
-  "t": "2026-12-17 11:31"
+  "t": "2026-12-17 11:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 262
    }
   ],
-  "t": "2026-12-17 11:31"
+  "t": "2026-12-17 11:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-17",
@@ -13934,32 +13934,11 @@
    "no_4h_structure": 1,
    "no_choch_fresh": 2,
    "bad_data": 1,
-   "t": "2026-12-17 11:19",
+   "t": "2026-12-17 11:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-17 09:04",
-    "kind": "CROSS",
-    "sym": "WOOUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.012115 rr 4.23 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-17 09:19",
-    "kind": "RADAR",
-    "sym": "FILUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET APPROACHING 0.4102 | px 0.4036"
-   },
-   {
-    "t": "2026-12-17 09:34",
-    "kind": "CROSS",
-    "sym": "CAPUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.11999 rr 1.64 (with 4H trend)"
-   },
    {
     "t": "2026-12-17 09:34",
     "kind": "RADAR",
@@ -14218,6 +14197,27 @@
     "sym": "SAGAUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.01197 rr 1.83 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-17 11:34",
+    "kind": "CROSS",
+    "sym": "NATGASUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 3.3515 rr 2.04 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-17 11:34",
+    "kind": "RADAR",
+    "sym": "ALGOUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.10524 | px 0.09826"
+   },
+   {
+    "t": "2026-12-17 11:34",
+    "kind": "RADAR",
+    "sym": "1000FLOKIUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.01334 | px 0.01455"
    }
   ],
   "radar_state": {
@@ -14847,9 +14847,9 @@
     "ts": 1796421872.5008223
    },
    "1000FLOKIUSDT": {
-    "key": "SHORT:0.01541",
+    "key": "LONG:0.01334",
     "stage": "APPROACHING",
-    "ts": 1796860167.7936373
+    "ts": 1797487461.6107163
    },
    "AIGENSYNUSDT": {
     "key": "SHORT:0.01569",
@@ -16273,8 +16273,8 @@
    },
    "ALGOUSDT": {
     "key": "SHORT:0.10524",
-    "stage": "APPROACHING",
-    "ts": 1797473950.2668052
+    "stage": "IN_ZONE",
+    "ts": 1797487461.6107163
    },
    "AVNTUSDT": {
     "key": "SHORT:0.06387",
@@ -17520,8 +17520,8 @@
     "ts": 1797139169.5520687
    },
    "NATGASUSDT": {
-    "key": "NATGASUSDT|LONG|1797471899999",
-    "ts": 1797474862.7570949
+    "key": "NATGASUSDT|SHORT|1797487199999",
+    "ts": 1797487461.6107163
    },
    "PUMPUSDT": {
     "key": "PUMPUSDT|LONG|1797460199999",
@@ -19654,7 +19654,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-17 11:31"
+  "t": "2026-12-17 11:34"
  },
  "sweep4h": {
   "sent": {
@@ -20603,5 +20603,5 @@
    }
   ]
  },
- "updated": "2026-12-17 11:31:10.811510+05:30"
+ "updated": "2026-12-17 11:34:23.639895+05:30"
 }
