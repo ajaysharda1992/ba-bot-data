@@ -4389,7 +4389,7 @@
     "f240": 52.61752989798863
    }
   ],
-  "t": "2026-12-18 21:31"
+  "t": "2026-12-18 21:32"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 276
    }
   ],
-  "t": "2026-12-18 21:31"
+  "t": "2026-12-18 21:32"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-18",
@@ -19657,7 +19657,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-18 21:31"
+  "t": "2026-12-18 21:32"
  },
  "sweep4h": {
   "sent": {
@@ -19890,103 +19890,14 @@
    "1MBABYDOGEUSDT|1797595199999": 1797595369.5167077,
    "LDOUSDT|1797595199999": 1797595370.1620557,
    "MMTUSDT|1797595199999": 1797595370.7579896,
-   "BANUSDT|1797595199999": 1797595371.3895895
+   "BANUSDT|1797595199999": 1797595371.3895895,
+   "SEIUSDT|1797609599999": 1797609759.4612997,
+   "BTCUSDT|1797609599999": 1797609760.1007192,
+   "INJUSDT|1797609599999": 1797609760.730415,
+   "ENSUSDT|1797609599999": 1797609761.3203943,
+   "AINUSDT|1797609599999": 1797609761.9146876
   },
   "log": [
-   {
-    "t": "2026-12-17 01:33",
-    "sym": "ATOMUSDT",
-    "dir": "LONG",
-    "align": "CROSS",
-    "major": true,
-    "qualified": false,
-    "entry": 0.921,
-    "sl": 0.882674,
-    "tp": 0.997652,
-    "mode": "close",
-    "volX": 2.02,
-    "state4": "BEARISH",
-    "draw": "PDH",
-    "drawR": 0.73,
-    "draw_qual": true,
-    "precise": null
-   },
-   {
-    "t": "2026-12-17 05:33",
-    "sym": "XPINUSDT",
-    "dir": "LONG",
-    "align": "CROSS",
-    "major": false,
-    "qualified": false,
-    "entry": 0.0006927,
-    "sl": 0.0006705926,
-    "tp": 0.0007369148,
-    "mode": "close",
-    "volX": 2.55,
-    "state4": "BEARISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-17 09:33",
-    "sym": "SAGAUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.01187,
-    "sl": 0.012168225,
-    "tp": 0.01127355,
-    "mode": "close",
-    "volX": 15.96,
-    "state4": "BEARISH",
-    "draw": "PDL",
-    "drawR": 0.91,
-    "draw_qual": true,
-    "precise": {
-     "level": "PDC",
-     "price": 0.01201,
-     "tp4": 0.0113771
-    }
-   },
-   {
-    "t": "2026-12-17 09:33",
-    "sym": "1000FLOKIUSDT",
-    "dir": "SHORT",
-    "align": "CROSS",
-    "major": true,
-    "qualified": false,
-    "entry": 0.01484,
-    "sl": 0.01560337,
-    "tp": 0.01331326,
-    "mode": "close",
-    "volX": 2.69,
-    "state4": "BULLISH",
-    "draw": "PDL",
-    "drawR": 1.49,
-    "draw_qual": true,
-    "precise": null
-   },
-   {
-    "t": "2026-12-17 09:33",
-    "sym": "CLUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 79.58,
-    "sl": 78.192535,
-    "tp": 82.35493,
-    "mode": "close",
-    "volX": 1.6,
-    "state4": "BULLISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
    {
     "t": "2026-12-17 09:33",
     "sym": "FLUIDUSDT",
@@ -20648,8 +20559,106 @@
     "drawR": 0.27,
     "draw_qual": false,
     "precise": null
+   },
+   {
+    "t": "2026-12-18 21:32",
+    "sym": "SEIUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": true,
+    "entry": 0.03035,
+    "sl": 0.029525645,
+    "tp": 0.03199871,
+    "mode": "close",
+    "volX": 1.56,
+    "state4": "BULLISH",
+    "draw": "PDH",
+    "drawR": 0.92,
+    "draw_qual": true,
+    "precise": {
+     "level": "PDC",
+     "price": 0.02981,
+     "tp4": 0.03094742
+    }
+   },
+   {
+    "t": "2026-12-18 21:32",
+    "sym": "BTCUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 45353.8,
+    "sl": 43714.33,
+    "tp": 48632.74,
+    "mode": "close",
+    "volX": 1.65,
+    "state4": "BEARISH",
+    "draw": "PDH",
+    "drawR": 0.69,
+    "draw_qual": true,
+    "precise": null
+   },
+   {
+    "t": "2026-12-18 21:32",
+    "sym": "INJUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 4.845,
+    "sl": 4.6659905,
+    "tp": 5.203019,
+    "mode": "close",
+    "volX": 1.54,
+    "state4": "BULLISH",
+    "draw": "PDH",
+    "drawR": 1.3,
+    "draw_qual": true,
+    "precise": {
+     "level": "PDO",
+     "price": 4.732,
+     "tp4": 4.996038
+    }
+   },
+   {
+    "t": "2026-12-18 21:32",
+    "sym": "ENSUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 2.91145,
+    "sl": 2.819764,
+    "tp": 3.094822,
+    "mode": "limit55",
+    "volX": 2.1,
+    "state4": "BULLISH",
+    "draw": "PDH",
+    "drawR": 0.9,
+    "draw_qual": true,
+    "precise": null
+   },
+   {
+    "t": "2026-12-18 21:32",
+    "sym": "AINUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": true,
+    "qualified": false,
+    "entry": 0.06256,
+    "sl": 0.05893147,
+    "tp": 0.06981706,
+    "mode": "close",
+    "volX": 3.83,
+    "state4": "BEARISH",
+    "draw": "PDH",
+    "drawR": 0.6,
+    "draw_qual": true,
+    "precise": null
    }
   ]
  },
- "updated": "2026-12-18 21:31:12.260370+05:30"
+ "updated": "2026-12-18 21:32:41.915238+05:30"
 }
