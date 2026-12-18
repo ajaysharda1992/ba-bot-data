@@ -4389,7 +4389,7 @@
     "f240": 50.378298484480624
    }
   ],
-  "t": "2026-12-19 04:31"
+  "t": "2026-12-19 04:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 285
    }
   ],
-  "t": "2026-12-19 04:31"
+  "t": "2026-12-19 04:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-19",
@@ -13933,32 +13933,11 @@
    "no_choch_fresh": 1,
    "risk_wide": 1,
    "no_4h_structure": 1,
-   "t": "2026-12-19 04:19",
+   "t": "2026-12-19 04:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-19 03:04",
-    "kind": "CROSS",
-    "sym": "INJUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 4.889 rr 4.32 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-19 03:04",
-    "kind": "CROSS",
-    "sym": "ARBUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.108755 rr 8.09 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-19 03:04",
-    "kind": "CROSS",
-    "sym": "HBARUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.047435 rr 11.64 (with 4H trend)"
-   },
    {
     "t": "2026-12-19 03:04",
     "kind": "CROSS",
@@ -14217,6 +14196,27 @@
     "sym": "PENGUUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.003318 rr 1.91 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-19 04:34",
+    "kind": "RADAR",
+    "sym": "AKEUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.0006889 | px 0.0005596"
+   },
+   {
+    "t": "2026-12-19 04:34",
+    "kind": "RADAR",
+    "sym": "ONDOUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.2389 | px 0.2163"
+   },
+   {
+    "t": "2026-12-19 04:34",
+    "kind": "RADAR",
+    "sym": "FETUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.0775 | px 0.0868"
    }
   ],
   "radar_state": {
@@ -14878,7 +14878,7 @@
    "FETUSDT": {
     "key": "LONG:0.0775",
     "stage": "APPROACHING",
-    "ts": 1797506353.2334442
+    "ts": 1797635059.9790823
    },
    "ETCUSDT": {
     "key": "SHORT:4.743",
@@ -15697,8 +15697,8 @@
    },
    "AKEUSDT": {
     "key": "SHORT:0.0006889",
-    "stage": "APPROACHING",
-    "ts": 1797632358.943194
+    "stage": "IN_ZONE",
+    "ts": 1797635059.9790823
    },
    "ZKCUSDT": {
     "key": "SHORT:0.03059",
@@ -15867,8 +15867,8 @@
    },
    "ONDOUSDT": {
     "key": "SHORT:0.2389",
-    "stage": "IN_ZONE",
-    "ts": 1797634162.164824
+    "stage": "APPROACHING",
+    "ts": 1797635059.9790823
    },
    "1000SHIBUSDT": {
     "key": "SHORT:0.003312",
@@ -18893,7 +18893,7 @@
     "pdl": 429.13,
     "dsh": 468.93,
     "dsl": 416.24,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": true
    },
    "DOGEUSDT": {
@@ -18902,7 +18902,7 @@
     "pdl": 0.04388,
     "dsh": 0.05106,
     "dsl": 0.04257,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "OUSDT": {
@@ -18929,7 +18929,7 @@
     "pdl": 0.10154,
     "dsh": 0.12023,
     "dsl": 0.09208,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "1000PEPEUSDT": {
@@ -18947,7 +18947,7 @@
     "pdl": 2.221,
     "dsh": 3.042,
     "dsl": 2.119,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "RIVERUSDT": {
@@ -19001,7 +19001,7 @@
     "pdl": 0.1199,
     "dsh": 0.1316,
     "dsl": 0.1164,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "UNIUSDT": {
@@ -19010,7 +19010,7 @@
     "pdl": 3.835,
     "dsh": 4.173,
     "dsl": 3.473,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "BTWUSDT": {
@@ -19055,7 +19055,7 @@
     "pdl": 150.07,
     "dsh": 164.93,
     "dsl": 139.66,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "CAPUSDT": {
@@ -19082,7 +19082,7 @@
     "pdl": 0.03745,
     "dsh": 0.07295,
     "dsl": 0.03623,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "POWERUSDT": {
@@ -19110,7 +19110,7 @@
     "dsh": 0.06219,
     "dsl": 0.03359,
     "swept_pdh": true,
-    "swept_pdl": false
+    "swept_pdl": true
    },
    "LTCUSDT": {
     "state": "BULLISH",
@@ -19118,7 +19118,7 @@
     "pdl": 39.67,
     "dsh": 42.92,
     "dsl": 35.87,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "ICNTUSDT": {
@@ -19136,7 +19136,7 @@
     "pdl": 5.67,
     "dsh": 6.076,
     "dsl": 4.981,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "AAVEUSDT": {
@@ -19164,7 +19164,7 @@
     "dsh": 0.0465,
     "dsl": 0.034661,
     "swept_pdh": false,
-    "swept_pdl": false
+    "swept_pdl": true
    },
    "JASMYUSDT": {
     "state": "BEARISH",
@@ -19289,7 +19289,7 @@
     "pdl": 0.1982,
     "dsh": 0.2389,
     "dsl": 0.1945,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "INJUSDT": {
@@ -19307,7 +19307,7 @@
     "pdl": 0.09512,
     "dsh": 0.14014,
     "dsl": 0.08926,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "SIRENUSDT": {
@@ -19334,7 +19334,7 @@
     "pdl": 0.09956,
     "dsh": 0.11815,
     "dsl": 0.09415,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "TRXUSDT": {
@@ -19370,7 +19370,7 @@
     "pdl": 2.3107,
     "dsh": 2.5412,
     "dsl": 1.7537,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "FETUSDT": {
@@ -19388,7 +19388,7 @@
     "pdl": 0.06417,
     "dsh": 0.07655,
     "dsl": 0.06417,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "DOTUSDT": {
@@ -19397,7 +19397,7 @@
     "pdl": 0.5299,
     "dsh": 0.5925,
     "dsl": 0.4593,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "BANUSDT": {
@@ -19631,7 +19631,7 @@
     "pdl": 0.1842,
     "dsh": 0.2147,
     "dsl": 0.1782,
-    "swept_pdh": false,
+    "swept_pdh": true,
     "swept_pdl": false
    },
    "PENGUUSDT": {
@@ -19662,7 +19662,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-19 04:31"
+  "t": "2026-12-19 04:34"
  },
  "sweep4h": {
   "sent": {
@@ -20670,5 +20670,5 @@
    }
   ]
  },
- "updated": "2026-12-19 04:31:06.102195+05:30"
+ "updated": "2026-12-19 04:34:21.761110+05:30"
 }
