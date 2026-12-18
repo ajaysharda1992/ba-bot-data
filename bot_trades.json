@@ -4389,7 +4389,7 @@
     "f240": 51.37763419147943
    }
   ],
-  "t": "2026-12-19 02:01"
+  "t": "2026-12-19 02:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 284
    }
   ],
-  "t": "2026-12-19 02:01"
+  "t": "2026-12-19 02:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-19",
@@ -13928,30 +13928,15 @@
   "funnel": {
    "evaluated": 99,
    "stale_bos": 31,
-   "not_in_zone": 24,
+   "not_in_zone": 25,
    "magnet_no_sweep": 41,
-   "no_choch_fresh": 1,
    "no_choch_struct": 1,
    "no_4h_structure": 1,
-   "t": "2026-12-19 01:49",
+   "t": "2026-12-19 02:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-18 23:49",
-    "kind": "CROSS",
-    "sym": "BTWUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 3.4718 rr 1.98 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-18 23:49",
-    "kind": "CROSS",
-    "sym": "NATGASUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 3.138 rr 2.28 (with 4H trend)"
-   },
    {
     "t": "2026-12-18 23:49",
     "kind": "RADAR",
@@ -14217,6 +14202,20 @@
     "sym": "ONDOUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.21555 rr 9.49 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-19 02:04",
+    "kind": "RADAR",
+    "sym": "STRKUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.05007 | px 0.04357"
+   },
+   {
+    "t": "2026-12-19 02:04",
+    "kind": "CROSS",
+    "sym": "STRKUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.04404 rr 7.59 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -14272,8 +14271,8 @@
    },
    "STRKUSDT": {
     "key": "SHORT:0.05007",
-    "stage": "IN_ZONE",
-    "ts": 1797619748.4370844
+    "stage": "APPROACHING",
+    "ts": 1797626049.0427425
    },
    "RENDERUSDT": {
     "key": "SHORT:1.142",
@@ -18468,8 +18467,8 @@
     "ts": 1797131964.1040971
    },
    "STRKUSDT": {
-    "key": "STRKUSDT|LONG|1797611399999",
-    "ts": 1797611658.9210439
+    "key": "STRKUSDT|SHORT|1797625799999",
+    "ts": 1797626049.0427425
    },
    "NAORISUSDT": {
     "key": "NAORISUSDT|SHORT|1797114599999",
@@ -19662,7 +19661,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-19 02:01"
+  "t": "2026-12-19 02:04"
  },
  "sweep4h": {
   "sent": {
@@ -20670,5 +20669,5 @@
    }
   ]
  },
- "updated": "2026-12-19 02:01:20.925933+05:30"
+ "updated": "2026-12-19 02:04:10.262563+05:30"
 }
