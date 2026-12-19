@@ -4389,7 +4389,7 @@
     "f240": 47.298156773589724
    }
   ],
-  "t": "2026-12-19 21:31"
+  "t": "2026-12-19 21:33"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 278
    }
   ],
-  "t": "2026-12-19 21:31"
+  "t": "2026-12-19 21:33"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-19",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-19 21:31"
+  "t": "2026-12-19 21:33"
  },
  "sweep4h": {
   "sent": {
@@ -19922,81 +19922,13 @@
    "GPSUSDT|1797681599999": 1797681805.708554,
    "POLUSDT|1797681599999": 1797681806.3813744,
    "WOOUSDT|1797681599999": 1797681807.0013468,
-   "JCTUSDT|1797681599999": 1797681807.6069293
+   "JCTUSDT|1797681599999": 1797681807.6069293,
+   "PROMUSDT|1797695999999": 1797696193.2143178,
+   "ZORAUSDT|1797695999999": 1797696193.8442304,
+   "RESOLVUSDT|1797695999999": 1797696194.4707575,
+   "DYDXUSDT|1797695999999": 1797696195.1094031
   },
   "log": [
-   {
-    "t": "2026-12-17 21:32",
-    "sym": "OGUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": true,
-    "qualified": false,
-    "entry": 1.53915,
-    "sl": 1.331999,
-    "tp": 1.953452,
-    "mode": "limit55",
-    "volX": 57.89,
-    "state4": "BULLISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-18 01:33",
-    "sym": "JASMYUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.002832,
-    "sl": 0.002751866,
-    "tp": 0.002992268,
-    "mode": "close",
-    "volX": 3.39,
-    "state4": "BULLISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-18 01:33",
-    "sym": "XMRUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 364.2,
-    "sl": 348.77605,
-    "tp": 395.0479,
-    "mode": "close",
-    "volX": 1.58,
-    "state4": "BULLISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-18 01:33",
-    "sym": "SIRENUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 0.011023,
-    "sl": 0.013209785,
-    "tp": 0.00664943,
-    "mode": "limit55",
-    "volX": 24.49,
-    "state4": "BEARISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
    {
     "t": "2026-12-18 01:33",
     "sym": "BANUSDT",
@@ -20692,8 +20624,84 @@
     "drawR": 2.08,
     "draw_qual": false,
     "precise": null
+   },
+   {
+    "t": "2026-12-19 21:33",
+    "sym": "PROMUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": true,
+    "qualified": false,
+    "entry": 3.7852,
+    "sl": 3.524705,
+    "tp": 4.30619,
+    "mode": "limit55",
+    "volX": 2.36,
+    "state4": "BEARISH",
+    "draw": "PDH",
+    "drawR": 0.84,
+    "draw_qual": true,
+    "precise": null
+   },
+   {
+    "t": "2026-12-19 21:33",
+    "sym": "ZORAUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": true,
+    "entry": 0.003619,
+    "sl": 0.0035516645,
+    "tp": 0.003753671,
+    "mode": "close",
+    "volX": 1.52,
+    "state4": "BULLISH",
+    "draw": null,
+    "drawR": null,
+    "draw_qual": false,
+    "precise": null
+   },
+   {
+    "t": "2026-12-19 21:33",
+    "sym": "RESOLVUSDT",
+    "dir": "SHORT",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.0095105,
+    "sl": 0.010015,
+    "tp": 0.0085015,
+    "mode": "limit55",
+    "volX": 81.24,
+    "state4": "BEARISH",
+    "draw": "PDL",
+    "drawR": 0.36,
+    "draw_qual": false,
+    "precise": {
+     "level": "PDO",
+     "price": 0.00962,
+     "tp4": 0.00804
+    }
+   },
+   {
+    "t": "2026-12-19 21:33",
+    "sym": "DYDXUSDT",
+    "dir": "SHORT",
+    "align": "CROSS",
+    "major": true,
+    "qualified": false,
+    "entry": 0.05608,
+    "sl": 0.057235725,
+    "tp": 0.05376855,
+    "mode": "close",
+    "volX": 4.1,
+    "state4": "BULLISH",
+    "draw": "PDH",
+    "drawR": 0.1,
+    "draw_qual": false,
+    "precise": null
    }
   ]
  },
- "updated": "2026-12-19 21:31:23.159340+05:30"
+ "updated": "2026-12-19 21:33:15.109764+05:30"
 }
