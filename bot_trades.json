@@ -4389,7 +4389,7 @@
     "f240": 53.40072380006191
    }
   ],
-  "t": "2026-12-19 06:01"
+  "t": "2026-12-19 06:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 262
    }
   ],
-  "t": "2026-12-19 06:01"
+  "t": "2026-12-19 06:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-19",
@@ -13933,46 +13933,11 @@
    "no_choch_struct": 1,
    "risk_wide": 1,
    "no_4h_structure": 1,
-   "t": "2026-12-19 05:49",
+   "t": "2026-12-19 06:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-19 03:49",
-    "kind": "CROSS",
-    "sym": "FILUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.4399 rr 3.16 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-19 03:49",
-    "kind": "RADAR",
-    "sym": "AKEUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 0.0006889 | px 0.0005539"
-   },
-   {
-    "t": "2026-12-19 03:49",
-    "kind": "CROSS",
-    "sym": "AKEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0005702 rr 7.46 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-19 04:04",
-    "kind": "RADAR",
-    "sym": "SOLUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 63.25 | px 57.88"
-   },
-   {
-    "t": "2026-12-19 04:04",
-    "kind": "CROSS",
-    "sym": "DOGEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.04727 rr 2.26 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-19 04:04",
     "kind": "RADAR",
@@ -14217,6 +14182,41 @@
     "sym": "ATUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.04963 rr 1.57 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-19 06:04",
+    "kind": "RADAR",
+    "sym": "SOLUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 63.25 | px 58.28"
+   },
+   {
+    "t": "2026-12-19 06:04",
+    "kind": "CROSS",
+    "sym": "NATGASUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 3.123 rr 2.19 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-19 06:04",
+    "kind": "CROSS",
+    "sym": "STARUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.03978 rr 1.57 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-19 06:04",
+    "kind": "CROSS",
+    "sym": "EIGENUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.077205 rr 3.21 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-19 06:04",
+    "kind": "CROSS",
+    "sym": "PONSUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.1415 rr 3.13 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -14872,8 +14872,8 @@
    },
    "SOLUSDT": {
     "key": "SHORT:63.25",
-    "stage": "APPROACHING",
-    "ts": 1797633250.7051427
+    "stage": "IN_ZONE",
+    "ts": 1797640464.1366763
    },
    "FETUSDT": {
     "key": "LONG:0.0775",
@@ -16812,8 +16812,8 @@
     "ts": 1797134663.164918
    },
    "PONSUSDT": {
-    "key": "PONSUSDT|SHORT|1797635699999",
-    "ts": 1797635949.9256473
+    "key": "PONSUSDT|LONG|1797640199999",
+    "ts": 1797640464.1366763
    },
    "PIEVERSEUSDT": {
     "key": "PIEVERSEUSDT|LONG|1797637499999",
@@ -17524,8 +17524,8 @@
     "ts": 1797139169.5520687
    },
    "NATGASUSDT": {
-    "key": "NATGASUSDT|SHORT|1797631199999",
-    "ts": 1797631462.2109497
+    "key": "NATGASUSDT|LONG|1797640199999",
+    "ts": 1797640464.1366763
    },
    "PUMPUSDT": {
     "key": "PUMPUSDT|SHORT|1797628499999",
@@ -18300,8 +18300,8 @@
     "ts": 1797122958.2429872
    },
    "EIGENUSDT": {
-    "key": "EIGENUSDT|SHORT|1797603299999",
-    "ts": 1797604456.581331
+    "key": "EIGENUSDT|SHORT|1797640199999",
+    "ts": 1797640464.1366763
    },
    "RUNEUSDT": {
     "key": "RUNEUSDT|SHORT|1797146099999",
@@ -18756,8 +18756,8 @@
     "ts": 1797389346.1687937
    },
    "STARUSDT": {
-    "key": "STARUSDT|LONG|1797627599999",
-    "ts": 1797627852.621641
+    "key": "STARUSDT|SHORT|1797640199999",
+    "ts": 1797640464.1366763
    }
   },
   "daily": {
@@ -19662,7 +19662,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-19 06:01"
+  "t": "2026-12-19 06:04"
  },
  "sweep4h": {
   "sent": {
@@ -20670,5 +20670,5 @@
    }
   ]
  },
- "updated": "2026-12-19 06:01:18.363142+05:30"
+ "updated": "2026-12-19 06:04:27.141522+05:30"
 }
