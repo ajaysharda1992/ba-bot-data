@@ -4389,7 +4389,7 @@
     "f240": 54.10486835267054
    }
   ],
-  "t": "2026-12-20 22:01"
+  "t": "2026-12-20 22:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 294
    }
   ],
-  "t": "2026-12-20 22:01"
+  "t": "2026-12-20 22:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-20",
@@ -13931,32 +13931,11 @@
    "stale_bos": 25,
    "not_in_zone": 10,
    "no_choch_struct": 1,
-   "t": "2026-12-20 21:49",
+   "t": "2026-12-20 22:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-20 17:49",
-    "kind": "CROSS",
-    "sym": "WOOUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.00881 rr 1.7 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-20 17:49",
-    "kind": "CROSS",
-    "sym": "ARBUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.113525 rr 1.64 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-20 18:04",
-    "kind": "CROSS",
-    "sym": "SOLUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 59.73 rr 2.06 (with 4H trend)"
-   },
    {
     "t": "2026-12-20 18:04",
     "kind": "CROSS",
@@ -14215,6 +14194,27 @@
     "sym": "ONDOUSDT",
     "dir": "LONG",
     "text": "MAGNET SWEEPING 0.2025 | px 0.2024"
+   },
+   {
+    "t": "2026-12-20 22:04",
+    "kind": "CROSS",
+    "sym": "RIVERUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 1.25465 rr 2.64 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-20 22:04",
+    "kind": "RADAR",
+    "sym": "WLFIUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.00597 | px 0.006854"
+   },
+   {
+    "t": "2026-12-20 22:04",
+    "kind": "CROSS",
+    "sym": "HANAUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.01423 rr 3.19 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -15126,7 +15126,7 @@
    "WLFIUSDT": {
     "key": "LONG:0.00597",
     "stage": "APPROACHING",
-    "ts": 1797762846.8714151
+    "ts": 1797784453.925046
    },
    "PARTIUSDT": {
     "key": "SHORT:0.03136",
@@ -16856,8 +16856,8 @@
     "ts": 1797138261.49414
    },
    "HANAUSDT": {
-    "key": "HANAUSDT|SHORT|1797757199999",
-    "ts": 1797761062.702168
+    "key": "HANAUSDT|LONG|1797784199999",
+    "ts": 1797784453.925046
    },
    "POLUSDT": {
     "key": "POLUSDT|LONG|1797133499999",
@@ -17568,8 +17568,8 @@
     "ts": 1797106766.447092
    },
    "RIVERUSDT": {
-    "key": "RIVERUSDT|LONG|1797743699999",
-    "ts": 1797743950.5277214
+    "key": "RIVERUSDT|SHORT|1797784199999",
+    "ts": 1797784453.925046
    },
    "ZESTUSDT": {
     "key": "ZESTUSDT|SHORT|1797076799999",
@@ -19670,7 +19670,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-20 22:01"
+  "t": "2026-12-20 22:04"
  },
  "sweep4h": {
   "sent": {
@@ -20723,5 +20723,5 @@
    }
   ]
  },
- "updated": "2026-12-20 22:01:31.972247+05:30"
+ "updated": "2026-12-20 22:04:15.926971+05:30"
 }
