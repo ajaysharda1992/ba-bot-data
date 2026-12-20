@@ -4389,7 +4389,7 @@
     "f240": 51.13419495681336
    }
   ],
-  "t": "2026-12-20 05:31"
+  "t": "2026-12-20 05:32"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 231
    }
   ],
-  "t": "2026-12-20 05:31"
+  "t": "2026-12-20 05:32"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-20",
@@ -19670,7 +19670,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-20 05:31"
+  "t": "2026-12-20 05:32"
  },
  "sweep4h": {
   "sent": {
@@ -19930,85 +19930,13 @@
    "MAGICUSDT|1797710399999": 1797710579.4631248,
    "TRIAUSDT|1797710399999": 1797710580.0543702,
    "INITUSDT|1797710399999": 1797710580.7597017,
-   "BIRBUSDT|1797710399999": 1797710581.3911324
+   "BIRBUSDT|1797710399999": 1797710581.3911324,
+   "ICNTUSDT|1797724799999": 1797724958.5643916,
+   "RESOLVUSDT|1797724799999": 1797724959.1374102,
+   "VETUSDT|1797724799999": 1797724959.7011425,
+   "MAVIAUSDT|1797724799999": 1797724960.266847
   },
   "log": [
-   {
-    "t": "2026-12-18 09:33",
-    "sym": "INITUSDT",
-    "dir": "SHORT",
-    "align": "CROSS",
-    "major": true,
-    "qualified": false,
-    "entry": 0.2500055,
-    "sl": 0.278467075,
-    "tp": 0.19308235,
-    "mode": "limit55",
-    "volX": 1.94,
-    "state4": "BULLISH",
-    "draw": "PDH",
-    "drawR": 0.11,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-18 09:33",
-    "sym": "AKEUSDT",
-    "dir": "SHORT",
-    "align": "WITH",
-    "major": true,
-    "qualified": false,
-    "entry": 0.00058629,
-    "sl": 0.000626939,
-    "tp": 0.000504992,
-    "mode": "limit55",
-    "volX": 2.78,
-    "state4": "BEARISH",
-    "draw": "PDL",
-    "drawR": 3.33,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-18 09:33",
-    "sym": "NMRUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 9.2063,
-    "sl": 8.7498555,
-    "tp": 10.119189,
-    "mode": "limit55",
-    "volX": 6.48,
-    "state4": "BULLISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": null
-   },
-   {
-    "t": "2026-12-18 13:32",
-    "sym": "EGLDUSDT",
-    "dir": "LONG",
-    "align": "WITH",
-    "major": false,
-    "qualified": false,
-    "entry": 2.53495,
-    "sl": 2.2076835,
-    "tp": 3.189483,
-    "mode": "limit55",
-    "volX": 11.39,
-    "state4": "BULLISH",
-    "draw": null,
-    "drawR": null,
-    "draw_qual": false,
-    "precise": {
-     "level": "PDC",
-     "price": 2.326,
-     "tp4": 2.799266
-    }
-   },
    {
     "t": "2026-12-18 13:32",
     "sym": "ARXUSDT",
@@ -20700,8 +20628,80 @@
     "drawR": null,
     "draw_qual": false,
     "precise": null
+   },
+   {
+    "t": "2026-12-20 05:32",
+    "sym": "ICNTUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.522635,
+    "sl": 0.47478675,
+    "tp": 0.6183315,
+    "mode": "limit55",
+    "volX": 1.67,
+    "state4": "BULLISH",
+    "draw": "PDH",
+    "drawR": 0.93,
+    "draw_qual": true,
+    "precise": null
+   },
+   {
+    "t": "2026-12-20 05:32",
+    "sym": "RESOLVUSDT",
+    "dir": "SHORT",
+    "align": "WITH",
+    "major": false,
+    "qualified": true,
+    "entry": 0.00882,
+    "sl": 0.009243845,
+    "tp": 0.00797231,
+    "mode": "close",
+    "volX": 20.56,
+    "state4": "BEARISH",
+    "draw": null,
+    "drawR": null,
+    "draw_qual": false,
+    "precise": null
+   },
+   {
+    "t": "2026-12-20 05:32",
+    "sym": "VETUSDT",
+    "dir": "LONG",
+    "align": "WITH",
+    "major": false,
+    "qualified": false,
+    "entry": 0.00454,
+    "sl": 0.0043664405,
+    "tp": 0.004887119,
+    "mode": "close",
+    "volX": 2.83,
+    "state4": "BULLISH",
+    "draw": null,
+    "drawR": null,
+    "draw_qual": false,
+    "precise": null
+   },
+   {
+    "t": "2026-12-20 05:32",
+    "sym": "MAVIAUSDT",
+    "dir": "LONG",
+    "align": "CROSS",
+    "major": false,
+    "qualified": false,
+    "entry": 0.0176735,
+    "sl": 0.016784785,
+    "tp": 0.01945093,
+    "mode": "limit55",
+    "volX": 2.9,
+    "state4": "BEARISH",
+    "draw": "PDH",
+    "drawR": 0.29,
+    "draw_qual": false,
+    "precise": null
    }
   ]
  },
- "updated": "2026-12-20 05:31:22.243268+05:30"
+ "updated": "2026-12-20 05:32:40.267502+05:30"
 }
