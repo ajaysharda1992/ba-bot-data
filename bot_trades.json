@@ -4389,7 +4389,7 @@
     "f240": 49.03218513188333
    }
   ],
-  "t": "2026-12-20 20:46"
+  "t": "2026-12-20 20:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 259
    }
   ],
-  "t": "2026-12-20 20:46"
+  "t": "2026-12-20 20:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-20",
@@ -13931,19 +13931,12 @@
    "stale_bos": 25,
    "no_4h_structure": 1,
    "not_in_zone": 7,
-   "no_choch_fresh": 1,
-   "t": "2026-12-20 20:34",
+   "no_choch_struct": 1,
+   "t": "2026-12-20 20:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-20 17:34",
-    "kind": "RADAR",
-    "sym": "SKYUSDT",
-    "dir": "LONG",
-    "text": "MAGNET APPROACHING 0.0445 | px 0.04525"
-   },
    {
     "t": "2026-12-20 17:34",
     "kind": "CROSS",
@@ -14216,6 +14209,13 @@
     "sym": "EGLDUSDT",
     "dir": "LONG",
     "text": "EM1 entry 2.7275 rr 5.83 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-20 20:49",
+    "kind": "RADAR",
+    "sym": "ONDOUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.2025 | px 0.2049"
    }
   ],
   "radar_state": {
@@ -15865,9 +15865,9 @@
     "ts": 1797262448.7641978
    },
    "ONDOUSDT": {
-    "key": "SHORT:0.2389",
-    "stage": "IN_ZONE",
-    "ts": 1797636861.7310624
+    "key": "LONG:0.2025",
+    "stage": "APPROACHING",
+    "ts": 1797779946.5015914
    },
    "1000SHIBUSDT": {
     "key": "SHORT:0.003312",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-20 20:46"
+  "t": "2026-12-20 20:49"
  },
  "sweep4h": {
   "sent": {
@@ -20707,5 +20707,5 @@
    }
   ]
  },
- "updated": "2026-12-20 20:46:25.787943+05:30"
+ "updated": "2026-12-20 20:49:07.718566+05:30"
 }
