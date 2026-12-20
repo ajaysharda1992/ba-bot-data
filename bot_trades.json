@@ -4389,7 +4389,7 @@
     "f240": 51.13419495681336
    }
   ],
-  "t": "2026-12-20 05:32"
+  "t": "2026-12-20 05:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 231
    }
   ],
-  "t": "2026-12-20 05:32"
+  "t": "2026-12-20 05:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-20",
@@ -13927,22 +13927,17 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "magnet_no_sweep": 59,
-   "stale_bos": 27,
-   "not_in_zone": 12,
+   "magnet_no_sweep": 55,
+   "stale_bos": 32,
+   "no_4h_structure": 1,
+   "no_choch_fresh": 1,
+   "not_in_zone": 9,
    "no_choch_struct": 1,
-   "t": "2026-12-20 05:19",
+   "t": "2026-12-20 05:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-20 02:49",
-    "kind": "CROSS",
-    "sym": "ETCUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 4.9745 rr 4.08 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-20 02:49",
     "kind": "CROSS",
@@ -14215,6 +14210,13 @@
     "sym": "PENGUUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.0033975 rr 1.99 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-20 05:34",
+    "kind": "RADAR",
+    "sym": "HYPEUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET APPROACHING 66.811 | px 66.552"
    }
   ],
   "radar_state": {
@@ -15629,9 +15631,9 @@
     "ts": 1796630659.3440611
    },
    "HYPEUSDT": {
-    "key": "SHORT:64.81",
-    "stage": "REJECTING",
-    "ts": 1797364161.7987595
+    "key": "SHORT:66.811",
+    "stage": "APPROACHING",
+    "ts": 1797725055.1995459
    },
    "1INCHUSDT": {
     "key": "SHORT:0.06379",
@@ -19670,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-20 05:32"
+  "t": "2026-12-20 05:34"
  },
  "sweep4h": {
   "sent": {
@@ -20703,5 +20705,5 @@
    }
   ]
  },
- "updated": "2026-12-20 05:32:40.267502+05:30"
+ "updated": "2026-12-20 05:34:15.828063+05:30"
 }
