@@ -4389,7 +4389,7 @@
     "f240": 46.87776720314236
    }
   ],
-  "t": "2026-12-20 08:46"
+  "t": "2026-12-20 08:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 225
    }
   ],
-  "t": "2026-12-20 08:46"
+  "t": "2026-12-20 08:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-20",
@@ -13933,46 +13933,11 @@
    "no_choch_struct": 1,
    "not_in_zone": 9,
    "no_choch_fresh": 1,
-   "t": "2026-12-20 08:34",
+   "t": "2026-12-20 08:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-20 07:04",
-    "kind": "CROSS",
-    "sym": "FFUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.05301 rr 2.51 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-20 07:04",
-    "kind": "CROSS",
-    "sym": "ALGOUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.10414 rr 1.54 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-20 07:04",
-    "kind": "CROSS",
-    "sym": "HBARUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.04854 rr 2.13 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-20 07:04",
-    "kind": "CROSS",
-    "sym": "QNTUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 124.215 rr 4.74 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-20 07:04",
-    "kind": "CROSS",
-    "sym": "TIAUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.25645 rr 1.52 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-20 07:04",
     "kind": "CROSS",
@@ -14217,6 +14182,41 @@
     "sym": "EIGENUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.085175 rr 2.17 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-20 08:49",
+    "kind": "RADAR",
+    "sym": "FETUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.0775 | px 0.0842"
+   },
+   {
+    "t": "2026-12-20 08:49",
+    "kind": "CROSS",
+    "sym": "HANAUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.015235 rr 5.87 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-20 08:49",
+    "kind": "CROSS",
+    "sym": "CLOUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.044 rr 4.84 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-20 08:49",
+    "kind": "CROSS",
+    "sym": "AEROUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.41545 rr 4.43 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-20 08:49",
+    "kind": "CROSS",
+    "sym": "MUBARAKUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.02842 rr 1.97 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -14877,8 +14877,8 @@
    },
    "FETUSDT": {
     "key": "LONG:0.0775",
-    "stage": "APPROACHING",
-    "ts": 1797734946.7436662
+    "stage": "IN_ZONE",
+    "ts": 1797736751.1726928
    },
    "ETCUSDT": {
     "key": "SHORT:5.245",
@@ -16858,8 +16858,8 @@
     "ts": 1797138261.49414
    },
    "HANAUSDT": {
-    "key": "HANAUSDT|SHORT|1797730199999",
-    "ts": 1797730461.3121054
+    "key": "HANAUSDT|LONG|1797736499999",
+    "ts": 1797736751.1726928
    },
    "POLUSDT": {
     "key": "POLUSDT|LONG|1797133499999",
@@ -17810,8 +17810,8 @@
     "ts": 1797734055.8956192
    },
    "MUBARAKUSDT": {
-    "key": "MUBARAKUSDT|LONG|1797726599999",
-    "ts": 1797726860.3274262
+    "key": "MUBARAKUSDT|SHORT|1797732899999",
+    "ts": 1797736751.1726928
    },
    "RLCUSDT": {
     "key": "RLCUSDT|LONG|1797135299999",
@@ -18138,8 +18138,8 @@
     "ts": 1797147258.8152926
    },
    "AEROUSDT": {
-    "key": "AEROUSDT|SHORT|1797586199999",
-    "ts": 1797586455.1907432
+    "key": "AEROUSDT|SHORT|1797736499999",
+    "ts": 1797736751.1726928
    },
    "MOVRUSDT": {
     "key": "MOVRUSDT|LONG|1797227999999",
@@ -18238,8 +18238,8 @@
     "ts": 1797134663.164918
    },
    "CLOUSDT": {
-    "key": "CLOUSDT|LONG|1797701399999",
-    "ts": 1797701661.9656796
+    "key": "CLOUSDT|SHORT|1797736499999",
+    "ts": 1797736751.1726928
    },
    "DOSUSDT": {
     "key": "DOSUSDT|LONG|1797092099999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-20 08:46"
+  "t": "2026-12-20 08:49"
  },
  "sweep4h": {
   "sent": {
@@ -20705,5 +20705,5 @@
    }
   ]
  },
- "updated": "2026-12-20 08:46:28.069519+05:30"
+ "updated": "2026-12-20 08:49:14.110594+05:30"
 }
