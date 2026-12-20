@@ -4389,7 +4389,7 @@
     "f240": 47.11327409516061
    }
   ],
-  "t": "2026-12-21 01:01"
+  "t": "2026-12-21 01:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 279
    }
   ],
-  "t": "2026-12-21 01:01"
+  "t": "2026-12-21 01:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-20",
@@ -13931,27 +13931,13 @@
    "magnet_no_sweep": 60,
    "stale_bos": 27,
    "not_in_zone": 10,
-   "no_choch_struct": 1,
+   "magnet_overshoot": 1,
    "no_choch_fresh": 1,
-   "t": "2026-12-21 00:49",
+   "t": "2026-12-21 01:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-20 22:49",
-    "kind": "CROSS",
-    "sym": "BCHUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 184.42 rr 2.1 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-20 22:49",
-    "kind": "CROSS",
-    "sym": "ASTERUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.3999 rr 1.9 (with 4H trend)"
-   },
    {
     "t": "2026-12-20 22:49",
     "kind": "CROSS",
@@ -14217,6 +14203,20 @@
     "sym": "ZILUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.0009228 rr 2.24 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-21 01:04",
+    "kind": "CROSS",
+    "sym": "ENAUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.12643 rr 5.29 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-21 01:04",
+    "kind": "CROSS",
+    "sym": "0GUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.067655 rr 14.84 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -16762,8 +16762,8 @@
     "ts": 1797772763.0665576
    },
    "ENAUSDT": {
-    "key": "ENAUSDT|SHORT|1797749099999",
-    "ts": 1797754756.9740734
+    "key": "ENAUSDT|LONG|1797794999999",
+    "ts": 1797795252.3745515
    },
    "AKEUSDT": {
     "key": "AKEUSDT|LONG|1797772499999",
@@ -17314,8 +17314,8 @@
     "ts": 1797121154.977538
    },
    "0GUSDT": {
-    "key": "0GUSDT|SHORT|1797117299999",
-    "ts": 1797117565.7135715
+    "key": "0GUSDT|LONG|1797794999999",
+    "ts": 1797795252.3745515
    },
    "TAIKOUSDT": {
     "key": "TAIKOUSDT|LONG|1797404399999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-21 01:01"
+  "t": "2026-12-21 01:04"
  },
  "sweep4h": {
   "sent": {
@@ -20725,5 +20725,5 @@
    }
   ]
  },
- "updated": "2026-12-21 01:01:33.212503+05:30"
+ "updated": "2026-12-21 01:04:13.663136+05:30"
 }
