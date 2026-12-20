@@ -4389,7 +4389,7 @@
     "f240": 49.03218513188333
    }
   ],
-  "t": "2026-12-20 21:01"
+  "t": "2026-12-20 21:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 259
    }
   ],
-  "t": "2026-12-20 21:01"
+  "t": "2026-12-20 21:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-20",
@@ -13927,30 +13927,16 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "magnet_no_sweep": 65,
+   "magnet_no_sweep": 64,
    "stale_bos": 25,
    "no_4h_structure": 1,
    "not_in_zone": 7,
-   "no_choch_struct": 1,
-   "t": "2026-12-20 20:49",
+   "no_choch_struct": 2,
+   "t": "2026-12-20 21:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-20 17:34",
-    "kind": "CROSS",
-    "sym": "MUBARAKUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.02759 rr 13.66 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-20 17:34",
-    "kind": "CROSS",
-    "sym": "NIGHTUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.0391 rr 2.06 (with 4H trend)"
-   },
    {
     "t": "2026-12-20 17:49",
     "kind": "CROSS",
@@ -14216,6 +14202,20 @@
     "sym": "ONDOUSDT",
     "dir": "LONG",
     "text": "MAGNET APPROACHING 0.2025 | px 0.2049"
+   },
+   {
+    "t": "2026-12-20 21:04",
+    "kind": "CROSS",
+    "sym": "PONSUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.1661 rr 2.06 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-20 21:04",
+    "kind": "RADAR",
+    "sym": "FFUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.04665 | px 0.0481"
    }
   ],
   "radar_state": {
@@ -14560,9 +14560,9 @@
     "ts": 1797147258.8152926
    },
    "FFUSDT": {
-    "key": "SHORT:0.04926",
-    "stage": "SWEEPING",
-    "ts": 1797608051.3779244
+    "key": "LONG:0.04665",
+    "stage": "APPROACHING",
+    "ts": 1797780856.622965
    },
    "PHAUSDT": {
     "key": "LONG:0.02452",
@@ -16821,8 +16821,8 @@
     "ts": 1797134663.164918
    },
    "PONSUSDT": {
-    "key": "PONSUSDT|LONG|1797764399999",
-    "ts": 1797766457.471208
+    "key": "PONSUSDT|SHORT|1797780599999",
+    "ts": 1797780856.622965
    },
    "PIEVERSEUSDT": {
     "key": "PIEVERSEUSDT|LONG|1797745499999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-20 21:01"
+  "t": "2026-12-20 21:04"
  },
  "sweep4h": {
   "sent": {
@@ -20707,5 +20707,5 @@
    }
   ]
  },
- "updated": "2026-12-20 21:01:02.836485+05:30"
+ "updated": "2026-12-20 21:04:18.211684+05:30"
 }
