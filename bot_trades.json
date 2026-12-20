@@ -4389,7 +4389,7 @@
     "f240": 47.11864392670025
    }
   ],
-  "t": "2026-12-21 05:01"
+  "t": "2026-12-21 05:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 262
    }
   ],
-  "t": "2026-12-21 05:01"
+  "t": "2026-12-21 05:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13929,20 +13929,13 @@
    "evaluated": 99,
    "magnet_no_sweep": 51,
    "stale_bos": 33,
-   "not_in_zone": 10,
-   "no_choch_struct": 5,
-   "t": "2026-12-21 04:49",
+   "no_choch_struct": 6,
+   "not_in_zone": 9,
+   "t": "2026-12-21 05:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 02:49",
-    "kind": "RADAR",
-    "sym": "FILUSDT",
-    "dir": "LONG",
-    "text": "MAGNET APPROACHING 0.4423 | px 0.4489"
-   },
    {
     "t": "2026-12-21 02:49",
     "kind": "CROSS",
@@ -14215,6 +14208,13 @@
     "sym": "FILUSDT",
     "dir": "LONG",
     "text": "MAGNET REJECTING 0.4423 | px 0.445"
+   },
+   {
+    "t": "2026-12-21 05:04",
+    "kind": "RADAR",
+    "sym": "RESOLVUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.00869 | px 0.01115"
    }
   ],
   "radar_state": {
@@ -15200,8 +15200,8 @@
    },
    "RESOLVUSDT": {
     "key": "LONG:0.00869",
-    "stage": "APPROACHING",
-    "ts": 1797807848.5210571
+    "stage": "IN_ZONE",
+    "ts": 1797809650.3665333
    },
    "MAGMAUSDT": {
     "key": "SHORT:0.27746",
@@ -19670,7 +19670,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-21 05:01"
+  "t": "2026-12-21 05:04"
  },
  "sweep4h": {
   "sent": {
@@ -20728,5 +20728,5 @@
    }
   ]
  },
- "updated": "2026-12-21 05:01:30.343431+05:30"
+ "updated": "2026-12-21 05:04:11.008782+05:30"
 }
