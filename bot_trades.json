@@ -4389,7 +4389,7 @@
     "f240": 49.47054805538845
    }
   ],
-  "t": "2026-12-21 17:33"
+  "t": "2026-12-21 17:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 251
    }
   ],
-  "t": "2026-12-21 17:33"
+  "t": "2026-12-21 17:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13927,30 +13927,16 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "stale_bos": 40,
-   "no_choch_fresh": 3,
-   "magnet_no_sweep": 41,
-   "not_in_zone": 9,
-   "no_choch_struct": 6,
-   "t": "2026-12-21 17:19",
+   "stale_bos": 34,
+   "not_in_zone": 16,
+   "magnet_no_sweep": 44,
+   "no_choch_struct": 4,
+   "no_choch_fresh": 1,
+   "t": "2026-12-21 17:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 15:19",
-    "kind": "RADAR",
-    "sym": "DOTUSDT",
-    "dir": "LONG",
-    "text": "MAGNET REJECTING 0.5621 | px 0.5633"
-   },
-   {
-    "t": "2026-12-21 15:19",
-    "kind": "RADAR",
-    "sym": "WLFIUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.00597 | px 0.006449"
-   },
    {
     "t": "2026-12-21 15:19",
     "kind": "RADAR",
@@ -14216,6 +14202,20 @@
     "sym": "XPLUSDT",
     "dir": "LONG",
     "text": "IN ZONE 0.02252 | px 0.02334"
+   },
+   {
+    "t": "2026-12-21 17:34",
+    "kind": "RADAR",
+    "sym": "INITUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.1091 | px 0.24412"
+   },
+   {
+    "t": "2026-12-21 17:34",
+    "kind": "RADAR",
+    "sym": "CLUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 81.51 | px 80.94"
    }
   ],
   "radar_state": {
@@ -15187,7 +15187,7 @@
    "INITUSDT": {
     "key": "LONG:0.1091",
     "stage": "APPROACHING",
-    "ts": 1797433450.9639246
+    "ts": 1797854653.4868321
    },
    "SKYUSDT": {
     "key": "LONG:0.0445",
@@ -15435,9 +15435,9 @@
     "ts": 1796130269.0649128
    },
    "CLUSDT": {
-    "key": "LONG:79.93",
+    "key": "SHORT:81.51",
     "stage": "IN_ZONE",
-    "ts": 1797836656.6775563
+    "ts": 1797854653.4868321
    },
    "GRASSUSDT": {
     "key": "SHORT:0.4557",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-21 17:33"
+  "t": "2026-12-21 17:34"
  },
  "sweep4h": {
   "sent": {
@@ -20745,5 +20745,5 @@
    }
   ]
  },
- "updated": "2026-12-21 17:33:10.964370+05:30"
+ "updated": "2026-12-21 17:34:14.731608+05:30"
 }
