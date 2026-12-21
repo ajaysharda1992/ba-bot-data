@@ -4389,7 +4389,7 @@
     "f240": 65.71629956793593
    }
   ],
-  "t": "2026-12-22 02:16"
+  "t": "2026-12-22 02:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 294
    }
   ],
-  "t": "2026-12-22 02:16"
+  "t": "2026-12-22 02:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-22",
@@ -13931,26 +13931,13 @@
    "magnet_no_sweep": 44,
    "not_in_zone": 24,
    "no_choch_struct": 1,
+   "no_choch_fresh": 1,
    "poi_misaligned": 1,
-   "t": "2026-12-22 02:04",
-   "signals": 3,
+   "t": "2026-12-22 02:19",
+   "signals": 2,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-22 00:19",
-    "kind": "RADAR",
-    "sym": "DODOXUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 0.047 | px 0.040259"
-   },
-   {
-    "t": "2026-12-22 00:34",
-    "kind": "CROSS",
-    "sym": "FETUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0795 rr 2.28 (with 4H trend)"
-   },
    {
     "t": "2026-12-22 00:34",
     "kind": "CROSS",
@@ -14216,6 +14203,20 @@
     "sym": "MAGMAUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.19768 rr 8.2 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-22 02:19",
+    "kind": "CROSS",
+    "sym": "APRUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.022135 rr 7.52 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-22 02:19",
+    "kind": "CROSS",
+    "sym": "VETUSDT",
+    "dir": "SHORT",
+    "text": "EM3 entry 0.004349 rr 1.57 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -16897,8 +16898,8 @@
     "ts": 1797135573.9129899
    },
    "APRUSDT": {
-    "key": "APRUSDT|SHORT|1797873299999",
-    "ts": 1797878947.6634796
+    "key": "APRUSDT|SHORT|1797885899999",
+    "ts": 1797886148.8211968
    },
    "ZAMAUSDT": {
     "key": "ZAMAUSDT|LONG|1797144299999",
@@ -17005,8 +17006,8 @@
     "ts": 1797696261.0184212
    },
    "VETUSDT": {
-    "key": "VETUSDT|LONG|1797832799999",
-    "ts": 1797833061.727048
+    "key": "VETUSDT|SHORT|1797881399999",
+    "ts": 1797886148.8211968
    },
    "BRUSDT": {
     "key": "BRUSDT|SHORT|1797604199999",
@@ -19671,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-22 02:16"
+  "t": "2026-12-22 02:19"
  },
  "sweep4h": {
   "sent": {
@@ -20767,5 +20768,5 @@
    }
   ]
  },
- "updated": "2026-12-22 02:16:19.018622+05:30"
+ "updated": "2026-12-22 02:19:11.219391+05:30"
 }
