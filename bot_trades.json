@@ -4389,7 +4389,7 @@
     "f240": 46.9576167394674
    }
   ],
-  "t": "2026-12-21 07:31"
+  "t": "2026-12-21 07:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 290
    }
   ],
-  "t": "2026-12-21 07:31"
+  "t": "2026-12-21 07:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13931,32 +13931,11 @@
    "stale_bos": 32,
    "not_in_zone": 11,
    "no_choch_fresh": 4,
-   "t": "2026-12-21 07:19",
+   "t": "2026-12-21 07:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 05:19",
-    "kind": "RADAR",
-    "sym": "FILUSDT",
-    "dir": "LONG",
-    "text": "MAGNET APPROACHING 0.4423 | px 0.4437"
-   },
-   {
-    "t": "2026-12-21 05:19",
-    "kind": "CROSS",
-    "sym": "BLESSUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0093665 rr 2.89 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-21 05:19",
-    "kind": "CROSS",
-    "sym": "QNTUSDT",
-    "dir": "SHORT",
-    "text": "EM3 entry 122.85 rr 1.69 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-21 05:19",
     "kind": "CROSS",
@@ -14215,6 +14194,27 @@
     "sym": "XPLUSDT",
     "dir": "LONG",
     "text": "IN ZONE 0.02252 | px 0.0243"
+   },
+   {
+    "t": "2026-12-21 07:34",
+    "kind": "RADAR",
+    "sym": "FILUSDT",
+    "dir": "LONG",
+    "text": "MAGNET REJECTING 0.4423 | px 0.4428"
+   },
+   {
+    "t": "2026-12-21 07:34",
+    "kind": "RADAR",
+    "sym": "DODOXUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.037858 | px 0.038389"
+   },
+   {
+    "t": "2026-12-21 07:34",
+    "kind": "RADAR",
+    "sym": "XPLUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.02252 | px 0.02443"
    }
   ],
   "radar_state": {
@@ -14720,8 +14720,8 @@
    },
    "FILUSDT": {
     "key": "LONG:0.4423",
-    "stage": "SWEEPING",
-    "ts": 1797817753.5688512
+    "stage": "REJECTING",
+    "ts": 1797818646.6496987
    },
    "EULUSDT": {
     "key": "SHORT:0.7562",
@@ -15375,8 +15375,8 @@
    },
    "XPLUSDT": {
     "key": "LONG:0.02252",
-    "stage": "IN_ZONE",
-    "ts": 1797817753.5688512
+    "stage": "APPROACHING",
+    "ts": 1797818646.6496987
    },
    "BREVUSDT": {
     "key": "SHORT:0.06018",
@@ -16110,8 +16110,8 @@
    },
    "DODOXUSDT": {
     "key": "LONG:0.037858",
-    "stage": "APPROACHING",
-    "ts": 1797817753.5688512
+    "stage": "IN_ZONE",
+    "ts": 1797818646.6496987
    },
    "MAGICUSDT": {
     "key": "SHORT:0.07555",
@@ -19670,7 +19670,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-21 07:31"
+  "t": "2026-12-21 07:34"
  },
  "sweep4h": {
   "sent": {
@@ -20725,5 +20725,5 @@
    }
   ]
  },
- "updated": "2026-12-21 07:31:18.139012+05:30"
+ "updated": "2026-12-21 07:34:08.453857+05:30"
 }
