@@ -4389,7 +4389,7 @@
     "f240": 45.858072106476186
    }
   ],
-  "t": "2026-12-21 21:46"
+  "t": "2026-12-21 21:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 231
    }
   ],
-  "t": "2026-12-21 21:46"
+  "t": "2026-12-21 21:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13929,36 +13929,15 @@
    "evaluated": 99,
    "stale_bos": 31,
    "not_in_zone": 22,
-   "magnet_no_sweep": 41,
-   "no_choch_struct": 1,
+   "magnet_no_sweep": 40,
+   "no_choch_struct": 2,
    "poi_misaligned": 1,
    "no_choch_fresh": 3,
-   "t": "2026-12-21 21:34",
+   "t": "2026-12-21 21:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 19:34",
-    "kind": "CROSS",
-    "sym": "MORPHOUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.63895 rr 1.88 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-21 19:49",
-    "kind": "RADAR",
-    "sym": "XAGUSDT",
-    "dir": "LONG",
-    "text": "MAGNET APPROACHING 42.42 | px 42.42"
-   },
-   {
-    "t": "2026-12-21 19:49",
-    "kind": "CROSS",
-    "sym": "CLOUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.04196 rr 8.21 (with 4H trend)"
-   },
    {
     "t": "2026-12-21 19:49",
     "kind": "RADAR",
@@ -14217,6 +14196,27 @@
     "sym": "WLFIUSDT",
     "dir": "LONG",
     "text": "IN ZONE 0.00597 | px 0.00623"
+   },
+   {
+    "t": "2026-12-21 21:49",
+    "kind": "RADAR",
+    "sym": "XRPUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.7478 | px 0.7509"
+   },
+   {
+    "t": "2026-12-21 21:49",
+    "kind": "RADAR",
+    "sym": "NEARUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 2.221 | px 2.215"
+   },
+   {
+    "t": "2026-12-21 21:49",
+    "kind": "RADAR",
+    "sym": "EIGENUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.06044 | px 0.07216"
    }
   ],
   "radar_state": {
@@ -14597,8 +14597,8 @@
    },
    "NEARUSDT": {
     "key": "LONG:2.221",
-    "stage": "APPROACHING",
-    "ts": 1797851062.670783
+    "stage": "SWEEPING",
+    "ts": 1797869958.7447622
    },
    "VETUSDT": {
     "key": "SHORT:0.005086",
@@ -15483,7 +15483,7 @@
    "EIGENUSDT": {
     "key": "LONG:0.06044",
     "stage": "IN_ZONE",
-    "ts": 1797848348.00503
+    "ts": 1797869958.7447622
    },
    "MIRAUSDT": {
     "key": "SHORT:0.03245",
@@ -16162,8 +16162,8 @@
    },
    "XRPUSDT": {
     "key": "LONG:0.7478",
-    "stage": "REJECTING",
-    "ts": 1797868156.3165972
+    "stage": "APPROACHING",
+    "ts": 1797869958.7447622
    },
    "UNIUSDT": {
     "key": "LONG:3.672",
@@ -19672,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-21 21:46"
+  "t": "2026-12-21 21:49"
  },
  "sweep4h": {
   "sent": {
@@ -20759,5 +20759,5 @@
    }
   ]
  },
- "updated": "2026-12-21 21:46:09.213707+05:30"
+ "updated": "2026-12-21 21:49:20.560535+05:30"
 }
