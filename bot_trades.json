@@ -4389,7 +4389,7 @@
     "f240": 55.986292536261864
    }
   ],
-  "t": "2026-12-21 14:46"
+  "t": "2026-12-21 14:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 259
    }
   ],
-  "t": "2026-12-21 14:46"
+  "t": "2026-12-21 14:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13932,39 +13932,11 @@
    "magnet_no_sweep": 43,
    "not_in_zone": 10,
    "no_choch_fresh": 1,
-   "t": "2026-12-21 14:34",
+   "t": "2026-12-21 14:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 13:34",
-    "kind": "CROSS",
-    "sym": "QNTUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 121.705 rr 1.54 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-21 13:34",
-    "kind": "RADAR",
-    "sym": "HBARUSDT",
-    "dir": "LONG",
-    "text": "MAGNET APPROACHING 0.04601 | px 0.04643"
-   },
-   {
-    "t": "2026-12-21 13:34",
-    "kind": "RADAR",
-    "sym": "TIAUSDT",
-    "dir": "LONG",
-    "text": "MAGNET APPROACHING 0.2408 | px 0.2436"
-   },
-   {
-    "t": "2026-12-21 13:49",
-    "kind": "CROSS",
-    "sym": "ETHUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1516.96 rr 2.53 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-21 13:49",
     "kind": "CROSS",
@@ -14216,6 +14188,34 @@
     "sym": "ICPUSDT",
     "dir": "LONG",
     "text": "MAGNET APPROACHING 1.431 | px 1.446"
+   },
+   {
+    "t": "2026-12-21 14:49",
+    "kind": "RADAR",
+    "sym": "TRXUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 0.27811 | px 0.27797"
+   },
+   {
+    "t": "2026-12-21 14:49",
+    "kind": "CROSS",
+    "sym": "NATGASUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 3.07 rr 3.37 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-21 14:49",
+    "kind": "RADAR",
+    "sym": "HBARUSDT",
+    "dir": "LONG",
+    "text": "MAGNET REJECTING 0.04601 | px 0.04609"
+   },
+   {
+    "t": "2026-12-21 14:49",
+    "kind": "RADAR",
+    "sym": "TIAUSDT",
+    "dir": "LONG",
+    "text": "MAGNET REJECTING 0.2408 | px 0.2417"
    }
   ],
   "radar_state": {
@@ -14241,8 +14241,8 @@
    },
    "TIAUSDT": {
     "key": "LONG:0.2408",
-    "stage": "SWEEPING",
-    "ts": 1797843859.8095224
+    "stage": "REJECTING",
+    "ts": 1797844759.9118795
    },
    "LITUSDT": {
     "key": "LONG:1.8044",
@@ -15411,8 +15411,8 @@
    },
    "TRXUSDT": {
     "key": "LONG:0.27811",
-    "stage": "APPROACHING",
-    "ts": 1797842053.1277535
+    "stage": "SWEEPING",
+    "ts": 1797844759.9118795
    },
    "BLURUSDT": {
     "key": "LONG:0.003216",
@@ -16266,8 +16266,8 @@
    },
    "HBARUSDT": {
     "key": "LONG:0.04601",
-    "stage": "SWEEPING",
-    "ts": 1797843859.8095224
+    "stage": "REJECTING",
+    "ts": 1797844759.9118795
    },
    "ALGOUSDT": {
     "key": "SHORT:0.10524",
@@ -17533,8 +17533,8 @@
     "ts": 1797139169.5520687
    },
    "NATGASUSDT": {
-    "key": "NATGASUSDT|SHORT|1797834599999",
-    "ts": 1797840264.1957958
+    "key": "NATGASUSDT|LONG|1797841799999",
+    "ts": 1797844759.9118795
    },
    "PUMPUSDT": {
     "key": "PUMPUSDT|LONG|1797833699999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-21 14:46"
+  "t": "2026-12-21 14:49"
  },
  "sweep4h": {
   "sent": {
@@ -20748,5 +20748,5 @@
    }
   ]
  },
- "updated": "2026-12-21 14:46:18.896196+05:30"
+ "updated": "2026-12-21 14:49:22.415070+05:30"
 }
