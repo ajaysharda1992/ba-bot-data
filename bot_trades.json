@@ -4389,7 +4389,7 @@
     "f240": 51.36417538557271
    }
   ],
-  "t": "2026-12-21 13:01"
+  "t": "2026-12-21 13:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 267
    }
   ],
-  "t": "2026-12-21 13:01"
+  "t": "2026-12-21 13:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13929,29 +13929,15 @@
    "evaluated": 99,
    "stale_bos": 31,
    "magnet_no_sweep": 53,
-   "no_choch_fresh": 3,
+   "no_choch_fresh": 2,
    "not_in_zone": 10,
    "poi_misaligned": 1,
-   "no_choch_struct": 1,
-   "t": "2026-12-21 12:49",
+   "no_choch_struct": 2,
+   "t": "2026-12-21 13:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 11:19",
-    "kind": "RADAR",
-    "sym": "XPLUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.02252 | px 0.02423"
-   },
-   {
-    "t": "2026-12-21 11:34",
-    "kind": "CROSS",
-    "sym": "ETHUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 1503.65 rr 6.43 (with 4H trend)"
-   },
    {
     "t": "2026-12-21 11:34",
     "kind": "CROSS",
@@ -14217,6 +14203,20 @@
     "sym": "0GUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.068405 rr 1.57 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-21 13:04",
+    "kind": "RADAR",
+    "sym": "LUNA2USDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.02713 | px 0.0277"
+   },
+   {
+    "t": "2026-12-21 13:04",
+    "kind": "CROSS",
+    "sym": "TRXUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.279775 rr 4.11 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -15756,9 +15756,9 @@
     "ts": 1797443357.7205317
    },
    "LUNA2USDT": {
-    "key": "SHORT:0.03081",
+    "key": "LONG:0.02713",
     "stage": "APPROACHING",
-    "ts": 1796658576.9837308
+    "ts": 1797838461.3947551
    },
    "NAORISUSDT": {
     "key": "LONG:0.02368",
@@ -17806,8 +17806,8 @@
     "ts": 1797823144.7914398
    },
    "TRXUSDT": {
-    "key": "TRXUSDT|LONG|1797793199999",
-    "ts": 1797793447.1608632
+    "key": "TRXUSDT|LONG|1797838199999",
+    "ts": 1797838461.3947551
    },
    "MUBARAKUSDT": {
     "key": "MUBARAKUSDT|LONG|1797767999999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-21 13:01"
+  "t": "2026-12-21 13:04"
  },
  "sweep4h": {
   "sent": {
@@ -20736,5 +20736,5 @@
    }
   ]
  },
- "updated": "2026-12-21 13:01:07.617697+05:30"
+ "updated": "2026-12-21 13:04:22.711056+05:30"
 }
