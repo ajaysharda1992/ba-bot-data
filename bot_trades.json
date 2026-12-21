@@ -4389,7 +4389,7 @@
     "f240": 47.83700752000989
    }
   ],
-  "t": "2026-12-21 16:16"
+  "t": "2026-12-21 16:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 255
    }
   ],
-  "t": "2026-12-21 16:16"
+  "t": "2026-12-21 16:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13928,29 +13928,15 @@
   "funnel": {
    "evaluated": 99,
    "stale_bos": 40,
-   "no_choch_fresh": 5,
+   "no_choch_fresh": 4,
    "magnet_no_sweep": 43,
    "not_in_zone": 10,
-   "no_choch_struct": 1,
-   "t": "2026-12-21 16:04",
+   "no_choch_struct": 2,
+   "t": "2026-12-21 16:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 14:34",
-    "kind": "CROSS",
-    "sym": "MORPHOUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.66155 rr 1.71 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-21 14:34",
-    "kind": "RADAR",
-    "sym": "HBARUSDT",
-    "dir": "LONG",
-    "text": "MAGNET SWEEPING 0.04601 | px 0.04595"
-   },
    {
     "t": "2026-12-21 14:34",
     "kind": "RADAR",
@@ -14216,6 +14202,20 @@
     "sym": "PAXGUSDT",
     "dir": "LONG",
     "text": "MAGNET SWEEPING 3625.03 | px 3622.11"
+   },
+   {
+    "t": "2026-12-21 16:19",
+    "kind": "RADAR",
+    "sym": "BZUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 88.55 | px 87.89"
+   },
+   {
+    "t": "2026-12-21 16:19",
+    "kind": "CROSS",
+    "sym": "BZUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 87.61 rr 2.31 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -15265,9 +15265,9 @@
     "ts": 1797848348.00503
    },
    "BZUSDT": {
-    "key": "LONG:86.69",
-    "stage": "IN_ZONE",
-    "ts": 1797836656.6775563
+    "key": "SHORT:88.55",
+    "stage": "APPROACHING",
+    "ts": 1797850152.6618223
    },
    "TAUSDT": {
     "key": "LONG:0.08678",
@@ -16753,8 +16753,8 @@
     "ts": 1797842053.1277535
    },
    "BZUSDT": {
-    "key": "BZUSDT|SHORT|1797833699999",
-    "ts": 1797837549.123981
+    "key": "BZUSDT|LONG|1797849899999",
+    "ts": 1797850152.6618223
    },
    "NEARUSDT": {
     "key": "NEARUSDT|SHORT|1797836399999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-21 16:16"
+  "t": "2026-12-21 16:19"
  },
  "sweep4h": {
   "sent": {
@@ -20748,5 +20748,5 @@
    }
   ]
  },
- "updated": "2026-12-21 16:16:18.346783+05:30"
+ "updated": "2026-12-21 16:19:14.046250+05:30"
 }
