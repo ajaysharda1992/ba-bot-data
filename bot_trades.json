@@ -4389,7 +4389,7 @@
     "f240": 56.2473730533272
    }
   ],
-  "t": "2026-12-22 05:01"
+  "t": "2026-12-22 05:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 282
    }
   ],
-  "t": "2026-12-22 05:01"
+  "t": "2026-12-22 05:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-22",
@@ -13929,22 +13929,16 @@
   "funnel": {
    "evaluated": 99,
    "stale_bos": 26,
-   "magnet_no_sweep": 45,
+   "magnet_no_sweep": 44,
    "not_in_zone": 24,
    "no_choch_fresh": 3,
+   "no_choch_struct": 1,
    "poi_misaligned": 1,
-   "t": "2026-12-22 04:49",
+   "t": "2026-12-22 05:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-22 03:34",
-    "kind": "CROSS",
-    "sym": "NOTUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.00027375 rr 2.35 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-22 03:34",
     "kind": "CROSS",
@@ -14217,6 +14211,13 @@
     "sym": "PONSUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.1395 rr 11.92 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-22 05:04",
+    "kind": "RADAR",
+    "sym": "NATGASUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET REJECTING 3.154 | px 3.151"
    }
   ],
   "radar_state": {
@@ -15607,8 +15608,8 @@
    },
    "NATGASUSDT": {
     "key": "SHORT:3.154",
-    "stage": "SWEEPING",
-    "ts": 1797895151.7756374
+    "stage": "REJECTING",
+    "ts": 1797896063.4458206
    },
    "JSTUSDT": {
     "key": "SHORT:0.14787",
@@ -19672,7 +19673,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-22 05:01"
+  "t": "2026-12-22 05:04"
  },
  "sweep4h": {
   "sent": {
@@ -20768,5 +20769,5 @@
    }
   ]
  },
- "updated": "2026-12-22 05:01:09.336794+05:30"
+ "updated": "2026-12-22 05:04:24.074571+05:30"
 }
