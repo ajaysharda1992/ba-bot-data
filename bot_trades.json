@@ -4389,7 +4389,7 @@
     "f240": 56.30837157371583
    }
   ],
-  "t": "2026-12-21 20:01"
+  "t": "2026-12-21 20:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 238
    }
   ],
-  "t": "2026-12-21 20:01"
+  "t": "2026-12-21 20:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13934,32 +13934,11 @@
    "no_choch_fresh": 5,
    "poi_misaligned": 2,
    "end_of_move": 1,
-   "t": "2026-12-21 19:49",
+   "t": "2026-12-21 20:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 17:19",
-    "kind": "RADAR",
-    "sym": "XPLUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.02252 | px 0.02334"
-   },
-   {
-    "t": "2026-12-21 17:34",
-    "kind": "RADAR",
-    "sym": "INITUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 0.1091 | px 0.24412"
-   },
-   {
-    "t": "2026-12-21 17:34",
-    "kind": "RADAR",
-    "sym": "CLUSDT",
-    "dir": "SHORT",
-    "text": "IN ZONE 81.51 | px 80.94"
-   },
    {
     "t": "2026-12-21 17:49",
     "kind": "RADAR",
@@ -14218,6 +14197,27 @@
     "sym": "1000SHIBUSDT",
     "dir": "LONG",
     "text": "MAGNET SWEEPING 0.003123 | px 0.003119"
+   },
+   {
+    "t": "2026-12-21 20:04",
+    "kind": "RADAR",
+    "sym": "XAGUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 42.42 | px 42.39"
+   },
+   {
+    "t": "2026-12-21 20:04",
+    "kind": "CROSS",
+    "sym": "RIVERUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 1.0969 rr 3.8 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-21 20:04",
+    "kind": "RADAR",
+    "sym": "BIGTIMEUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 0.003988 | px 0.00398"
    }
   ],
   "radar_state": {
@@ -15243,8 +15243,8 @@
    },
    "XAGUSDT": {
     "key": "LONG:42.42",
-    "stage": "APPROACHING",
-    "ts": 1797862745.8749752
+    "stage": "SWEEPING",
+    "ts": 1797863655.6906445
    },
    "ADAUSDT": {
     "key": "SHORT:0.1335",
@@ -15958,8 +15958,8 @@
    },
    "BIGTIMEUSDT": {
     "key": "LONG:0.003988",
-    "stage": "APPROACHING",
-    "ts": 1797860047.9236128
+    "stage": "SWEEPING",
+    "ts": 1797863655.6906445
    },
    "TURBOUSDT": {
     "key": "SHORT:0.000609",
@@ -17571,8 +17571,8 @@
     "ts": 1797106766.447092
    },
    "RIVERUSDT": {
-    "key": "RIVERUSDT|SHORT|1797820199999",
-    "ts": 1797822253.0179157
+    "key": "RIVERUSDT|LONG|1797863399999",
+    "ts": 1797863655.6906445
    },
    "ZESTUSDT": {
     "key": "ZESTUSDT|SHORT|1797076799999",
@@ -19673,7 +19673,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-21 20:01"
+  "t": "2026-12-21 20:04"
  },
  "sweep4h": {
   "sent": {
@@ -20747,5 +20747,5 @@
    }
   ]
  },
- "updated": "2026-12-21 20:01:18.924337+05:30"
+ "updated": "2026-12-21 20:04:17.672856+05:30"
 }
