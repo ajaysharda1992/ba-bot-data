@@ -4389,7 +4389,7 @@
     "f240": 56.30837157371583
    }
   ],
-  "t": "2026-12-21 19:16"
+  "t": "2026-12-21 19:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 284
    }
   ],
-  "t": "2026-12-21 19:16"
+  "t": "2026-12-21 19:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13930,34 +13930,14 @@
    "stale_bos": 32,
    "not_in_zone": 17,
    "magnet_no_sweep": 41,
-   "no_choch_struct": 4,
-   "no_choch_fresh": 5,
-   "t": "2026-12-21 19:04",
-   "signals": 0,
+   "no_choch_struct": 3,
+   "poi_misaligned": 1,
+   "no_choch_fresh": 4,
+   "t": "2026-12-21 19:19",
+   "signals": 1,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 16:34",
-    "kind": "CROSS",
-    "sym": "TACUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.000559 rr 13.78 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-21 16:34",
-    "kind": "RADAR",
-    "sym": "ETCUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 5.245 | px 4.805"
-   },
-   {
-    "t": "2026-12-21 16:49",
-    "kind": "CROSS",
-    "sym": "INJUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 5.0115 rr 1.54 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-21 16:49",
     "kind": "CROSS",
@@ -14216,6 +14196,27 @@
     "sym": "DOSUSDT",
     "dir": "LONG",
     "text": "IN ZONE 0.04832 | px 0.05325"
+   },
+   {
+    "t": "2026-12-21 19:19",
+    "kind": "RADAR",
+    "sym": "BZUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 88.55 | px 88.62"
+   },
+   {
+    "t": "2026-12-21 19:19",
+    "kind": "CROSS",
+    "sym": "TAOUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 169.07 rr 1.53 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-21 19:19",
+    "kind": "RADAR",
+    "sym": "ZKUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 0.005965 | px 0.005957"
    }
   ],
   "radar_state": {
@@ -15266,8 +15267,8 @@
    },
    "BZUSDT": {
     "key": "SHORT:88.55",
-    "stage": "REJECTING",
-    "ts": 1797859156.0820642
+    "stage": "APPROACHING",
+    "ts": 1797860963.2247055
    },
    "TAUSDT": {
     "key": "LONG:0.08678",
@@ -15801,8 +15802,8 @@
    },
    "ZKUSDT": {
     "key": "LONG:0.005965",
-    "stage": "APPROACHING",
-    "ts": 1797859156.0820642
+    "stage": "SWEEPING",
+    "ts": 1797860963.2247055
    },
    "BANKUSDT": {
     "key": "LONG:0.00968",
@@ -16777,8 +16778,8 @@
     "ts": 1797140066.3484821
    },
    "TAOUSDT": {
-    "key": "TAOUSDT|SHORT|1797843599999",
-    "ts": 1797843859.8095224
+    "key": "TAOUSDT|SHORT|1797855299999",
+    "ts": 1797860963.2247055
    },
    "INJUSDT": {
     "key": "INJUSDT|SHORT|1797851699999",
@@ -19671,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-21 19:16"
+  "t": "2026-12-21 19:19"
  },
  "sweep4h": {
   "sent": {
@@ -20745,5 +20746,5 @@
    }
   ]
  },
- "updated": "2026-12-21 19:16:20.222851+05:30"
+ "updated": "2026-12-21 19:19:25.115271+05:30"
 }
