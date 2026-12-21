@@ -4389,7 +4389,7 @@
     "f240": 46.9576167394674
    }
   ],
-  "t": "2026-12-21 07:46"
+  "t": "2026-12-21 07:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 287
    }
   ],
-  "t": "2026-12-21 07:46"
+  "t": "2026-12-21 07:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-21",
@@ -13931,32 +13931,11 @@
    "stale_bos": 32,
    "not_in_zone": 11,
    "no_choch_fresh": 4,
-   "t": "2026-12-21 07:34",
+   "t": "2026-12-21 07:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-21 05:19",
-    "kind": "CROSS",
-    "sym": "DODOXUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0445575 rr 2.24 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-21 05:34",
-    "kind": "CROSS",
-    "sym": "ETHUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 1528.24 rr 3.86 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-21 05:34",
-    "kind": "CROSS",
-    "sym": "SOLUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 58.91 rr 3.9 (with 4H trend)"
-   },
    {
     "t": "2026-12-21 05:34",
     "kind": "CROSS",
@@ -14215,6 +14194,27 @@
     "sym": "XPLUSDT",
     "dir": "LONG",
     "text": "APPROACHING 0.02252 | px 0.02443"
+   },
+   {
+    "t": "2026-12-21 07:49",
+    "kind": "RADAR",
+    "sym": "CLOUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.03894 | px 0.04627"
+   },
+   {
+    "t": "2026-12-21 07:49",
+    "kind": "CROSS",
+    "sym": "PENGUUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.003273 rr 4.41 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-21 07:49",
+    "kind": "CROSS",
+    "sym": "ICNTUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.49055 rr 1.77 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -15349,9 +15349,9 @@
     "ts": 1797073467.581919
    },
    "CLOUSDT": {
-    "key": "SHORT:0.05065",
-    "stage": "SWEEPING",
-    "ts": 1797806952.1017032
+    "key": "LONG:0.03894",
+    "stage": "APPROACHING",
+    "ts": 1797819557.0431626
    },
    "ZESTUSDT": {
     "key": "SHORT:0.13263",
@@ -17348,8 +17348,8 @@
     "ts": 1797801548.6862848
    },
    "PENGUUSDT": {
-    "key": "PENGUUSDT|LONG|1797793199999",
-    "ts": 1797797051.2025013
+    "key": "PENGUUSDT|LONG|1797819299999",
+    "ts": 1797819557.0431626
    },
    "JUPUSDT": {
     "key": "JUPUSDT|SHORT|1797177599999",
@@ -17752,8 +17752,8 @@
     "ts": 1797145461.2103713
    },
    "ICNTUSDT": {
-    "key": "ICNTUSDT|LONG|1797801299999",
-    "ts": 1797801548.6862848
+    "key": "ICNTUSDT|SHORT|1797815699999",
+    "ts": 1797819557.0431626
    },
    "PARTIUSDT": {
     "key": "PARTIUSDT|LONG|1797138899999",
@@ -19670,7 +19670,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-21 07:46"
+  "t": "2026-12-21 07:49"
  },
  "sweep4h": {
   "sent": {
@@ -20725,5 +20725,5 @@
    }
   ]
  },
- "updated": "2026-12-21 07:46:25.613967+05:30"
+ "updated": "2026-12-21 07:49:18.822951+05:30"
 }
