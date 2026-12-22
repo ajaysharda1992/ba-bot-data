@@ -4804,7 +4804,7 @@
   "gate_tg_pause": 167,
   "shadow_opened": 155,
   "shadow_closed": 143,
-  "liq_shadow_opened": 31898,
+  "liq_shadow_opened": 31900,
   "gate_countertrend": 7
  },
  "pairs": [
@@ -5328,7 +5328,7 @@
   "open": 10
  },
  "liqsim": {
-  "equity": 211.35000000000065,
+  "equity": 209.19000000000065,
   "positions": [
    {
     "sym": "ALCHUSDT",
@@ -5338,9 +5338,9 @@
     "tp": 0.01748591,
     "sl_hard": 0.017883669300000002,
     "risk_usdt": 5.38,
-    "ts": 1797922799999,
+    "ts": 1797923699999,
     "filled": false,
-    "wait": 16,
+    "wait": 17,
     "t_open": "2026-12-22 08:46"
    },
    {
@@ -5351,9 +5351,9 @@
     "tp": 0.007526948,
     "sl_hard": 0.0073581169,
     "risk_usdt": 5.1,
-    "ts": 1797922799999,
+    "ts": 1797923699999,
     "filled": false,
-    "wait": 12,
+    "wait": 13,
     "t_open": "2026-12-22 09:46"
    },
    {
@@ -5364,9 +5364,9 @@
     "tp": 0.04970730000000001,
     "sl_hard": 0.050390078600000006,
     "risk_usdt": 5.2,
-    "ts": 1797922799999,
+    "ts": 1797923699999,
     "filled": false,
-    "wait": 8,
+    "wait": 9,
     "t_open": "2026-12-22 11:01"
    },
    {
@@ -5376,11 +5376,11 @@
     "sl": 0.065351825,
     "tp": 0.06422865,
     "sl_hard": 0.0647975393,
-    "risk_usdt": 5.28,
+    "risk_usdt": 5.23,
     "ts": 1797919199999,
     "filled": false,
     "wait": 0,
-    "t_open": "2026-12-22 12:31"
+    "t_open": "2026-12-22 12:46"
    },
    {
     "sym": "1000RATSUSDT",
@@ -5389,50 +5389,14 @@
     "sl": 0.008676965,
     "tp": 0.00856393,
     "sl_hard": 0.0086083936,
-    "risk_usdt": 5.28,
+    "risk_usdt": 5.23,
     "ts": 1797919199999,
     "filled": false,
     "wait": 0,
-    "t_open": "2026-12-22 12:31"
+    "t_open": "2026-12-22 12:46"
    }
   ],
   "history": [
-   {
-    "sym": "1000XECUSDT",
-    "dir": "SHORT",
-    "entry": 0.004368,
-    "sl": 0.0042945485,
-    "tp": 0.004221097,
-    "sl_hard": 0.0042766914,
-    "risk_usdt": 5.89,
-    "ts": 1797465599999,
-    "filled": true,
-    "wait": 0,
-    "t_open": "2026-12-17 05:46",
-    "fill_ts": 1797467399999,
-    "resultR": -0.19,
-    "pnl": -1.12,
-    "exit_kind": "CLOSE_STOP",
-    "exitTime": "2026-12-17 06:16"
-   },
-   {
-    "sym": "1000XECUSDT",
-    "dir": "SHORT",
-    "entry": 0.004368,
-    "sl": 0.0042945485,
-    "tp": 0.004221097,
-    "sl_hard": 0.0042766914,
-    "risk_usdt": 5.86,
-    "ts": 1797465599999,
-    "filled": true,
-    "wait": 0,
-    "t_open": "2026-12-17 06:16",
-    "fill_ts": 1797467399999,
-    "resultR": -0.19,
-    "pnl": -1.11,
-    "exit_kind": "CLOSE_STOP",
-    "exitTime": "2026-12-17 06:31"
-   },
    {
     "sym": "1000XECUSDT",
     "dir": "SHORT",
@@ -10796,9 +10760,45 @@
     "pnl": 0.48,
     "exit_kind": "CLOSE_STOP",
     "exitTime": "2026-12-22 12:31"
+   },
+   {
+    "sym": "0GUSDT",
+    "dir": "SHORT",
+    "entry": 0.066475,
+    "sl": 0.065351825,
+    "tp": 0.06422865,
+    "sl_hard": 0.0647975393,
+    "risk_usdt": 5.28,
+    "ts": 1797919199999,
+    "filled": true,
+    "wait": 0,
+    "t_open": "2026-12-22 12:31",
+    "fill_ts": 1797920099999,
+    "resultR": -0.5,
+    "pnl": -2.64,
+    "exit_kind": "CLOSE_STOP",
+    "exitTime": "2026-12-22 12:46"
+   },
+   {
+    "sym": "1000RATSUSDT",
+    "dir": "SHORT",
+    "entry": 0.00879,
+    "sl": 0.008676965,
+    "tp": 0.00856393,
+    "sl_hard": 0.0086083936,
+    "risk_usdt": 5.28,
+    "ts": 1797919199999,
+    "filled": true,
+    "wait": 0,
+    "t_open": "2026-12-22 12:31",
+    "fill_ts": 1797920099999,
+    "resultR": 0.09,
+    "pnl": 0.48,
+    "exit_kind": "CLOSE_STOP",
+    "exitTime": "2026-12-22 12:46"
    }
   ],
-  "day": 0.049999999999999295,
+  "day": -0.36000000000000076,
   "cur_day": "2026-12-22"
  },
  "sweepsim": {
@@ -20757,5 +20757,5 @@
    }
   ]
  },
- "updated": "2026-12-22 12:46:02.752219+05:30"
+ "updated": "2026-12-22 12:46:05.710447+05:30"
 }
