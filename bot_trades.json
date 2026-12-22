@@ -4389,7 +4389,7 @@
     "f240": 44.875334591452734
    }
   ],
-  "t": "2026-12-22 11:16"
+  "t": "2026-12-22 11:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 285
    }
   ],
-  "t": "2026-12-22 11:16"
+  "t": "2026-12-22 11:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-22",
@@ -13928,28 +13928,14 @@
   "funnel": {
    "evaluated": 99,
    "stale_bos": 30,
-   "magnet_no_sweep": 43,
+   "magnet_no_sweep": 42,
    "not_in_zone": 25,
-   "no_choch_struct": 1,
-   "t": "2026-12-22 11:04",
+   "no_choch_struct": 2,
+   "t": "2026-12-22 11:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-22 09:19",
-    "kind": "RADAR",
-    "sym": "WLFIUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.00597 | px 0.006146"
-   },
-   {
-    "t": "2026-12-22 09:34",
-    "kind": "CROSS",
-    "sym": "XAUUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 3618.57 rr 1.66 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-22 09:34",
     "kind": "CROSS",
@@ -14215,6 +14201,20 @@
     "sym": "ICPUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 1.4385 rr 1.89 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-22 11:19",
+    "kind": "CROSS",
+    "sym": "TRXUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.277985 rr 1.98 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-22 11:19",
+    "kind": "RADAR",
+    "sym": "APTUSDT",
+    "dir": "LONG",
+    "text": "MAGNET REJECTING 0.3392 | px 0.3399"
    }
   ],
   "radar_state": {
@@ -16440,8 +16440,8 @@
    },
    "APTUSDT": {
     "key": "LONG:0.3392",
-    "stage": "SWEEPING",
-    "ts": 1797917660.3640308
+    "stage": "REJECTING",
+    "ts": 1797918554.4108932
    },
    "CLANKERUSDT": {
     "key": "LONG:10.2",
@@ -17804,8 +17804,8 @@
     "ts": 1797892453.0220728
    },
    "TRXUSDT": {
-    "key": "TRXUSDT|SHORT|1797884999999",
-    "ts": 1797889753.0425866
+    "key": "TRXUSDT|SHORT|1797918299999",
+    "ts": 1797918554.4108932
    },
    "MUBARAKUSDT": {
     "key": "MUBARAKUSDT|LONG|1797767999999",
@@ -19670,7 +19670,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-22 11:16"
+  "t": "2026-12-22 11:19"
  },
  "sweep4h": {
   "sent": {
@@ -20756,5 +20756,5 @@
    }
   ]
  },
- "updated": "2026-12-22 11:16:21.117759+05:30"
+ "updated": "2026-12-22 11:19:15.685835+05:30"
 }
