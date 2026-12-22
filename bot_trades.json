@@ -4389,7 +4389,7 @@
     "f240": 53.024458547650774
    }
   ],
-  "t": "2026-12-22 15:31"
+  "t": "2026-12-22 15:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 297
    }
   ],
-  "t": "2026-12-22 15:31"
+  "t": "2026-12-22 15:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-22",
@@ -13931,26 +13931,13 @@
    "magnet_no_sweep": 46,
    "no_4h_structure": 2,
    "not_in_zone": 23,
-   "no_choch_struct": 2,
-   "t": "2026-12-22 15:19",
+   "no_choch_struct": 1,
+   "no_choch_fresh": 1,
+   "t": "2026-12-22 15:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-22 13:04",
-    "kind": "RADAR",
-    "sym": "BANKUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET SWEEPING 0.01232 | px 0.01301"
-   },
-   {
-    "t": "2026-12-22 13:04",
-    "kind": "RADAR",
-    "sym": "RESOLVUSDT",
-    "dir": "LONG",
-    "text": "MAGNET APPROACHING 0.00869 | px 0.00882"
-   },
    {
     "t": "2026-12-22 13:19",
     "kind": "CROSS",
@@ -14216,6 +14203,20 @@
     "sym": "LIGHTUSDT",
     "dir": "LONG",
     "text": "MAGNET REJECTING 0.2507 | px 0.2528"
+   },
+   {
+    "t": "2026-12-22 15:34",
+    "kind": "RADAR",
+    "sym": "QNTUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 108.55 | px 116.36"
+   },
+   {
+    "t": "2026-12-22 15:34",
+    "kind": "RADAR",
+    "sym": "LIGHTUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 0.2507 | px 0.2486"
    }
   ],
   "radar_state": {
@@ -14336,8 +14337,8 @@
    },
    "LIGHTUSDT": {
     "key": "LONG:0.2507",
-    "stage": "REJECTING",
-    "ts": 1797932047.901314
+    "stage": "SWEEPING",
+    "ts": 1797933849.170769
    },
    "KATUSDT": {
     "key": "SHORT:0.002983",
@@ -15912,7 +15913,7 @@
    "QNTUSDT": {
     "key": "LONG:108.55",
     "stage": "IN_ZONE",
-    "ts": 1797912244.8808076
+    "ts": 1797933849.170769
    },
    "SANDUSDT": {
     "key": "SHORT:0.02962",
@@ -19671,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-22 15:31"
+  "t": "2026-12-22 15:34"
  },
  "sweep4h": {
   "sent": {
@@ -20762,5 +20763,5 @@
    }
   ]
  },
- "updated": "2026-12-22 15:31:27.802329+05:30"
+ "updated": "2026-12-22 15:34:10.436195+05:30"
 }
