@@ -4389,7 +4389,7 @@
     "f240": 49.83077155511156
    }
   ],
-  "t": "2026-12-22 08:31"
+  "t": "2026-12-22 08:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 270
    }
   ],
-  "t": "2026-12-22 08:31"
+  "t": "2026-12-22 08:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-22",
@@ -13932,46 +13932,11 @@
    "not_in_zone": 26,
    "no_choch_fresh": 1,
    "no_choch_struct": 1,
-   "t": "2026-12-22 08:19",
+   "t": "2026-12-22 08:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-22 06:49",
-    "kind": "CROSS",
-    "sym": "LINKUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 7.6845 rr 2.78 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-22 06:49",
-    "kind": "CROSS",
-    "sym": "POWERUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.128435 rr 2.82 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-22 06:49",
-    "kind": "CROSS",
-    "sym": "JELLYJELLYUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.023925 rr 5.85 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-22 06:49",
-    "kind": "CROSS",
-    "sym": "XMRUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 377.005 rr 2.81 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-22 06:49",
-    "kind": "CROSS",
-    "sym": "GRIFFAINUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0097785 rr 4.12 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-22 06:49",
     "kind": "CROSS",
@@ -14216,6 +14181,41 @@
     "sym": "QNTUSDT",
     "dir": "LONG",
     "text": "EM1 entry 116.115 rr 8.5 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-22 08:34",
+    "kind": "RADAR",
+    "sym": "SUIUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.5557 | px 0.5595"
+   },
+   {
+    "t": "2026-12-22 08:34",
+    "kind": "RADAR",
+    "sym": "TRXUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.27743 | px 0.27799"
+   },
+   {
+    "t": "2026-12-22 08:34",
+    "kind": "CROSS",
+    "sym": "AGTUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.034415 rr 2.05 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-22 08:34",
+    "kind": "RADAR",
+    "sym": "WLFIUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.00597 | px 0.006037"
+   },
+   {
+    "t": "2026-12-22 08:34",
+    "kind": "RADAR",
+    "sym": "APTUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.3392 | px 0.3424"
    }
   ],
   "radar_state": {
@@ -14741,8 +14741,8 @@
    },
    "SUIUSDT": {
     "key": "LONG:0.5557",
-    "stage": "REJECTING",
-    "ts": 1797906845.0066288
+    "stage": "APPROACHING",
+    "ts": 1797908651.9558997
    },
    "ARKUSDT": {
     "key": "SHORT:0.1285",
@@ -15126,8 +15126,8 @@
    },
    "WLFIUSDT": {
     "key": "LONG:0.00597",
-    "stage": "REJECTING",
-    "ts": 1797905045.5288393
+    "stage": "IN_ZONE",
+    "ts": 1797908651.9558997
    },
    "PARTIUSDT": {
     "key": "SHORT:0.03136",
@@ -15411,8 +15411,8 @@
    },
    "TRXUSDT": {
     "key": "LONG:0.27743",
-    "stage": "REJECTING",
-    "ts": 1797905955.317306
+    "stage": "APPROACHING",
+    "ts": 1797908651.9558997
    },
    "BLURUSDT": {
     "key": "LONG:0.003216",
@@ -16442,7 +16442,7 @@
    "APTUSDT": {
     "key": "LONG:0.3392",
     "stage": "APPROACHING",
-    "ts": 1797885255.920572
+    "ts": 1797908651.9558997
    },
    "CLANKERUSDT": {
     "key": "LONG:10.2",
@@ -18425,8 +18425,8 @@
     "ts": 1796590168.6134975
    },
    "AGTUSDT": {
-    "key": "AGTUSDT|LONG|1797898499999",
-    "ts": 1797898753.2358632
+    "key": "AGTUSDT|SHORT|1797908399999",
+    "ts": 1797908651.9558997
    },
    "DEEPUSDT": {
     "key": "DEEPUSDT|LONG|1796849999999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-22 08:31"
+  "t": "2026-12-22 08:34"
  },
  "sweep4h": {
   "sent": {
@@ -20756,5 +20756,5 @@
    }
   ]
  },
- "updated": "2026-12-22 08:31:22.062140+05:30"
+ "updated": "2026-12-22 08:34:14.985301+05:30"
 }
