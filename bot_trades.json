@@ -4389,7 +4389,7 @@
     "f240": 50.529359343185995
    }
   ],
-  "t": "2026-12-22 20:01"
+  "t": "2026-12-22 20:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 275
    }
   ],
-  "t": "2026-12-22 20:01"
+  "t": "2026-12-22 20:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-22",
@@ -13933,25 +13933,11 @@
    "not_in_zone": 24,
    "risk_wide": 1,
    "poi_misaligned": 2,
-   "t": "2026-12-22 19:49",
+   "t": "2026-12-22 20:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-22 18:04",
-    "kind": "CROSS",
-    "sym": "FETUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.081 rr 2.11 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-22 18:04",
-    "kind": "RADAR",
-    "sym": "WLFIUSDT",
-    "dir": "LONG",
-    "text": "REJECTING 0.00597 | px 0.006029"
-   },
    {
     "t": "2026-12-22 18:04",
     "kind": "CROSS",
@@ -14217,6 +14203,20 @@
     "sym": "MEMEUSDT",
     "dir": "SHORT",
     "text": "REJECTING 0.0003612 | px 0.0003582"
+   },
+   {
+    "t": "2026-12-22 20:04",
+    "kind": "CROSS",
+    "sym": "XAGUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 41.04 rr 4.33 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-22 20:04",
+    "kind": "RADAR",
+    "sym": "MIRAUSDT",
+    "dir": "SHORT",
+    "text": "REJECTING 0.02766 | px 0.0277"
    }
   ],
   "radar_state": {
@@ -15487,8 +15487,8 @@
    },
    "MIRAUSDT": {
     "key": "SHORT:0.02766",
-    "stage": "APPROACHING",
-    "ts": 1797949164.5555224
+    "stage": "REJECTING",
+    "ts": 1797950057.440691
    },
    "CFGUSDT": {
     "key": "LONG:0.0497",
@@ -16750,8 +16750,8 @@
     "ts": 1797923056.763632
    },
    "XAGUSDT": {
-    "key": "XAGUSDT|LONG|1797878699999",
-    "ts": 1797878947.6634796
+    "key": "XAGUSDT|LONG|1797949799999",
+    "ts": 1797950057.440691
    },
    "BZUSDT": {
     "key": "BZUSDT|LONG|1797922799999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-22 20:01"
+  "t": "2026-12-22 20:04"
  },
  "sweep4h": {
   "sent": {
@@ -20764,5 +20764,5 @@
    }
   ]
  },
- "updated": "2026-12-22 20:01:21.584051+05:30"
+ "updated": "2026-12-22 20:04:18.738053+05:30"
 }
