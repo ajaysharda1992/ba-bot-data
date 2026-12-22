@@ -4389,7 +4389,7 @@
     "f240": 44.885570287362555
    }
   ],
-  "t": "2026-12-22 07:46"
+  "t": "2026-12-22 07:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 270
    }
   ],
-  "t": "2026-12-22 07:46"
+  "t": "2026-12-22 07:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-22",
@@ -13933,25 +13933,11 @@
    "not_in_zone": 26,
    "no_choch_fresh": 1,
    "no_choch_struct": 1,
-   "t": "2026-12-22 07:34",
+   "t": "2026-12-22 07:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-22 06:04",
-    "kind": "CROSS",
-    "sym": "MMTUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.12895 rr 6.22 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-22 06:04",
-    "kind": "CROSS",
-    "sym": "SIRENUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.010475 rr 4.66 (with 4H trend)"
-   },
    {
     "t": "2026-12-22 06:19",
     "kind": "RADAR",
@@ -14217,6 +14203,20 @@
     "sym": "WLFIUSDT",
     "dir": "LONG",
     "text": "REJECTING 0.00597 | px 0.006002"
+   },
+   {
+    "t": "2026-12-22 07:49",
+    "kind": "RADAR",
+    "sym": "SUIUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.5557 | px 0.5558"
+   },
+   {
+    "t": "2026-12-22 07:49",
+    "kind": "RADAR",
+    "sym": "TRXUSDT",
+    "dir": "LONG",
+    "text": "MAGNET REJECTING 0.27743 | px 0.2776"
    }
   ],
   "radar_state": {
@@ -14742,8 +14742,8 @@
    },
    "SUIUSDT": {
     "key": "LONG:0.5557",
-    "stage": "SWEEPING",
-    "ts": 1797904153.170639
+    "stage": "APPROACHING",
+    "ts": 1797905955.317306
    },
    "ARKUSDT": {
     "key": "SHORT:0.1285",
@@ -15412,8 +15412,8 @@
    },
    "TRXUSDT": {
     "key": "LONG:0.27743",
-    "stage": "SWEEPING",
-    "ts": 1797898753.2358632
+    "stage": "REJECTING",
+    "ts": 1797905955.317306
    },
    "BLURUSDT": {
     "key": "LONG:0.003216",
@@ -19672,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-22 07:46"
+  "t": "2026-12-22 07:49"
  },
  "sweep4h": {
   "sent": {
@@ -20757,5 +20757,5 @@
    }
   ]
  },
- "updated": "2026-12-22 07:46:28.473148+05:30"
+ "updated": "2026-12-22 07:49:16.558275+05:30"
 }
