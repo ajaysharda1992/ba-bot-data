@@ -4389,7 +4389,7 @@
     "f240": 49.008284544292
    }
   ],
-  "t": "2026-12-22 18:31"
+  "t": "2026-12-22 18:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 273
    }
   ],
-  "t": "2026-12-22 18:31"
+  "t": "2026-12-22 18:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-22",
@@ -13932,46 +13932,11 @@
    "no_4h_structure": 2,
    "not_in_zone": 27,
    "no_choch_fresh": 1,
-   "t": "2026-12-22 18:19",
+   "t": "2026-12-22 18:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-22 16:49",
-    "kind": "RADAR",
-    "sym": "MAGMAUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET APPROACHING 0.21697 | px 0.21273"
-   },
-   {
-    "t": "2026-12-22 17:04",
-    "kind": "RADAR",
-    "sym": "WLDUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET REJECTING 0.2654 | px 0.2627"
-   },
-   {
-    "t": "2026-12-22 17:04",
-    "kind": "CROSS",
-    "sym": "INJUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 4.976 rr 1.8 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-22 17:04",
-    "kind": "CROSS",
-    "sym": "PUMPUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.002616 rr 2.25 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-22 17:04",
-    "kind": "RADAR",
-    "sym": "QNTUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 108.55 | px 117.22"
-   },
    {
     "t": "2026-12-22 17:04",
     "kind": "RADAR",
@@ -14216,6 +14181,41 @@
     "sym": "BANKUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.013195 rr 3.16 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-22 18:34",
+    "kind": "CROSS",
+    "sym": "ETHUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 1473.35 rr 1.94 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-22 18:34",
+    "kind": "CROSS",
+    "sym": "EDGEUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.23925 rr 2.23 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-22 18:34",
+    "kind": "RADAR",
+    "sym": "WLFIUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.00597 | px 0.006023"
+   },
+   {
+    "t": "2026-12-22 18:34",
+    "kind": "CROSS",
+    "sym": "XPLUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.02259 rr 1.76 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-22 18:34",
+    "kind": "RADAR",
+    "sym": "LIGHTUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.2858 | px 0.2583"
    }
   ],
   "radar_state": {
@@ -14335,9 +14335,9 @@
     "ts": 1797134663.164918
    },
    "LIGHTUSDT": {
-    "key": "LONG:0.2507",
+    "key": "SHORT:0.2858",
     "stage": "APPROACHING",
-    "ts": 1797939247.0035145
+    "ts": 1797944660.1268933
    },
    "KATUSDT": {
     "key": "SHORT:0.002983",
@@ -15126,8 +15126,8 @@
    },
    "WLFIUSDT": {
     "key": "LONG:0.00597",
-    "stage": "REJECTING",
-    "ts": 1797942846.7092962
+    "stage": "IN_ZONE",
+    "ts": 1797944660.1268933
    },
    "PARTIUSDT": {
     "key": "SHORT:0.03136",
@@ -16945,8 +16945,8 @@
     "ts": 1797137371.4146209
    },
    "EDGEUSDT": {
-    "key": "EDGEUSDT|SHORT|1797922799999",
-    "ts": 1797923056.763632
+    "key": "EDGEUSDT|SHORT|1797942599999",
+    "ts": 1797944660.1268933
    },
    "ZENUSDT": {
     "key": "ZENUSDT|SHORT|1797134399999",
@@ -17345,8 +17345,8 @@
     "ts": 1797902363.940243
    },
    "XPLUSDT": {
-    "key": "XPLUSDT|LONG|1797912899999",
-    "ts": 1797916747.5420642
+    "key": "XPLUSDT|LONG|1797938999999",
+    "ts": 1797944660.1268933
    },
    "PENGUUSDT": {
     "key": "PENGUUSDT|SHORT|1797839099999",
@@ -18221,8 +18221,8 @@
     "ts": 1797127460.3094876
    },
    "ETHUSDT": {
-    "key": "ETHUSDT|LONG|1797928199999",
-    "ts": 1797928451.7575293
+    "key": "ETHUSDT|SHORT|1797944399999",
+    "ts": 1797944660.1268933
    },
    "ADAUSDT": {
     "key": "ADAUSDT|SHORT|1797927299999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-22 18:31"
+  "t": "2026-12-22 18:34"
  },
  "sweep4h": {
   "sent": {
@@ -20763,5 +20763,5 @@
    }
   ]
  },
- "updated": "2026-12-22 18:31:30.058628+05:30"
+ "updated": "2026-12-22 18:34:23.195993+05:30"
 }
