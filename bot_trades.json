@@ -4389,7 +4389,7 @@
     "f240": 42.654363993010456
    }
   ],
-  "t": "2026-12-22 09:16"
+  "t": "2026-12-22 09:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 229
    }
   ],
-  "t": "2026-12-22 09:16"
+  "t": "2026-12-22 09:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-22",
@@ -13931,32 +13931,11 @@
    "magnet_no_sweep": 45,
    "not_in_zone": 26,
    "no_choch_struct": 2,
-   "t": "2026-12-22 09:04",
+   "t": "2026-12-22 09:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-22 07:19",
-    "kind": "CROSS",
-    "sym": "AKEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0003915 rr 1.8 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-22 07:19",
-    "kind": "CROSS",
-    "sym": "WLFIUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.006124 rr 1.86 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-22 07:34",
-    "kind": "RADAR",
-    "sym": "WLFIUSDT",
-    "dir": "LONG",
-    "text": "REJECTING 0.00597 | px 0.006002"
-   },
    {
     "t": "2026-12-22 07:49",
     "kind": "RADAR",
@@ -14215,6 +14194,27 @@
     "sym": "CKBUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.00121845 rr 4.89 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-22 09:19",
+    "kind": "RADAR",
+    "sym": "BZUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 87.26 | px 88.28"
+   },
+   {
+    "t": "2026-12-22 09:19",
+    "kind": "RADAR",
+    "sym": "NATGASUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET SWEEPING 3.153 | px 3.172"
+   },
+   {
+    "t": "2026-12-22 09:19",
+    "kind": "RADAR",
+    "sym": "WLFIUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.00597 | px 0.006146"
    }
   ],
   "radar_state": {
@@ -15125,8 +15125,8 @@
    },
    "WLFIUSDT": {
     "key": "LONG:0.00597",
-    "stage": "REJECTING",
-    "ts": 1797910461.0847173
+    "stage": "IN_ZONE",
+    "ts": 1797911354.3072417
    },
    "PARTIUSDT": {
     "key": "SHORT:0.03136",
@@ -15264,9 +15264,9 @@
     "ts": 1797848348.00503
    },
    "BZUSDT": {
-    "key": "SHORT:88.55",
-    "stage": "SWEEPING",
-    "ts": 1797881647.5786169
+    "key": "LONG:87.26",
+    "stage": "APPROACHING",
+    "ts": 1797911354.3072417
    },
    "TAUSDT": {
     "key": "LONG:0.08678",
@@ -15605,8 +15605,8 @@
    },
    "NATGASUSDT": {
     "key": "SHORT:3.153",
-    "stage": "APPROACHING",
-    "ts": 1797904153.170639
+    "stage": "SWEEPING",
+    "ts": 1797911354.3072417
    },
    "JSTUSDT": {
     "key": "SHORT:0.14787",
@@ -19670,7 +19670,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-22 09:16"
+  "t": "2026-12-22 09:19"
  },
  "sweep4h": {
   "sent": {
@@ -20755,5 +20755,5 @@
    }
   ]
  },
- "updated": "2026-12-22 09:16:14.680362+05:30"
+ "updated": "2026-12-22 09:19:16.171244+05:30"
 }
