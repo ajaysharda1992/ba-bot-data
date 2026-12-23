@@ -4389,7 +4389,7 @@
     "f240": 46.047732498828665
    }
   ],
-  "t": "2026-12-23 05:46"
+  "t": "2026-12-23 05:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 293
    }
   ],
-  "t": "2026-12-23 05:46"
+  "t": "2026-12-23 05:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-23",
@@ -13929,36 +13929,15 @@
    "evaluated": 99,
    "stale_bos": 35,
    "magnet_no_sweep": 35,
-   "not_in_zone": 22,
+   "not_in_zone": 21,
    "no_4h_structure": 2,
    "no_choch_struct": 2,
    "no_choch_fresh": 1,
-   "t": "2026-12-23 05:34",
-   "signals": 2,
+   "t": "2026-12-23 05:49",
+   "signals": 3,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-23 04:04",
-    "kind": "CROSS",
-    "sym": "EDGEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.22625 rr 3.85 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-23 04:04",
-    "kind": "RADAR",
-    "sym": "ZROUSDT",
-    "dir": "SHORT",
-    "text": "APPROACHING 0.7546 | px 0.6756"
-   },
-   {
-    "t": "2026-12-23 04:19",
-    "kind": "RADAR",
-    "sym": "MIRAUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 0.02281 | px 0.02752"
-   },
    {
     "t": "2026-12-23 04:19",
     "kind": "RADAR",
@@ -14217,6 +14196,27 @@
     "sym": "DOSUSDT",
     "dir": "SHORT",
     "text": "IN ZONE 0.05946 | px 0.05568"
+   },
+   {
+    "t": "2026-12-23 05:49",
+    "kind": "RADAR",
+    "sym": "GTCUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.08214 | px 0.10038"
+   },
+   {
+    "t": "2026-12-23 05:49",
+    "kind": "CROSS",
+    "sym": "KATUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.00233 rr 5.77 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-23 05:49",
+    "kind": "RADAR",
+    "sym": "XPLUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.02669 | px 0.0245"
    }
   ],
   "radar_state": {
@@ -15377,8 +15377,8 @@
    },
    "XPLUSDT": {
     "key": "SHORT:0.02669",
-    "stage": "APPROACHING",
-    "ts": 1797982448.664458
+    "stage": "IN_ZONE",
+    "ts": 1797985150.8435082
    },
    "BREVUSDT": {
     "key": "SHORT:0.06018",
@@ -15668,7 +15668,7 @@
    "GTCUSDT": {
     "key": "LONG:0.08214",
     "stage": "APPROACHING",
-    "ts": 1797957252.4538782
+    "ts": 1797985150.8435082
    },
    "ARKMUSDT": {
     "key": "LONG:0.0558",
@@ -17874,8 +17874,8 @@
     "ts": 1797072572.0673451
    },
    "KATUSDT": {
-    "key": "KATUSDT|LONG|1797971399999",
-    "ts": 1797971656.992597
+    "key": "KATUSDT|SHORT|1797984899999",
+    "ts": 1797985150.8435082
    },
    "XRPUSDT": {
     "key": "XRPUSDT|LONG|1797969599999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-23 05:46"
+  "t": "2026-12-23 05:49"
  },
  "sweep4h": {
   "sent": {
@@ -20770,5 +20770,5 @@
    }
   ]
  },
- "updated": "2026-12-23 05:46:31.947905+05:30"
+ "updated": "2026-12-23 05:49:12.653068+05:30"
 }
