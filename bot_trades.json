@@ -4389,7 +4389,7 @@
     "f240": 52.53105809914359
    }
   ],
-  "t": "2026-12-23 09:16"
+  "t": "2026-12-23 09:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 281
    }
   ],
-  "t": "2026-12-23 09:16"
+  "t": "2026-12-23 09:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-23",
@@ -13931,20 +13931,13 @@
    "not_in_zone": 26,
    "magnet_no_sweep": 33,
    "no_4h_structure": 2,
-   "no_choch_struct": 2,
-   "no_choch_fresh": 1,
-   "t": "2026-12-23 09:04",
+   "no_choch_struct": 1,
+   "no_choch_fresh": 2,
+   "t": "2026-12-23 09:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-23 06:49",
-    "kind": "RADAR",
-    "sym": "MIRAUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.02281 | px 0.02641"
-   },
    {
     "t": "2026-12-23 06:49",
     "kind": "RADAR",
@@ -14217,6 +14210,13 @@
     "sym": "GWEIUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.01225 rr 2.14 (no 4H structure - LTF scalp)"
+   },
+   {
+    "t": "2026-12-23 09:19",
+    "kind": "CROSS",
+    "sym": "SKYAIUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.12616 rr 2.99 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -17378,8 +17378,8 @@
     "ts": 1797117565.7135715
    },
    "SKYAIUSDT": {
-    "key": "SKYAIUSDT|SHORT|1797861599999",
-    "ts": 1797865460.7894351
+    "key": "SKYAIUSDT|LONG|1797992999999",
+    "ts": 1797997759.3139791
    },
    "SLXUSDT": {
     "key": "SLXUSDT|SHORT|1797114599999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-23 09:16"
+  "t": "2026-12-23 09:19"
  },
  "sweep4h": {
   "sent": {
@@ -20770,5 +20770,5 @@
    }
   ]
  },
- "updated": "2026-12-23 09:16:20.741271+05:30"
+ "updated": "2026-12-23 09:19:19.982934+05:30"
 }
