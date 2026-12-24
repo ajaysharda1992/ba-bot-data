@@ -4389,7 +4389,7 @@
     "f240": 45.95561374593372
    }
   ],
-  "t": "2026-12-24 21:33"
+  "t": "2026-12-24 21:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 251
    }
   ],
-  "t": "2026-12-24 21:33"
+  "t": "2026-12-24 21:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-24",
@@ -13927,31 +13927,17 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "stale_bos": 52,
-   "not_in_zone": 6,
-   "magnet_no_sweep": 37,
+   "stale_bos": 43,
+   "not_in_zone": 9,
+   "magnet_no_sweep": 43,
    "no_4h_structure": 2,
    "no_choch_struct": 1,
    "no_choch_fresh": 1,
-   "t": "2026-12-24 21:19",
+   "t": "2026-12-24 21:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-24 20:19",
-    "kind": "CROSS",
-    "sym": "ONDOUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.16515 rr 11.16 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-24 20:19",
-    "kind": "CROSS",
-    "sym": "RVNUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0005868 rr 3.66 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-24 20:19",
     "kind": "CROSS",
@@ -14217,6 +14203,20 @@
     "sym": "OPGUSDT",
     "dir": "LONG",
     "text": "APPROACHING 0.1306 | px 0.1485"
+   },
+   {
+    "t": "2026-12-24 21:34",
+    "kind": "CROSS",
+    "sym": "RIVERUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 1.19525 rr 2.13 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-24 21:34",
+    "kind": "RADAR",
+    "sym": "VIRTUALUSDT",
+    "dir": "SHORT",
+    "text": "REJECTING 0.335 | px 0.3318"
    }
   ],
   "radar_state": {
@@ -15456,9 +15456,9 @@
     "ts": 1796540678.7512488
    },
    "VIRTUALUSDT": {
-    "key": "LONG:0.2923",
-    "stage": "APPROACHING",
-    "ts": 1797839351.413916
+    "key": "SHORT:0.335",
+    "stage": "REJECTING",
+    "ts": 1798128250.7482271
    },
    "FARTCOINUSDT": {
     "key": "SHORT:0.07089",
@@ -17570,8 +17570,8 @@
     "ts": 1797941051.6867592
    },
    "RIVERUSDT": {
-    "key": "RIVERUSDT|SHORT|1798117199999",
-    "ts": 1798117458.2734818
+    "key": "RIVERUSDT|LONG|1798125299999",
+    "ts": 1798128250.7482271
    },
    "ZESTUSDT": {
     "key": "ZESTUSDT|LONG|1798001999999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-24 21:33"
+  "t": "2026-12-24 21:34"
  },
  "sweep4h": {
   "sent": {
@@ -20841,5 +20841,5 @@
    }
   ]
  },
- "updated": "2026-12-24 21:33:31.662508+05:30"
+ "updated": "2026-12-24 21:34:12.035407+05:30"
 }
