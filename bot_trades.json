@@ -4804,7 +4804,7 @@
   "gate_tg_pause": 167,
   "shadow_opened": 155,
   "shadow_closed": 143,
-  "liq_shadow_opened": 39345,
+  "liq_shadow_opened": 39349,
   "gate_countertrend": 7
  },
  "pairs": [
@@ -5328,7 +5328,7 @@
   "open": 14
  },
  "liqsim": {
-  "equity": 202.34000000000083,
+  "equity": 200.01000000000082,
   "positions": [
    {
     "sym": "1000RATSUSDT",
@@ -5338,49 +5338,10 @@
     "tp": 0.00969356,
     "sl_hard": 0.0095778514,
     "risk_usdt": 4.93,
-    "ts": 1798073999999,
+    "ts": 1798074899999,
     "filled": false,
-    "wait": 12,
+    "wait": 13,
     "t_open": "2026-12-24 03:46"
-   },
-   {
-    "sym": "1INCHUSDT",
-    "dir": "LONG",
-    "entry": 0.05005,
-    "sl": 0.050916260000000005,
-    "tp": 0.05178252000000001,
-    "sl_hard": 0.05110054570000001,
-    "risk_usdt": 5.06,
-    "ts": 1798070399999,
-    "filled": false,
-    "wait": 0,
-    "t_open": "2026-12-24 06:31"
-   },
-   {
-    "sym": "AEROUSDT",
-    "dir": "LONG",
-    "entry": 0.3801,
-    "sl": 0.38487645,
-    "tp": 0.38965289999999997,
-    "sl_hard": 0.3874407357,
-    "risk_usdt": 5.06,
-    "ts": 1798070399999,
-    "filled": false,
-    "wait": 0,
-    "t_open": "2026-12-24 06:31"
-   },
-   {
-    "sym": "AEVOUSDT",
-    "dir": "LONG",
-    "entry": 0.013855,
-    "sl": 0.01404103,
-    "tp": 0.01422706,
-    "sl_hard": 0.014117458599999999,
-    "risk_usdt": 5.06,
-    "ts": 1798070399999,
-    "filled": false,
-    "wait": 0,
-    "t_open": "2026-12-24 06:31"
    },
    {
     "sym": "AIGENSYNUSDT",
@@ -5390,67 +5351,52 @@
     "tp": 0.011839830000000004,
     "sl_hard": 0.011683129300000003,
     "risk_usdt": 5.06,
+    "ts": 1798074899999,
+    "filled": false,
+    "wait": 5,
+    "t_open": "2026-12-24 06:31"
+   },
+   {
+    "sym": "1INCHUSDT",
+    "dir": "LONG",
+    "entry": 0.05005,
+    "sl": 0.050916260000000005,
+    "tp": 0.05178252000000001,
+    "sl_hard": 0.05110054570000001,
+    "risk_usdt": 5.0,
     "ts": 1798070399999,
     "filled": false,
     "wait": 0,
-    "t_open": "2026-12-24 06:31"
+    "t_open": "2026-12-24 06:46"
+   },
+   {
+    "sym": "AEROUSDT",
+    "dir": "LONG",
+    "entry": 0.3801,
+    "sl": 0.38487645,
+    "tp": 0.38965289999999997,
+    "sl_hard": 0.3874407357,
+    "risk_usdt": 5.0,
+    "ts": 1798070399999,
+    "filled": false,
+    "wait": 0,
+    "t_open": "2026-12-24 06:46"
+   },
+   {
+    "sym": "AEVOUSDT",
+    "dir": "LONG",
+    "entry": 0.013855,
+    "sl": 0.01404103,
+    "tp": 0.01422706,
+    "sl_hard": 0.014117458599999999,
+    "risk_usdt": 5.0,
+    "ts": 1798070399999,
+    "filled": false,
+    "wait": 0,
+    "t_open": "2026-12-24 06:46"
    }
   ],
   "history": [
-   {
-    "sym": "1MBABYDOGEUSDT",
-    "dir": "LONG",
-    "entry": 0.0002241,
-    "sl": 0.0002271402,
-    "tp": 0.00023018040000000002,
-    "sl_hard": 0.0002279759,
-    "risk_usdt": 5.04,
-    "ts": 1797724799999,
-    "filled": true,
-    "wait": 0,
-    "t_open": "2026-12-20 05:46",
-    "fill_ts": 1797725699999,
-    "resultR": 0.33,
-    "pnl": 1.66,
-    "exit_kind": "CLOSE_STOP",
-    "exitTime": "2026-12-20 06:01"
-   },
-   {
-    "sym": "1MBABYDOGEUSDT",
-    "dir": "LONG",
-    "entry": 0.0002241,
-    "sl": 0.0002271402,
-    "tp": 0.00023018040000000002,
-    "sl_hard": 0.0002279759,
-    "risk_usdt": 5.08,
-    "ts": 1797724799999,
-    "filled": true,
-    "wait": 0,
-    "t_open": "2026-12-20 06:01",
-    "fill_ts": 1797725699999,
-    "resultR": 0.33,
-    "pnl": 1.68,
-    "exit_kind": "CLOSE_STOP",
-    "exitTime": "2026-12-20 06:16"
-   },
-   {
-    "sym": "1MBABYDOGEUSDT",
-    "dir": "LONG",
-    "entry": 0.0002241,
-    "sl": 0.0002271402,
-    "tp": 0.00023018040000000002,
-    "sl_hard": 0.0002279759,
-    "risk_usdt": 5.12,
-    "ts": 1797724799999,
-    "filled": true,
-    "wait": 0,
-    "t_open": "2026-12-20 06:16",
-    "fill_ts": 1797725699999,
-    "resultR": 0.33,
-    "pnl": 1.69,
-    "exit_kind": "CLOSE_STOP",
-    "exitTime": "2026-12-20 06:31"
-   },
    {
     "sym": "1MBABYDOGEUSDT",
     "dir": "LONG",
@@ -10796,9 +10742,63 @@
     "pnl": -1.54,
     "exit_kind": "CLOSE_STOP",
     "exitTime": "2026-12-24 06:31"
+   },
+   {
+    "sym": "1INCHUSDT",
+    "dir": "LONG",
+    "entry": 0.05005,
+    "sl": 0.050916260000000005,
+    "tp": 0.05178252000000001,
+    "sl_hard": 0.05110054570000001,
+    "risk_usdt": 5.06,
+    "ts": 1798070399999,
+    "filled": true,
+    "wait": 0,
+    "t_open": "2026-12-24 06:31",
+    "fill_ts": 1798071299999,
+    "resultR": -0.1,
+    "pnl": -0.51,
+    "exit_kind": "CLOSE_STOP",
+    "exitTime": "2026-12-24 06:46"
+   },
+   {
+    "sym": "AEROUSDT",
+    "dir": "LONG",
+    "entry": 0.3801,
+    "sl": 0.38487645,
+    "tp": 0.38965289999999997,
+    "sl_hard": 0.3874407357,
+    "risk_usdt": 5.06,
+    "ts": 1798070399999,
+    "filled": true,
+    "wait": 0,
+    "t_open": "2026-12-24 06:31",
+    "fill_ts": 1798071299999,
+    "resultR": -0.06,
+    "pnl": -0.3,
+    "exit_kind": "CLOSE_STOP",
+    "exitTime": "2026-12-24 06:46"
+   },
+   {
+    "sym": "AEVOUSDT",
+    "dir": "LONG",
+    "entry": 0.013855,
+    "sl": 0.01404103,
+    "tp": 0.01422706,
+    "sl_hard": 0.014117458599999999,
+    "risk_usdt": 5.06,
+    "ts": 1798070399999,
+    "filled": true,
+    "wait": 0,
+    "t_open": "2026-12-24 06:31",
+    "fill_ts": 1798071299999,
+    "resultR": -0.3,
+    "pnl": -1.52,
+    "exit_kind": "CLOSE_STOP",
+    "exitTime": "2026-12-24 06:46"
    }
   ],
-  "day": 2.620000000000001,
+  "day": 2.160000000000001,
   "cur_day": "2026-12-24"
  },
  "sweepsim": {
@@ -20789,5 +20789,5 @@
    }
   ]
  },
- "updated": "2026-12-24 06:46:13.433853+05:30"
+ "updated": "2026-12-24 06:46:16.579625+05:30"
 }
