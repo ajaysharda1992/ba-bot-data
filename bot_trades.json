@@ -4389,7 +4389,7 @@
     "f240": 47.498701282865994
    }
   ],
-  "t": "2026-12-24 21:01"
+  "t": "2026-12-24 21:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 251
    }
   ],
-  "t": "2026-12-24 21:01"
+  "t": "2026-12-24 21:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-24",
@@ -13928,36 +13928,16 @@
   "funnel": {
    "evaluated": 99,
    "stale_bos": 52,
-   "not_in_zone": 6,
+   "not_in_zone": 5,
    "magnet_no_sweep": 37,
    "no_4h_structure": 2,
    "no_choch_struct": 2,
-   "t": "2026-12-24 20:49",
+   "no_choch_fresh": 1,
+   "t": "2026-12-24 21:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-24 19:49",
-    "kind": "CROSS",
-    "sym": "XPLUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.02532 rr 1.77 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-24 19:49",
-    "kind": "RADAR",
-    "sym": "MIRAUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.02281 | px 0.02586"
-   },
-   {
-    "t": "2026-12-24 20:04",
-    "kind": "CROSS",
-    "sym": "ZECUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 746.165 rr 4.36 (with 4H trend)"
-   },
    {
     "t": "2026-12-24 20:04",
     "kind": "RADAR",
@@ -14216,6 +14196,27 @@
     "sym": "CRVUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.1351 rr 2.07 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-24 21:04",
+    "kind": "RADAR",
+    "sym": "POWERUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.10515 | px 0.14116"
+   },
+   {
+    "t": "2026-12-24 21:04",
+    "kind": "CROSS",
+    "sym": "PIEVERSEUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 4.07425 rr 1.55 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-24 21:04",
+    "kind": "RADAR",
+    "sym": "OPGUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.1306 | px 0.147"
    }
   ],
   "radar_state": {
@@ -14756,8 +14757,8 @@
    },
    "OPGUSDT": {
     "key": "LONG:0.1306",
-    "stage": "APPROACHING",
-    "ts": 1798124663.9148703
+    "stage": "IN_ZONE",
+    "ts": 1798126446.3476274
    },
    "PIPPINUSDT": {
     "key": "SHORT:0.01067",
@@ -15751,8 +15752,8 @@
    },
    "POWERUSDT": {
     "key": "LONG:0.10515",
-    "stage": "APPROACHING",
-    "ts": 1798108447.1425848
+    "stage": "IN_ZONE",
+    "ts": 1798126446.3476274
    },
    "LUNA2USDT": {
     "key": "LONG:0.02713",
@@ -16825,8 +16826,8 @@
     "ts": 1798095848.0802538
    },
    "PIEVERSEUSDT": {
-    "key": "PIEVERSEUSDT|LONG|1798110899999",
-    "ts": 1798111163.7523396
+    "key": "PIEVERSEUSDT|SHORT|1798120799999",
+    "ts": 1798126446.3476274
    },
    "CYBERUSDT": {
     "key": "CYBERUSDT|LONG|1798121699999",
@@ -19671,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-24 21:01"
+  "t": "2026-12-24 21:04"
  },
  "sweep4h": {
   "sent": {
@@ -20831,5 +20832,5 @@
    }
   ]
  },
- "updated": "2026-12-24 21:01:05.772496+05:30"
+ "updated": "2026-12-24 21:04:08.272969+05:30"
 }
