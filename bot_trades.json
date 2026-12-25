@@ -4389,7 +4389,7 @@
     "f240": 49.32292215483405
    }
   ],
-  "t": "2026-12-26 01:46"
+  "t": "2026-12-26 01:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 295
    }
   ],
-  "t": "2026-12-26 01:46"
+  "t": "2026-12-26 01:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-26",
@@ -13931,46 +13931,11 @@
    "stale_bos": 43,
    "not_in_zone": 12,
    "no_choch_struct": 1,
-   "t": "2026-12-26 01:34",
+   "t": "2026-12-26 01:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-25 23:34",
-    "kind": "CROSS",
-    "sym": "FILUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.4471 rr 9.29 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-25 23:34",
-    "kind": "CROSS",
-    "sym": "ICNTUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.27915 rr 3.6 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-25 23:34",
-    "kind": "CROSS",
-    "sym": "FARTCOINUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.066565 rr 5.29 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-25 23:49",
-    "kind": "RADAR",
-    "sym": "ADAUSDT",
-    "dir": "SHORT",
-    "text": "IN ZONE 0.1362 | px 0.129"
-   },
-   {
-    "t": "2026-12-25 23:49",
-    "kind": "RADAR",
-    "sym": "UNIUSDT",
-    "dir": "SHORT",
-    "text": "IN ZONE 4.636 | px 4.411"
-   },
    {
     "t": "2026-12-25 23:49",
     "kind": "RADAR",
@@ -14215,6 +14180,41 @@
     "sym": "QNTUSDT",
     "dir": "LONG",
     "text": "EM1 entry 119.395 rr 7.41 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 01:49",
+    "kind": "RADAR",
+    "sym": "ADAUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.1362 | px 0.1287"
+   },
+   {
+    "t": "2026-12-26 01:49",
+    "kind": "CROSS",
+    "sym": "ESPORTSUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0069225 rr 4.92 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 01:49",
+    "kind": "CROSS",
+    "sym": "CLUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 80.89 rr 5.17 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-26 01:49",
+    "kind": "CROSS",
+    "sym": "BMTUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.016635 rr 1.56 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-26 01:49",
+    "kind": "CROSS",
+    "sym": "1000SHIBUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0032125 rr 4.93 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -15245,8 +15245,8 @@
    },
    "ADAUSDT": {
     "key": "SHORT:0.1362",
-    "stage": "IN_ZONE",
-    "ts": 1798222758.3356385
+    "stage": "APPROACHING",
+    "ts": 1798229948.6650605
    },
    "OUSDT": {
     "key": "SHORT:0.2429",
@@ -16744,8 +16744,8 @@
     "ts": 1798184956.4132738
    },
    "CLUSDT": {
-    "key": "CLUSDT|LONG|1798200899999",
-    "ts": 1798201150.5007527
+    "key": "CLUSDT|LONG|1798227899999",
+    "ts": 1798229948.6650605
    },
    "XAGUSDT": {
     "key": "XAGUSDT|LONG|1798193699999",
@@ -16808,8 +16808,8 @@
     "ts": 1798229056.2518644
    },
    "1000SHIBUSDT": {
-    "key": "1000SHIBUSDT|SHORT|1798204499999",
-    "ts": 1798204763.186379
+    "key": "1000SHIBUSDT|SHORT|1798229699999",
+    "ts": 1798229948.6650605
    },
    "AINUSDT": {
     "key": "AINUSDT|SHORT|1797127199999",
@@ -16964,8 +16964,8 @@
     "ts": 1797131071.0413547
    },
    "ESPORTSUSDT": {
-    "key": "ESPORTSUSDT|LONG|1798214399999",
-    "ts": 1798214661.0664477
+    "key": "ESPORTSUSDT|SHORT|1798229699999",
+    "ts": 1798229948.6650605
    },
    "B2USDT": {
     "key": "B2USDT|SHORT|1797560099999",
@@ -17788,8 +17788,8 @@
     "ts": 1798228163.7101336
    },
    "BMTUSDT": {
-    "key": "BMTUSDT|SHORT|1798204499999",
-    "ts": 1798204763.186379
+    "key": "BMTUSDT|SHORT|1798226099999",
+    "ts": 1798229948.6650605
    },
    "JSTUSDT": {
     "key": "JSTUSDT|LONG|1797132599999",
@@ -19670,7 +19670,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-26 01:46"
+  "t": "2026-12-26 01:49"
  },
  "sweep4h": {
   "sent": {
@@ -20869,5 +20869,5 @@
    }
   ]
  },
- "updated": "2026-12-26 01:46:29.289221+05:30"
+ "updated": "2026-12-26 01:49:11.921769+05:30"
 }
