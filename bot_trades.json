@@ -4389,7 +4389,7 @@
     "f240": 41.19995982933733
    }
   ],
-  "t": "2026-12-25 20:16"
+  "t": "2026-12-25 20:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 286
    }
   ],
-  "t": "2026-12-25 20:16"
+  "t": "2026-12-25 20:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-25",
@@ -13933,39 +13933,11 @@
    "no_choch_struct": 2,
    "no_4h_structure": 1,
    "magnet_overshoot": 1,
-   "t": "2026-12-25 20:04",
+   "t": "2026-12-25 20:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-25 18:49",
-    "kind": "RADAR",
-    "sym": "POWRUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.03769 | px 0.04526"
-   },
-   {
-    "t": "2026-12-25 18:49",
-    "kind": "CROSS",
-    "sym": "POWRUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0459 rr 1.73 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-25 18:49",
-    "kind": "CROSS",
-    "sym": "INJUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 5.2345 rr 1.68 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-25 18:49",
-    "kind": "RADAR",
-    "sym": "LITUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 2.1387 | px 2.4373"
-   },
    {
     "t": "2026-12-25 18:49",
     "kind": "CROSS",
@@ -14217,6 +14189,34 @@
     "sym": "LISTAUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.087105 rr 1.58 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-25 20:19",
+    "kind": "CROSS",
+    "sym": "ARBUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.110135 rr 1.62 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-25 20:19",
+    "kind": "RADAR",
+    "sym": "VIRTUALUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.335 | px 0.3226"
+   },
+   {
+    "t": "2026-12-25 20:19",
+    "kind": "CROSS",
+    "sym": "ETHFIUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.36115 rr 4.83 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-25 20:19",
+    "kind": "CROSS",
+    "sym": "FARTCOINUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.06847 rr 5.17 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -15458,7 +15458,7 @@
    "VIRTUALUSDT": {
     "key": "SHORT:0.335",
     "stage": "IN_ZONE",
-    "ts": 1798188547.4810963
+    "ts": 1798210163.212594
    },
    "FARTCOINUSDT": {
     "key": "SHORT:0.07089",
@@ -17250,8 +17250,8 @@
     "ts": 1798192158.243594
    },
    "ARBUSDT": {
-    "key": "ARBUSDT|LONG|1798192799999",
-    "ts": 1798193056.581255
+    "key": "ARBUSDT|SHORT|1798204499999",
+    "ts": 1798210163.212594
    },
    "CAPUSDT": {
     "key": "CAPUSDT|LONG|1798196399999",
@@ -17906,8 +17906,8 @@
     "ts": 1797745750.761829
    },
    "FARTCOINUSDT": {
-    "key": "FARTCOINUSDT|LONG|1798191899999",
-    "ts": 1798195752.1642096
+    "key": "FARTCOINUSDT|SHORT|1798209899999",
+    "ts": 1798210163.212594
    },
    "ATOMUSDT": {
     "key": "ATOMUSDT|SHORT|1798080299999",
@@ -18018,8 +18018,8 @@
     "ts": 1797942846.7092962
    },
    "ETHFIUSDT": {
-    "key": "ETHFIUSDT|SHORT|1798174799999",
-    "ts": 1798179552.957203
+    "key": "ETHFIUSDT|SHORT|1798209899999",
+    "ts": 1798210163.212594
    },
    "YFIUSDT": {
     "key": "YFIUSDT|LONG|1797033599999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-25 20:16"
+  "t": "2026-12-25 20:19"
  },
  "sweep4h": {
   "sent": {
@@ -20876,5 +20876,5 @@
    }
   ]
  },
- "updated": "2026-12-25 20:16:24.245576+05:30"
+ "updated": "2026-12-25 20:19:28.109606+05:30"
 }
