@@ -4389,7 +4389,7 @@
     "f240": 48.39176654058105
    }
   ],
-  "t": "2026-12-25 17:01"
+  "t": "2026-12-25 17:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 278
    }
   ],
-  "t": "2026-12-25 17:01"
+  "t": "2026-12-25 17:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-25",
@@ -13932,25 +13932,11 @@
    "not_in_zone": 11,
    "no_4h_structure": 1,
    "magnet_overshoot": 1,
-   "t": "2026-12-25 16:49",
+   "t": "2026-12-25 17:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-25 15:49",
-    "kind": "RADAR",
-    "sym": "MONUSDT",
-    "dir": "SHORT",
-    "text": "REJECTING 0.00947 | px 0.009442"
-   },
-   {
-    "t": "2026-12-25 15:49",
-    "kind": "CROSS",
-    "sym": "POWERUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.13739 rr 4.53 (with 4H trend)"
-   },
    {
     "t": "2026-12-25 16:04",
     "kind": "RADAR",
@@ -14216,6 +14202,20 @@
     "sym": "XPLUSDT",
     "dir": "LONG",
     "text": "EM3 entry 0.02606 rr 5.26 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-25 17:04",
+    "kind": "CROSS",
+    "sym": "XLMUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.1202 rr 3.79 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-25 17:04",
+    "kind": "CROSS",
+    "sym": "ZROUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.6534 rr 1.51 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -17297,8 +17297,8 @@
     "ts": 1796747665.3765721
    },
    "XLMUSDT": {
-    "key": "XLMUSDT|LONG|1798178399999",
-    "ts": 1798178662.152446
+    "key": "XLMUSDT|LONG|1798195499999",
+    "ts": 1798198458.3674939
    },
    "DODOXUSDT": {
     "key": "DODOXUSDT|LONG|1797873299999",
@@ -18209,8 +18209,8 @@
     "ts": 1798191267.1156073
    },
    "ZROUSDT": {
-    "key": "ZROUSDT|SHORT|1798183799999",
-    "ts": 1798184058.7625701
+    "key": "ZROUSDT|LONG|1798195499999",
+    "ts": 1798198458.3674939
    },
    "PYTHUSDT": {
     "key": "PYTHUSDT|LONG|1797143399999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-25 17:01"
+  "t": "2026-12-25 17:04"
  },
  "sweep4h": {
   "sent": {
@@ -20875,5 +20875,5 @@
    }
   ]
  },
- "updated": "2026-12-25 17:01:18.972698+05:30"
+ "updated": "2026-12-25 17:04:19.643876+05:30"
 }
