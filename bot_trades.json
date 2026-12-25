@@ -4389,7 +4389,7 @@
     "f240": 53.89096562999997
    }
   ],
-  "t": "2026-12-25 06:01"
+  "t": "2026-12-25 06:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 231
    }
   ],
-  "t": "2026-12-25 06:01"
+  "t": "2026-12-25 06:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-25",
@@ -13929,36 +13929,14 @@
    "evaluated": 99,
    "stale_bos": 43,
    "not_in_zone": 8,
-   "magnet_no_sweep": 43,
+   "magnet_no_sweep": 44,
    "no_4h_structure": 2,
    "no_choch_fresh": 1,
-   "end_of_move": 1,
-   "t": "2026-12-25 05:49",
+   "t": "2026-12-25 06:04",
    "signals": 1,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-25 04:04",
-    "kind": "RADAR",
-    "sym": "QNTUSDT",
-    "dir": "LONG",
-    "text": "APPROACHING 108.55 | px 118.74"
-   },
-   {
-    "t": "2026-12-25 04:04",
-    "kind": "RADAR",
-    "sym": "ETHFIUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET APPROACHING 0.3743 | px 0.369"
-   },
-   {
-    "t": "2026-12-25 04:04",
-    "kind": "CROSS",
-    "sym": "PONSUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.1385 rr 2.31 (with 4H trend)"
-   },
    {
     "t": "2026-12-25 04:04",
     "kind": "CROSS",
@@ -14217,6 +14195,27 @@
     "sym": "CRVUSDT",
     "dir": "SHORT",
     "text": "IN ZONE 0.1381 | px 0.1345"
+   },
+   {
+    "t": "2026-12-25 06:04",
+    "kind": "CROSS",
+    "sym": "TAOUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 168.645 rr 7.99 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-25 06:04",
+    "kind": "CROSS",
+    "sym": "PAXGUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 3612.32 rr 2.98 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-25 06:04",
+    "kind": "RADAR",
+    "sym": "VIRTUALUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.335 | px 0.3273"
    }
   ],
   "radar_state": {
@@ -15458,7 +15457,7 @@
    "VIRTUALUSDT": {
     "key": "SHORT:0.335",
     "stage": "IN_ZONE",
-    "ts": 1798137247.1378696
+    "ts": 1798158853.6806471
    },
    "FARTCOINUSDT": {
     "key": "SHORT:0.07089",
@@ -16770,16 +16769,16 @@
     "ts": 1798076960.813153
    },
    "PAXGUSDT": {
-    "key": "PAXGUSDT|LONG|1798150499999",
-    "ts": 1798150750.4423692
+    "key": "PAXGUSDT|SHORT|1798158599999",
+    "ts": 1798158853.6806471
    },
    "GRAMUSDT": {
     "key": "GRAMUSDT|LONG|1797137099999",
     "ts": 1797140066.3484821
    },
    "TAOUSDT": {
-    "key": "TAOUSDT|LONG|1798150499999",
-    "ts": 1798150750.4423692
+    "key": "TAOUSDT|SHORT|1798158599999",
+    "ts": 1798158853.6806471
    },
    "INJUSDT": {
     "key": "INJUSDT|LONG|1798151399999",
@@ -19672,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-25 06:01"
+  "t": "2026-12-25 06:04"
  },
  "sweep4h": {
   "sent": {
@@ -20853,5 +20852,5 @@
    }
   ]
  },
- "updated": "2026-12-25 06:01:31.360424+05:30"
+ "updated": "2026-12-25 06:04:15.526958+05:30"
 }
