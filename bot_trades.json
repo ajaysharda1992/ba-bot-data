@@ -4389,7 +4389,7 @@
     "f240": 47.441484219212875
    }
   ],
-  "t": "2026-12-26 13:46"
+  "t": "2026-12-26 13:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 248
    }
   ],
-  "t": "2026-12-26 13:46"
+  "t": "2026-12-26 13:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-26",
@@ -13932,46 +13932,11 @@
    "no_choch_struct": 1,
    "stale_bos": 40,
    "not_in_zone": 9,
-   "t": "2026-12-26 13:34",
+   "t": "2026-12-26 13:49",
    "signals": 1,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-26 12:04",
-    "kind": "RADAR",
-    "sym": "UNIUSDT",
-    "dir": "SHORT",
-    "text": "IN ZONE 4.636 | px 4.403"
-   },
-   {
-    "t": "2026-12-26 12:04",
-    "kind": "CROSS",
-    "sym": "UNIUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 4.3715 rr 3.46 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-26 12:04",
-    "kind": "CROSS",
-    "sym": "USELESSUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.130525 rr 3.72 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-26 12:04",
-    "kind": "CROSS",
-    "sym": "WLFIUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.006587 rr 11.05 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-26 12:04",
-    "kind": "RADAR",
-    "sym": "BLESSUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.008767 | px 0.009243"
-   },
    {
     "t": "2026-12-26 12:04",
     "kind": "CROSS",
@@ -14216,6 +14181,41 @@
     "sym": "FRAXUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.365 rr 1.59 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-26 13:49",
+    "kind": "RADAR",
+    "sym": "CATIUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 0.05043 | px 0.05011"
+   },
+   {
+    "t": "2026-12-26 13:49",
+    "kind": "CROSS",
+    "sym": "DOGEUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.04913 rr 11.37 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 13:49",
+    "kind": "CROSS",
+    "sym": "AAVEUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 93.28 rr 12.07 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 13:49",
+    "kind": "CROSS",
+    "sym": "ONDOUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.1551 rr 10.63 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 13:49",
+    "kind": "CROSS",
+    "sym": "BCHUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 183.87 rr 5.2 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -16001,8 +16001,8 @@
    },
    "CATIUSDT": {
     "key": "LONG:0.05043",
-    "stage": "REJECTING",
-    "ts": 1798272255.8422039
+    "stage": "SWEEPING",
+    "ts": 1798273149.734804
    },
    "KGENUSDT": {
     "key": "LONG:0.05624",
@@ -16793,8 +16793,8 @@
     "ts": 1798248854.3780487
    },
    "ONDOUSDT": {
-    "key": "ONDOUSDT|SHORT|1798257599999",
-    "ts": 1798258762.859137
+    "key": "ONDOUSDT|LONG|1798272899999",
+    "ts": 1798273149.734804
    },
    "HBARUSDT": {
     "key": "HBARUSDT|LONG|1798264799999",
@@ -17337,8 +17337,8 @@
     "ts": 1798272255.8422039
    },
    "DOGEUSDT": {
-    "key": "DOGEUSDT|SHORT|1798253099999",
-    "ts": 1798253356.1357312
+    "key": "DOGEUSDT|LONG|1798272899999",
+    "ts": 1798273149.734804
    },
    "LINKUSDT": {
     "key": "LINKUSDT|LONG|1798268399999",
@@ -17945,8 +17945,8 @@
     "ts": 1798254248.321874
    },
    "BCHUSDT": {
-    "key": "BCHUSDT|SHORT|1798251299999",
-    "ts": 1798251550.6078455
+    "key": "BCHUSDT|LONG|1798272899999",
+    "ts": 1798273149.734804
    },
    "APTUSDT": {
     "key": "APTUSDT|LONG|1798266599999",
@@ -18277,8 +18277,8 @@
     "ts": 1798251550.6078455
    },
    "AAVEUSDT": {
-    "key": "AAVEUSDT|SHORT|1798253099999",
-    "ts": 1798253356.1357312
+    "key": "AAVEUSDT|LONG|1798272899999",
+    "ts": 1798273149.734804
    },
    "GPSUSDT": {
     "key": "GPSUSDT|SHORT|1797143399999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-26 13:46"
+  "t": "2026-12-26 13:49"
  },
  "sweep4h": {
   "sent": {
@@ -20878,5 +20878,5 @@
    }
   ]
  },
- "updated": "2026-12-26 13:46:13.373860+05:30"
+ "updated": "2026-12-26 13:49:12.690536+05:30"
 }
