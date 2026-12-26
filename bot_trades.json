@@ -4389,7 +4389,7 @@
     "f240": 47.441484219212875
    }
   ],
-  "t": "2026-12-26 14:01"
+  "t": "2026-12-26 14:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 248
    }
   ],
-  "t": "2026-12-26 14:01"
+  "t": "2026-12-26 14:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-26",
@@ -13928,50 +13928,15 @@
   "funnel": {
    "evaluated": 99,
    "magnet_no_sweep": 46,
-   "no_choch_fresh": 2,
+   "no_choch_fresh": 3,
    "no_choch_struct": 1,
    "stale_bos": 40,
    "not_in_zone": 9,
-   "t": "2026-12-26 13:49",
-   "signals": 1,
+   "t": "2026-12-26 14:04",
+   "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-26 12:04",
-    "kind": "CROSS",
-    "sym": "BLESSUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.009313 rr 1.97 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-26 12:04",
-    "kind": "CROSS",
-    "sym": "APTUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.34615 rr 6.67 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-26 12:19",
-    "kind": "CROSS",
-    "sym": "ESPORTSUSDT",
-    "dir": "SHORT",
-    "text": "EM3 entry 0.006873 rr 2.65 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-26 12:19",
-    "kind": "CROSS",
-    "sym": "RIVERUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 1.25735 rr 2.12 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-26 12:19",
-    "kind": "CROSS",
-    "sym": "MONUSDT",
-    "dir": "SHORT",
-    "text": "EM3 entry 0.008829 rr 1.73 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-26 12:34",
     "kind": "RADAR",
@@ -14216,6 +14181,41 @@
     "sym": "BCHUSDT",
     "dir": "LONG",
     "text": "EM1 entry 183.87 rr 5.2 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 14:04",
+    "kind": "RADAR",
+    "sym": "UNIUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 4.636 | px 4.396"
+   },
+   {
+    "t": "2026-12-26 14:04",
+    "kind": "CROSS",
+    "sym": "LTCUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 41.615 rr 4.33 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-26 14:04",
+    "kind": "CROSS",
+    "sym": "BMTUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.01594 rr 1.95 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-26 14:04",
+    "kind": "CROSS",
+    "sym": "ZROUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.6269 rr 2.52 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 14:04",
+    "kind": "RADAR",
+    "sym": "VIRTUALUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.335 | px 0.3201"
    }
   ],
   "radar_state": {
@@ -15457,7 +15457,7 @@
    "VIRTUALUSDT": {
     "key": "SHORT:0.335",
     "stage": "IN_ZONE",
-    "ts": 1798252444.971693
+    "ts": 1798274061.8310227
    },
    "FARTCOINUSDT": {
     "key": "SHORT:0.07089",
@@ -16166,8 +16166,8 @@
    },
    "UNIUSDT": {
     "key": "SHORT:4.636",
-    "stage": "IN_ZONE",
-    "ts": 1798266854.4372613
+    "stage": "APPROACHING",
+    "ts": 1798274061.8310227
    },
    "VTHOUSDT": {
     "key": "LONG:0.0003998",
@@ -17789,8 +17789,8 @@
     "ts": 1798254248.321874
    },
    "BMTUSDT": {
-    "key": "BMTUSDT|SHORT|1798226099999",
-    "ts": 1798229948.6650605
+    "key": "BMTUSDT|SHORT|1798271099999",
+    "ts": 1798274061.8310227
    },
    "JSTUSDT": {
     "key": "JSTUSDT|LONG|1797132599999",
@@ -18209,8 +18209,8 @@
     "ts": 1798266854.4372613
    },
    "ZROUSDT": {
-    "key": "ZROUSDT|SHORT|1798257599999",
-    "ts": 1798257866.644944
+    "key": "ZROUSDT|SHORT|1798270199999",
+    "ts": 1798274061.8310227
    },
    "PYTHUSDT": {
     "key": "PYTHUSDT|LONG|1797143399999",
@@ -18273,8 +18273,8 @@
     "ts": 1797993259.5072787
    },
    "LTCUSDT": {
-    "key": "LTCUSDT|SHORT|1798251299999",
-    "ts": 1798251550.6078455
+    "key": "LTCUSDT|LONG|1798273799999",
+    "ts": 1798274061.8310227
    },
    "AAVEUSDT": {
     "key": "AAVEUSDT|LONG|1798272899999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-26 14:01"
+  "t": "2026-12-26 14:04"
  },
  "sweep4h": {
   "sent": {
@@ -20878,5 +20878,5 @@
    }
   ]
  },
- "updated": "2026-12-26 14:01:21.492990+05:30"
+ "updated": "2026-12-26 14:04:24.778838+05:30"
 }
