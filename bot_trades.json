@@ -4389,7 +4389,7 @@
     "f240": 51.37247206574938
    }
   ],
-  "t": "2026-12-26 19:46"
+  "t": "2026-12-26 19:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 261
    }
   ],
-  "t": "2026-12-26 19:46"
+  "t": "2026-12-26 19:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-26",
@@ -13927,37 +13927,17 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "magnet_no_sweep": 45,
+   "magnet_no_sweep": 44,
    "not_in_zone": 14,
    "stale_bos": 38,
    "end_of_move": 1,
+   "no_choch_struct": 1,
    "no_choch_fresh": 1,
-   "t": "2026-12-26 19:34",
+   "t": "2026-12-26 19:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-26 18:49",
-    "kind": "CROSS",
-    "sym": "ADAUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.1269 rr 5.3 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-26 18:49",
-    "kind": "CROSS",
-    "sym": "LINKUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 7.793 rr 4.28 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-26 18:49",
-    "kind": "CROSS",
-    "sym": "RIVERUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.25425 rr 1.82 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-26 18:49",
     "kind": "CROSS",
@@ -14216,6 +14196,27 @@
     "sym": "BMTUSDT",
     "dir": "LONG",
     "text": "EM3 entry 0.01554 rr 2.45 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-26 19:49",
+    "kind": "CROSS",
+    "sym": "MONUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.0087605 rr 5.49 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 19:49",
+    "kind": "RADAR",
+    "sym": "MMTUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.1261 | px 0.1445"
+   },
+   {
+    "t": "2026-12-26 19:49",
+    "kind": "CROSS",
+    "sym": "MMTUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.1471 rr 1.67 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -14816,8 +14817,8 @@
    },
    "MMTUSDT": {
     "key": "LONG:0.1261",
-    "stage": "APPROACHING",
-    "ts": 1798293846.566971
+    "stage": "IN_ZONE",
+    "ts": 1798294763.0147007
    },
    "NOTUSDT": {
     "key": "SHORT:0.0002913",
@@ -17929,8 +17930,8 @@
     "ts": 1797032058.1719234
    },
    "MMTUSDT": {
-    "key": "MMTUSDT|LONG|1798284599999",
-    "ts": 1798284850.9482086
+    "key": "MMTUSDT|SHORT|1798291799999",
+    "ts": 1798294763.0147007
    },
    "LUMIAUSDT": {
     "key": "LUMIAUSDT|LONG|1797504299999",
@@ -18517,8 +18518,8 @@
     "ts": 1797081568.8603823
    },
    "MONUSDT": {
-    "key": "MONUSDT|SHORT|1798263899999",
-    "ts": 1798267754.4089339
+    "key": "MONUSDT|LONG|1798294499999",
+    "ts": 1798294763.0147007
    },
    "STEEMUSDT": {
     "key": "STEEMUSDT|LONG|1796540399999",
@@ -19671,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-26 19:46"
+  "t": "2026-12-26 19:49"
  },
  "sweep4h": {
   "sent": {
@@ -20883,5 +20884,5 @@
    }
   ]
  },
- "updated": "2026-12-26 19:46:10.745646+05:30"
+ "updated": "2026-12-26 19:49:24.872799+05:30"
 }
