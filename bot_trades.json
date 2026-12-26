@@ -4389,7 +4389,7 @@
     "f240": 42.89820805479727
    }
   ],
-  "t": "2026-12-27 03:31"
+  "t": "2026-12-27 03:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 279
    }
   ],
-  "t": "2026-12-27 03:31"
+  "t": "2026-12-27 03:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-27",
@@ -13933,32 +13933,11 @@
    "stale_bos": 41,
    "no_choch_struct": 2,
    "no_choch_fresh": 2,
-   "t": "2026-12-27 03:19",
+   "t": "2026-12-27 03:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-27 02:04",
-    "kind": "CROSS",
-    "sym": "IDOLUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.027328 rr 3.6 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-27 02:04",
-    "kind": "RADAR",
-    "sym": "RECALLUSDT",
-    "dir": "LONG",
-    "text": "MAGNET APPROACHING 0.01572 | px 0.01582"
-   },
-   {
-    "t": "2026-12-27 02:04",
-    "kind": "CROSS",
-    "sym": "BLESSUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.010338 rr 2.18 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-27 02:04",
     "kind": "CROSS",
@@ -14217,6 +14196,27 @@
     "sym": "CLUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 81.26 rr 6.62 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-27 03:34",
+    "kind": "CROSS",
+    "sym": "TAOUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 187.17 rr 3.56 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-27 03:34",
+    "kind": "RADAR",
+    "sym": "SUIUSDT",
+    "dir": "LONG",
+    "text": "MAGNET REJECTING 0.5678 | px 0.5684"
+   },
+   {
+    "t": "2026-12-27 03:34",
+    "kind": "RADAR",
+    "sym": "TRUMPUSDT",
+    "dir": "LONG",
+    "text": "MAGNET REJECTING 0.743 | px 0.7436"
    }
   ],
   "radar_state": {
@@ -14742,8 +14742,8 @@
    },
    "SUIUSDT": {
     "key": "LONG:0.5678",
-    "stage": "SWEEPING",
-    "ts": 1798320851.8640697
+    "stage": "REJECTING",
+    "ts": 1798322663.6276832
    },
    "ARKUSDT": {
     "key": "SHORT:0.1285",
@@ -15907,8 +15907,8 @@
    },
    "TRUMPUSDT": {
     "key": "LONG:0.743",
-    "stage": "SWEEPING",
-    "ts": 1798320851.8640697
+    "stage": "REJECTING",
+    "ts": 1798322663.6276832
    },
    "QNTUSDT": {
     "key": "LONG:108.55",
@@ -16778,8 +16778,8 @@
     "ts": 1797140066.3484821
    },
    "TAOUSDT": {
-    "key": "TAOUSDT|LONG|1798309799999",
-    "ts": 1798315445.2057612
+    "key": "TAOUSDT|SHORT|1798322399999",
+    "ts": 1798322663.6276832
    },
    "INJUSDT": {
     "key": "INJUSDT|LONG|1798303499999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-27 03:31"
+  "t": "2026-12-27 03:34"
  },
  "sweep4h": {
   "sent": {
@@ -20870,5 +20870,5 @@
    }
   ]
  },
- "updated": "2026-12-27 03:31:21.878046+05:30"
+ "updated": "2026-12-27 03:34:25.455812+05:30"
 }
