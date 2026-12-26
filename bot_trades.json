@@ -4389,7 +4389,7 @@
     "f240": 43.56239870399622
    }
   ],
-  "t": "2026-12-26 16:46"
+  "t": "2026-12-26 16:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 277
    }
   ],
-  "t": "2026-12-26 16:46"
+  "t": "2026-12-26 16:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-26",
@@ -13928,50 +13928,15 @@
   "funnel": {
    "evaluated": 99,
    "magnet_no_sweep": 48,
-   "no_choch_fresh": 1,
+   "no_choch_fresh": 2,
    "stale_bos": 37,
    "not_in_zone": 10,
-   "no_choch_struct": 3,
-   "t": "2026-12-26 16:34",
+   "no_choch_struct": 2,
+   "t": "2026-12-26 16:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-26 15:04",
-    "kind": "CROSS",
-    "sym": "AKEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0003949 rr 2.22 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-26 15:19",
-    "kind": "RADAR",
-    "sym": "CATIUSDT",
-    "dir": "LONG",
-    "text": "MAGNET SWEEPING 0.05043 | px 0.05038"
-   },
-   {
-    "t": "2026-12-26 15:19",
-    "kind": "CROSS",
-    "sym": "1000PEPEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.00389295 rr 2.39 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-26 15:19",
-    "kind": "RADAR",
-    "sym": "GALAUSDT",
-    "dir": "LONG",
-    "text": "MAGNET SWEEPING 0.000874 | px 0.000873"
-   },
-   {
-    "t": "2026-12-26 15:34",
-    "kind": "CROSS",
-    "sym": "ETHUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1567.65 rr 3.12 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-26 15:34",
     "kind": "RADAR",
@@ -14216,6 +14181,41 @@
     "sym": "ETCUSDT",
     "dir": "LONG",
     "text": "EM1 entry 4.877 rr 5.26 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-26 16:49",
+    "kind": "CROSS",
+    "sym": "ORCAUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 1.0825 rr 2.73 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-26 16:49",
+    "kind": "RADAR",
+    "sym": "MMTUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.1261 | px 0.1463"
+   },
+   {
+    "t": "2026-12-26 16:49",
+    "kind": "CROSS",
+    "sym": "ZROUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.62175 rr 2.24 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 16:49",
+    "kind": "CROSS",
+    "sym": "TOWNSUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0006719 rr 1.97 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-26 16:49",
+    "kind": "RADAR",
+    "sym": "PONSUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.1264 | px 0.1274"
    }
   ],
   "radar_state": {
@@ -14817,7 +14817,7 @@
    "MMTUSDT": {
     "key": "LONG:0.1261",
     "stage": "APPROACHING",
-    "ts": 1798262345.4783237
+    "ts": 1798283959.4620924
    },
    "NOTUSDT": {
     "key": "SHORT:0.0002913",
@@ -14941,8 +14941,8 @@
    },
    "PONSUSDT": {
     "key": "LONG:0.1264",
-    "stage": "REJECTING",
-    "ts": 1798282154.1299157
+    "stage": "APPROACHING",
+    "ts": 1798283959.4620924
    },
    "BABYUSDT": {
     "key": "LONG:0.004242",
@@ -17409,8 +17409,8 @@
     "ts": 1797140957.205694
    },
    "ORCAUSDT": {
-    "key": "ORCAUSDT|LONG|1797135299999",
-    "ts": 1797139169.5520687
+    "key": "ORCAUSDT|SHORT|1798283699999",
+    "ts": 1798283959.4620924
    },
    "IMXUSDT": {
     "key": "IMXUSDT|LONG|1797459299999",
@@ -17657,8 +17657,8 @@
     "ts": 1798247961.8084605
    },
    "TOWNSUSDT": {
-    "key": "TOWNSUSDT|SHORT|1798139699999",
-    "ts": 1798139949.690735
+    "key": "TOWNSUSDT|SHORT|1798283699999",
+    "ts": 1798283959.4620924
    },
    "MANTRAUSDT": {
     "key": "MANTRAUSDT|LONG|1797964199999",
@@ -18209,8 +18209,8 @@
     "ts": 1798266854.4372613
    },
    "ZROUSDT": {
-    "key": "ZROUSDT|SHORT|1798270199999",
-    "ts": 1798274061.8310227
+    "key": "ZROUSDT|SHORT|1798281899999",
+    "ts": 1798283959.4620924
    },
    "PYTHUSDT": {
     "key": "PYTHUSDT|LONG|1797143399999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-26 16:46"
+  "t": "2026-12-26 16:49"
  },
  "sweep4h": {
   "sent": {
@@ -20878,5 +20878,5 @@
    }
   ]
  },
- "updated": "2026-12-26 16:46:31.126262+05:30"
+ "updated": "2026-12-26 16:49:22.432650+05:30"
 }
