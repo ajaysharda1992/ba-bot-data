@@ -4389,7 +4389,7 @@
     "f240": 60.43740865445205
    }
   ],
-  "t": "2026-12-27 14:31"
+  "t": "2026-12-27 14:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 224
    }
   ],
-  "t": "2026-12-27 14:31"
+  "t": "2026-12-27 14:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-27",
@@ -13929,36 +13929,14 @@
    "evaluated": 99,
    "magnet_no_sweep": 41,
    "stale_bos": 34,
-   "end_of_move": 1,
+   "no_choch_fresh": 2,
    "not_in_zone": 21,
    "no_4h_structure": 1,
-   "no_choch_fresh": 1,
-   "t": "2026-12-27 14:19",
+   "t": "2026-12-27 14:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-27 12:34",
-    "kind": "CROSS",
-    "sym": "LTCUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 41.8 rr 8.9 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-27 12:34",
-    "kind": "CROSS",
-    "sym": "VVVUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 32.5875 rr 7.41 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-27 12:49",
-    "kind": "CROSS",
-    "sym": "XRPUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.8017 rr 5.68 (with 4H trend)"
-   },
    {
     "t": "2026-12-27 12:49",
     "kind": "CROSS",
@@ -14217,6 +14195,27 @@
     "sym": "ZKCUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.018425 rr 14.51 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-27 14:34",
+    "kind": "CROSS",
+    "sym": "XAUUSDT",
+    "dir": "SHORT",
+    "text": "EM3 entry 3647.67 rr 7.69 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-27 14:34",
+    "kind": "CROSS",
+    "sym": "PUMPUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0031305 rr 1.97 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-27 14:34",
+    "kind": "CROSS",
+    "sym": "ALGOUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.10769 rr 3.96 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -16738,8 +16737,8 @@
   },
   "cross_state": {
    "XAUUSDT": {
-    "key": "XAUUSDT|LONG|1798347599999",
-    "ts": 1798347854.334277
+    "key": "XAUUSDT|SHORT|1798361999999",
+    "ts": 1798362261.6909215
    },
    "ZECUSDT": {
     "key": "ZECUSDT|LONG|1798343999999",
@@ -17538,8 +17537,8 @@
     "ts": 1798220957.8837306
    },
    "PUMPUSDT": {
-    "key": "PUMPUSDT|LONG|1798353899999",
-    "ts": 1798354150.5673158
+    "key": "PUMPUSDT|SHORT|1798361999999",
+    "ts": 1798362261.6909215
    },
    "OPUSDT": {
     "key": "OPUSDT|LONG|1798290899999",
@@ -18358,8 +18357,8 @@
     "ts": 1797032058.1719234
    },
    "ALGOUSDT": {
-    "key": "ALGOUSDT|LONG|1798353899999",
-    "ts": 1798357759.149161
+    "key": "ALGOUSDT|LONG|1798361999999",
+    "ts": 1798362261.6909215
    },
    "XAIUSDT": {
     "key": "XAIUSDT|LONG|1796560199999",
@@ -19672,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-27 14:31"
+  "t": "2026-12-27 14:34"
  },
  "sweep4h": {
   "sent": {
@@ -20885,5 +20884,5 @@
    }
   ]
  },
- "updated": "2026-12-27 14:31:11.648747+05:30"
+ "updated": "2026-12-27 14:34:23.650851+05:30"
 }
