@@ -4389,7 +4389,7 @@
     "f240": 50.56972010497961
    }
   ],
-  "t": "2026-12-27 20:31"
+  "t": "2026-12-27 20:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 275
    }
   ],
-  "t": "2026-12-27 20:31"
+  "t": "2026-12-27 20:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-27",
@@ -13929,28 +13929,14 @@
    "evaluated": 99,
    "magnet_no_sweep": 39,
    "stale_bos": 35,
-   "no_choch_struct": 3,
-   "not_in_zone": 20,
+   "no_choch_struct": 2,
+   "not_in_zone": 21,
    "no_4h_structure": 2,
-   "t": "2026-12-27 20:19",
+   "t": "2026-12-27 20:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-27 19:04",
-    "kind": "CROSS",
-    "sym": "INJUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 5.203 rr 2.36 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-27 19:04",
-    "kind": "CROSS",
-    "sym": "BCHUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 186.68 rr 9.16 (with 4H trend)"
-   },
    {
     "t": "2026-12-27 19:04",
     "kind": "RADAR",
@@ -14216,6 +14202,20 @@
     "sym": "ZROUSDT",
     "dir": "LONG",
     "text": "MAGNET APPROACHING 0.6094 | px 0.6171"
+   },
+   {
+    "t": "2026-12-27 20:34",
+    "kind": "RADAR",
+    "sym": "INITUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.14714 | px 0.17398"
+   },
+   {
+    "t": "2026-12-27 20:34",
+    "kind": "CROSS",
+    "sym": "DYMUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.009259 rr 2.51 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -15186,8 +15186,8 @@
    },
    "INITUSDT": {
     "key": "LONG:0.14714",
-    "stage": "IN_ZONE",
-    "ts": 1798379362.0318615
+    "stage": "APPROACHING",
+    "ts": 1798383855.9295151
    },
    "SKYUSDT": {
     "key": "SHORT:0.04999",
@@ -17177,8 +17177,8 @@
     "ts": 1796546970.9779806
    },
    "DYMUSDT": {
-    "key": "DYMUSDT|SHORT|1797145199999",
-    "ts": 1797148158.4229386
+    "key": "DYMUSDT|SHORT|1798383599999",
+    "ts": 1798383855.9295151
    },
    "ONGUSDT": {
     "key": "ONGUSDT|SHORT|1797120899999",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-27 20:31"
+  "t": "2026-12-27 20:34"
  },
  "sweep4h": {
   "sent": {
@@ -20897,5 +20897,5 @@
    }
   ]
  },
- "updated": "2026-12-27 20:31:09.356529+05:30"
+ "updated": "2026-12-27 20:34:17.263930+05:30"
 }
