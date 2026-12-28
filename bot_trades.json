@@ -4389,7 +4389,7 @@
     "f240": 45.534556929360186
    }
   ],
-  "t": "2026-12-28 18:01"
+  "t": "2026-12-28 18:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 250
    }
   ],
-  "t": "2026-12-28 18:01"
+  "t": "2026-12-28 18:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-28",
@@ -13927,45 +13927,18 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "not_in_zone": 19,
+   "not_in_zone": 20,
    "magnet_no_sweep": 56,
    "no_4h_structure": 3,
-   "no_choch_fresh": 5,
+   "risk_wide": 1,
+   "no_choch_fresh": 3,
    "stale_bos": 14,
    "no_choch_struct": 1,
-   "t": "2026-12-28 17:49",
+   "t": "2026-12-28 18:04",
    "signals": 1,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-28 15:49",
-    "kind": "CROSS",
-    "sym": "HOLOUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.03518 rr 2.3 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-28 16:04",
-    "kind": "CROSS",
-    "sym": "DOGEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.046935 rr 4.65 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-28 16:04",
-    "kind": "CROSS",
-    "sym": "AVAXUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 5.547 rr 3.93 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-28 16:04",
-    "kind": "CROSS",
-    "sym": "CATIUSDT",
-    "dir": "SHORT",
-    "text": "EM3 entry 0.04592 rr 1.64 (with 4H trend)"
-   },
    {
     "t": "2026-12-28 16:04",
     "kind": "CROSS",
@@ -14217,6 +14190,34 @@
     "sym": "AKEUSDT",
     "dir": "SHORT",
     "text": "IN ZONE 0.0004175 | px 0.0003822"
+   },
+   {
+    "t": "2026-12-28 18:04",
+    "kind": "RADAR",
+    "sym": "CLUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 79.96 | px 81.14"
+   },
+   {
+    "t": "2026-12-28 18:04",
+    "kind": "CROSS",
+    "sym": "BANUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.061405 rr 3.6 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-28 18:04",
+    "kind": "CROSS",
+    "sym": "QNTUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 113.985 rr 2.52 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-28 18:04",
+    "kind": "CROSS",
+    "sym": "PIXELUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.002471 rr 18.13 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -15437,8 +15438,8 @@
    },
    "CLUSDT": {
     "key": "LONG:79.96",
-    "stage": "IN_ZONE",
-    "ts": 1798460354.927692
+    "stage": "APPROACHING",
+    "ts": 1798461246.1331055
    },
    "GRASSUSDT": {
     "key": "SHORT:0.4557",
@@ -17418,8 +17419,8 @@
     "ts": 1797459563.46762
    },
    "PIXELUSDT": {
-    "key": "PIXELUSDT|LONG|1798433099999",
-    "ts": 1798433358.325727
+    "key": "PIXELUSDT|LONG|1798460999999",
+    "ts": 1798461246.1331055
    },
    "USUALUSDT": {
     "key": "USUALUSDT|SHORT|1798252199999",
@@ -18254,8 +18255,8 @@
     "ts": 1796615375.1763432
    },
    "QNTUSDT": {
-    "key": "QNTUSDT|LONG|1798449299999",
-    "ts": 1798449553.4590847
+    "key": "QNTUSDT|SHORT|1798460999999",
+    "ts": 1798461246.1331055
    },
    "GIGGLEUSDT": {
     "key": "GIGGLEUSDT|LONG|1797225299999",
@@ -18646,8 +18647,8 @@
     "ts": 1797131071.0413547
    },
    "BANUSDT": {
-    "key": "BANUSDT|LONG|1797677999999",
-    "ts": 1797678246.7209015
+    "key": "BANUSDT|SHORT|1798460999999",
+    "ts": 1798461246.1331055
    },
    "PUNDIXUSDT": {
     "key": "PUNDIXUSDT|SHORT|1796698799999",
@@ -19672,7 +19673,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-28 18:01"
+  "t": "2026-12-28 18:04"
  },
  "sweep4h": {
   "sent": {
@@ -20932,5 +20933,5 @@
    }
   ]
  },
- "updated": "2026-12-28 18:01:20.802443+05:30"
+ "updated": "2026-12-28 18:04:13.721472+05:30"
 }
