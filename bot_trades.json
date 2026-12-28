@@ -4389,7 +4389,7 @@
     "f240": 45.57617997150057
    }
   ],
-  "t": "2026-12-29 00:31"
+  "t": "2026-12-29 00:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 256
    }
   ],
-  "t": "2026-12-29 00:31"
+  "t": "2026-12-29 00:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-28",
@@ -13927,30 +13927,16 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "not_in_zone": 14,
-   "magnet_no_sweep": 57,
+   "not_in_zone": 15,
+   "magnet_no_sweep": 58,
    "stale_bos": 21,
-   "no_choch_fresh": 3,
+   "no_choch_fresh": 2,
    "no_4h_structure": 1,
-   "t": "2026-12-29 00:19",
-   "signals": 3,
+   "t": "2026-12-29 00:34",
+   "signals": 2,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-28 22:19",
-    "kind": "CROSS",
-    "sym": "POWERUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.13858 rr 1.86 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-28 22:34",
-    "kind": "CROSS",
-    "sym": "DOGEUSDT",
-    "dir": "SHORT",
-    "text": "EM3 entry 0.04724 rr 1.76 (with 4H trend)"
-   },
    {
     "t": "2026-12-28 22:34",
     "kind": "CROSS",
@@ -14216,6 +14202,20 @@
     "sym": "IDOLUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.0274705 rr 1.82 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-29 00:34",
+    "kind": "RADAR",
+    "sym": "BELUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.07585 | px 0.07765"
+   },
+   {
+    "t": "2026-12-29 00:34",
+    "kind": "RADAR",
+    "sym": "MONUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.008345 | px 0.00893"
    }
   ],
   "radar_state": {
@@ -14501,8 +14501,8 @@
    },
    "MONUSDT": {
     "key": "LONG:0.008345",
-    "stage": "IN_ZONE",
-    "ts": 1798483761.018771
+    "stage": "APPROACHING",
+    "ts": 1798484656.4717364
    },
    "0GUSDT": {
     "key": "LONG:0.0757",
@@ -16200,9 +16200,9 @@
     "ts": 1795491268.5197127
    },
    "BELUSDT": {
-    "key": "LONG:0.07624",
+    "key": "LONG:0.07585",
     "stage": "APPROACHING",
-    "ts": 1796373269.4340487
+    "ts": 1798484656.4717364
    },
    "BANDUSDT": {
     "key": "SHORT:0.1516",
@@ -19671,7 +19671,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-29 00:31"
+  "t": "2026-12-29 00:34"
  },
  "sweep4h": {
   "sent": {
@@ -20936,5 +20936,5 @@
    }
   ]
  },
- "updated": "2026-12-29 00:31:06.022509+05:30"
+ "updated": "2026-12-29 00:34:17.705377+05:30"
 }
