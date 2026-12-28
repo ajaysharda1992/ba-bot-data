@@ -4389,7 +4389,7 @@
     "f240": 50.07572610840685
    }
   ],
-  "t": "2026-12-28 14:16"
+  "t": "2026-12-28 14:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 226
    }
   ],
-  "t": "2026-12-28 14:16"
+  "t": "2026-12-28 14:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-28",
@@ -13927,31 +13927,17 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "not_in_zone": 18,
+   "not_in_zone": 20,
    "magnet_no_sweep": 62,
-   "no_choch_fresh": 3,
    "no_choch_struct": 2,
+   "no_choch_fresh": 1,
    "stale_bos": 13,
    "no_4h_structure": 1,
-   "t": "2026-12-28 14:04",
+   "t": "2026-12-28 14:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-28 12:19",
-    "kind": "RADAR",
-    "sym": "BIOUSDT",
-    "dir": "LONG",
-    "text": "MAGNET APPROACHING 0.01243 | px 0.01254"
-   },
-   {
-    "t": "2026-12-28 12:19",
-    "kind": "CROSS",
-    "sym": "MEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.028325 rr 3.69 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-28 12:34",
     "kind": "RADAR",
@@ -14217,6 +14203,20 @@
     "sym": "CAPUSDT",
     "dir": "SHORT",
     "text": "APPROACHING 0.11041 | px 0.10144"
+   },
+   {
+    "t": "2026-12-28 14:19",
+    "kind": "CROSS",
+    "sym": "PUMPUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.003045 rr 7.94 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-28 14:19",
+    "kind": "RADAR",
+    "sym": "CLUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 79.96 | px 81.18"
    }
   ],
   "radar_state": {
@@ -15437,8 +15437,8 @@
    },
    "CLUSDT": {
     "key": "LONG:79.96",
-    "stage": "IN_ZONE",
-    "ts": 1798446863.496207
+    "stage": "APPROACHING",
+    "ts": 1798447754.6947715
    },
    "GRASSUSDT": {
     "key": "SHORT:0.4557",
@@ -17538,8 +17538,8 @@
     "ts": 1798220957.8837306
    },
    "PUMPUSDT": {
-    "key": "PUMPUSDT|SHORT|1798414199999",
-    "ts": 1798414445.238033
+    "key": "PUMPUSDT|LONG|1798447499999",
+    "ts": 1798447754.6947715
    },
    "OPUSDT": {
     "key": "OPUSDT|SHORT|1798402499999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-28 14:16"
+  "t": "2026-12-28 14:19"
  },
  "sweep4h": {
   "sent": {
@@ -20923,5 +20923,5 @@
    }
   ]
  },
- "updated": "2026-12-28 14:16:15.520413+05:30"
+ "updated": "2026-12-28 14:19:15.941014+05:30"
 }
