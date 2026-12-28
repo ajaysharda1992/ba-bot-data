@@ -4389,7 +4389,7 @@
     "f240": 52.35956079237102
    }
   ],
-  "t": "2026-12-28 08:16"
+  "t": "2026-12-28 08:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 250
    }
   ],
-  "t": "2026-12-28 08:16"
+  "t": "2026-12-28 08:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-28",
@@ -13931,49 +13931,13 @@
    "magnet_no_sweep": 42,
    "no_choch_fresh": 1,
    "not_in_zone": 23,
-   "no_choch_struct": 1,
+   "no_choch_struct": 3,
    "no_4h_structure": 2,
-   "rr_low": 2,
-   "t": "2026-12-28 08:04",
+   "t": "2026-12-28 08:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-28 05:49",
-    "kind": "RADAR",
-    "sym": "HOMEUSDT",
-    "dir": "SHORT",
-    "text": "REJECTING 0.00933 | px 0.009154"
-   },
-   {
-    "t": "2026-12-28 05:49",
-    "kind": "CROSS",
-    "sym": "INITUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.173185 rr 3.2 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-28 05:49",
-    "kind": "CROSS",
-    "sym": "SAHARAUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0043855 rr 2.7 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-28 05:49",
-    "kind": "RADAR",
-    "sym": "VVVUSDT",
-    "dir": "LONG",
-    "text": "MAGNET REJECTING 31.878 | px 31.912"
-   },
-   {
-    "t": "2026-12-28 05:49",
-    "kind": "CROSS",
-    "sym": "DIAUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.1458 rr 2.14 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-28 05:49",
     "kind": "RADAR",
@@ -14218,6 +14182,41 @@
     "sym": "JOEUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.017025 rr 3.63 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-28 08:19",
+    "kind": "RADAR",
+    "sym": "HOMEUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 0.00933 | px 0.009396"
+   },
+   {
+    "t": "2026-12-28 08:19",
+    "kind": "RADAR",
+    "sym": "BEATUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.05353 | px 0.0492"
+   },
+   {
+    "t": "2026-12-28 08:19",
+    "kind": "RADAR",
+    "sym": "EVAAUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 0.4554 | px 0.4546"
+   },
+   {
+    "t": "2026-12-28 08:19",
+    "kind": "CROSS",
+    "sym": "CAPUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.101495 rr 2.47 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-28 08:19",
+    "kind": "RADAR",
+    "sym": "EULUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 0.6778 | px 0.685"
    }
   ],
   "radar_state": {
@@ -14473,8 +14472,8 @@
    },
    "HOMEUSDT": {
     "key": "SHORT:0.00933",
-    "stage": "REJECTING",
-    "ts": 1798424351.7023244
+    "stage": "IN_ZONE",
+    "ts": 1798426145.4946113
    },
    "COMPUSDT": {
     "key": "SHORT:12.03",
@@ -14727,9 +14726,9 @@
     "ts": 1798346961.5160916
    },
    "EULUSDT": {
-    "key": "SHORT:0.7456",
+    "key": "LONG:0.6778",
     "stage": "APPROACHING",
-    "ts": 1798015748.2421112
+    "ts": 1798426145.4946113
    },
    "GUNUSDT": {
     "key": "SHORT:0.001507",
@@ -15068,8 +15067,8 @@
    },
    "EVAAUSDT": {
     "key": "LONG:0.4554",
-    "stage": "REJECTING",
-    "ts": 1798424351.7023244
+    "stage": "SWEEPING",
+    "ts": 1798426145.4946113
    },
    "BARDUSDT": {
     "key": "SHORT:0.0791",
@@ -15307,9 +15306,9 @@
     "ts": 1797044676.4729657
    },
    "BEATUSDT": {
-    "key": "LONG:0.03424",
+    "key": "SHORT:0.05353",
     "stage": "APPROACHING",
-    "ts": 1796978984.045497
+    "ts": 1798426145.4946113
    },
    "LABUSDT": {
     "key": "LONG:0.0312",
@@ -17255,8 +17254,8 @@
     "ts": 1798394664.5244048
    },
    "CAPUSDT": {
-    "key": "CAPUSDT|SHORT|1798396199999",
-    "ts": 1798398262.370006
+    "key": "CAPUSDT|SHORT|1798423199999",
+    "ts": 1798426145.4946113
    },
    "REUSDT": {
     "key": "REUSDT|SHORT|1797129899999",
@@ -19673,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-28 08:16"
+  "t": "2026-12-28 08:19"
  },
  "sweep4h": {
   "sent": {
@@ -20894,5 +20893,5 @@
    }
   ]
  },
- "updated": "2026-12-28 08:16:23.645156+05:30"
+ "updated": "2026-12-28 08:19:08.603747+05:30"
 }
