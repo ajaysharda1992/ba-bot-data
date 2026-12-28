@@ -4389,7 +4389,7 @@
     "f240": 52.35956079237102
    }
   ],
-  "t": "2026-12-28 08:46"
+  "t": "2026-12-28 08:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 233
    }
   ],
-  "t": "2026-12-28 08:46"
+  "t": "2026-12-28 08:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-28",
@@ -13933,46 +13933,11 @@
    "not_in_zone": 23,
    "no_4h_structure": 2,
    "poi_misaligned": 1,
-   "t": "2026-12-28 08:34",
+   "t": "2026-12-28 08:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-28 06:04",
-    "kind": "RADAR",
-    "sym": "QNTUSDT",
-    "dir": "LONG",
-    "text": "MAGNET SWEEPING 116.22 | px 116.21"
-   },
-   {
-    "t": "2026-12-28 06:19",
-    "kind": "CROSS",
-    "sym": "SKYAIUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.09825 rr 11.7 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-28 06:19",
-    "kind": "CROSS",
-    "sym": "ADAUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.12525 rr 1.61 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-28 06:19",
-    "kind": "CROSS",
-    "sym": "TRUTHUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.004634 rr 4.78 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-28 06:34",
-    "kind": "RADAR",
-    "sym": "HOMEUSDT",
-    "dir": "SHORT",
-    "text": "IN ZONE 0.00933 | px 0.009269"
-   },
    {
     "t": "2026-12-28 06:34",
     "kind": "RADAR",
@@ -14217,6 +14182,41 @@
     "sym": "TRXUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.28621 rr 1.52 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-28 08:49",
+    "kind": "CROSS",
+    "sym": "INITUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.176725 rr 2.14 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-28 08:49",
+    "kind": "CROSS",
+    "sym": "ATUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.04782 rr 4.89 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-28 08:49",
+    "kind": "CROSS",
+    "sym": "XMRUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 399.72 rr 1.61 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-28 08:49",
+    "kind": "RADAR",
+    "sym": "CFGUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.0507 | px 0.05765"
+   },
+   {
+    "t": "2026-12-28 08:49",
+    "kind": "RADAR",
+    "sym": "HOLOUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.03493 | px 0.03523"
    }
   ],
   "radar_state": {
@@ -15491,9 +15491,9 @@
     "ts": 1798409961.5390432
    },
    "CFGUSDT": {
-    "key": "LONG:0.0497",
-    "stage": "IN_ZONE",
-    "ts": 1797924866.1631541
+    "key": "LONG:0.0507",
+    "stage": "APPROACHING",
+    "ts": 1798427949.0315704
    },
    "DOODUSDT": {
     "key": "SHORT:0.00111",
@@ -15852,8 +15852,8 @@
    },
    "HOLOUSDT": {
     "key": "SHORT:0.03493",
-    "stage": "IN_ZONE",
-    "ts": 1798425254.5363102
+    "stage": "APPROACHING",
+    "ts": 1798427949.0315704
    },
    "NILUSDT": {
     "key": "LONG:0.02914",
@@ -17742,8 +17742,8 @@
     "ts": 1797558547.9555697
    },
    "ATUSDT": {
-    "key": "ATUSDT|SHORT|1798404299999",
-    "ts": 1798407247.209306
+    "key": "ATUSDT|LONG|1798427699999",
+    "ts": 1798427949.0315704
    },
    "GWEIUSDT": {
     "key": "GWEIUSDT|SHORT|1798407899999",
@@ -18038,8 +18038,8 @@
     "ts": 1797392961.1796718
    },
    "XMRUSDT": {
-    "key": "XMRUSDT|SHORT|1798411499999",
-    "ts": 1798411763.3744953
+    "key": "XMRUSDT|SHORT|1798422299999",
+    "ts": 1798427949.0315704
    },
    "SYRUPUSDT": {
     "key": "SYRUPUSDT|SHORT|1797134399999",
@@ -18230,8 +18230,8 @@
     "ts": 1798418950.3876364
    },
    "INITUSDT": {
-    "key": "INITUSDT|LONG|1798416899999",
-    "ts": 1798417147.453621
+    "key": "INITUSDT|LONG|1798423199999",
+    "ts": 1798427949.0315704
    },
    "ARUSDT": {
     "key": "ARUSDT|LONG|1797774299999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-28 08:46"
+  "t": "2026-12-28 08:49"
  },
  "sweep4h": {
   "sent": {
@@ -20893,5 +20893,5 @@
    }
   ]
  },
- "updated": "2026-12-28 08:46:08.046756+05:30"
+ "updated": "2026-12-28 08:49:11.982895+05:30"
 }
