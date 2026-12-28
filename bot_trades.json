@@ -4389,7 +4389,7 @@
     "f240": 49.70462891626661
    }
   ],
-  "t": "2026-12-28 12:46"
+  "t": "2026-12-28 12:49"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 271
    }
   ],
-  "t": "2026-12-28 12:46"
+  "t": "2026-12-28 12:49"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-28",
@@ -13928,79 +13928,16 @@
   "funnel": {
    "evaluated": 99,
    "stale_bos": 19,
-   "magnet_no_sweep": 51,
-   "no_choch_fresh": 3,
-   "not_in_zone": 21,
+   "magnet_no_sweep": 50,
+   "no_choch_fresh": 2,
+   "not_in_zone": 22,
+   "poi_misaligned": 2,
    "no_choch_struct": 4,
-   "poi_misaligned": 1,
-   "t": "2026-12-28 12:34",
+   "t": "2026-12-28 12:49",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-28 10:04",
-    "kind": "RADAR",
-    "sym": "EULUSDT",
-    "dir": "LONG",
-    "text": "MAGNET SWEEPING 0.6778 | px 0.677"
-   },
-   {
-    "t": "2026-12-28 10:19",
-    "kind": "CROSS",
-    "sym": "NEARUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 2.1815 rr 3.84 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-28 10:19",
-    "kind": "CROSS",
-    "sym": "PIXELUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.0025355 rr 10.54 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-28 10:19",
-    "kind": "CROSS",
-    "sym": "XMRUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 395.215 rr 1.81 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-28 10:19",
-    "kind": "CROSS",
-    "sym": "GWEIUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.01651 rr 5.61 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-28 10:19",
-    "kind": "RADAR",
-    "sym": "EULUSDT",
-    "dir": "LONG",
-    "text": "MAGNET REJECTING 0.6778 | px 0.6781"
-   },
-   {
-    "t": "2026-12-28 10:34",
-    "kind": "CROSS",
-    "sym": "MOVEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.0040125 rr 3.14 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-28 10:34",
-    "kind": "CROSS",
-    "sym": "CFGUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.05826 rr 4.56 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-28 10:34",
-    "kind": "RADAR",
-    "sym": "HOLOUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.03094 | px 0.03479"
-   },
    {
     "t": "2026-12-28 10:49",
     "kind": "RADAR",
@@ -14217,6 +14154,69 @@
     "sym": "LTCUSDT",
     "dir": "LONG",
     "text": "MAGNET SWEEPING 41.15 | px 41.12"
+   },
+   {
+    "t": "2026-12-28 12:49",
+    "kind": "RADAR",
+    "sym": "ETHUSDT",
+    "dir": "LONG",
+    "text": "REJECTING 1524.42 | px 1536.45"
+   },
+   {
+    "t": "2026-12-28 12:49",
+    "kind": "RADAR",
+    "sym": "HYPEUSDT",
+    "dir": "LONG",
+    "text": "MAGNET APPROACHING 67.325 | px 67.726"
+   },
+   {
+    "t": "2026-12-28 12:49",
+    "kind": "RADAR",
+    "sym": "BZUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 88.57 | px 88.69"
+   },
+   {
+    "t": "2026-12-28 12:49",
+    "kind": "RADAR",
+    "sym": "BNBUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 456.42 | px 454.4"
+   },
+   {
+    "t": "2026-12-28 12:49",
+    "kind": "RADAR",
+    "sym": "TAOUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 157.6 | px 175.41"
+   },
+   {
+    "t": "2026-12-28 12:49",
+    "kind": "RADAR",
+    "sym": "CLUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 81.35 | px 81.33"
+   },
+   {
+    "t": "2026-12-28 12:49",
+    "kind": "RADAR",
+    "sym": "BCHUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 180.83 | px 179.78"
+   },
+   {
+    "t": "2026-12-28 12:49",
+    "kind": "RADAR",
+    "sym": "HOLOUSDT",
+    "dir": "LONG",
+    "text": "APPROACHING 0.03094 | px 0.03501"
+   },
+   {
+    "t": "2026-12-28 12:49",
+    "kind": "RADAR",
+    "sym": "BIOUSDT",
+    "dir": "LONG",
+    "text": "MAGNET SWEEPING 0.01243 | px 0.01234"
    }
   ],
   "radar_state": {
@@ -14437,8 +14437,8 @@
    },
    "BIOUSDT": {
     "key": "LONG:0.01243",
-    "stage": "APPROACHING",
-    "ts": 1798440557.1277199
+    "stage": "SWEEPING",
+    "ts": 1798442361.9925673
    },
    "ALTUSDT": {
     "key": "LONG:0.003432",
@@ -14776,9 +14776,9 @@
     "ts": 1796350780.9440444
    },
    "TAOUSDT": {
-    "key": "SHORT:174.74",
-    "stage": "REJECTING",
-    "ts": 1798285745.0752249
+    "key": "LONG:157.6",
+    "stage": "APPROACHING",
+    "ts": 1798442361.9925673
    },
    "OGNUSDT": {
     "key": "SHORT:0.01676",
@@ -15042,8 +15042,8 @@
    },
    "BCHUSDT": {
     "key": "LONG:180.83",
-    "stage": "APPROACHING",
-    "ts": 1798440557.1277199
+    "stage": "SWEEPING",
+    "ts": 1798442361.9925673
    },
    "SFPUSDT": {
     "key": "LONG:0.1846",
@@ -15267,8 +15267,8 @@
    },
    "BZUSDT": {
     "key": "SHORT:88.57",
-    "stage": "REJECTING",
-    "ts": 1798440557.1277199
+    "stage": "APPROACHING",
+    "ts": 1798442361.9925673
    },
    "TAUSDT": {
     "key": "LONG:0.08678",
@@ -15437,8 +15437,8 @@
    },
    "CLUSDT": {
     "key": "SHORT:81.35",
-    "stage": "REJECTING",
-    "ts": 1798440557.1277199
+    "stage": "IN_ZONE",
+    "ts": 1798442361.9925673
    },
    "GRASSUSDT": {
     "key": "SHORT:0.4557",
@@ -15631,9 +15631,9 @@
     "ts": 1796630659.3440611
    },
    "HYPEUSDT": {
-    "key": "LONG:65.118",
+    "key": "LONG:67.325",
     "stage": "APPROACHING",
-    "ts": 1798258762.859137
+    "ts": 1798442361.9925673
    },
    "1INCHUSDT": {
     "key": "SHORT:0.06379",
@@ -15852,8 +15852,8 @@
    },
    "HOLOUSDT": {
     "key": "LONG:0.03094",
-    "stage": "IN_ZONE",
-    "ts": 1798440557.1277199
+    "stage": "APPROACHING",
+    "ts": 1798442361.9925673
    },
    "NILUSDT": {
     "key": "LONG:0.02914",
@@ -16327,8 +16327,8 @@
    },
    "ETHUSDT": {
     "key": "LONG:1524.42",
-    "stage": "IN_ZONE",
-    "ts": 1798430663.3517938
+    "stage": "REJECTING",
+    "ts": 1798442361.9925673
    },
    "CRVUSDT": {
     "key": "SHORT:0.1381",
@@ -16482,8 +16482,8 @@
    },
    "BNBUSDT": {
     "key": "LONG:456.42",
-    "stage": "REJECTING",
-    "ts": 1798441450.0651836
+    "stage": "APPROACHING",
+    "ts": 1798442361.9925673
    },
    "CKBUSDT": {
     "key": "SHORT:0.0015883",
@@ -19672,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-28 12:46"
+  "t": "2026-12-28 12:49"
  },
  "sweep4h": {
   "sent": {
@@ -20910,5 +20910,5 @@
    }
   ]
  },
- "updated": "2026-12-28 12:46:30.012700+05:30"
+ "updated": "2026-12-28 12:49:27.868531+05:30"
 }
