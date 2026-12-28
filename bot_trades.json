@@ -4389,7 +4389,7 @@
     "f240": 45.33379767499892
    }
   ],
-  "t": "2026-12-28 22:31"
+  "t": "2026-12-28 22:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 266
    }
   ],
-  "t": "2026-12-28 22:31"
+  "t": "2026-12-28 22:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-28",
@@ -13930,28 +13930,14 @@
    "not_in_zone": 15,
    "magnet_no_sweep": 60,
    "stale_bos": 20,
-   "no_choch_struct": 2,
-   "no_choch_fresh": 1,
+   "no_choch_fresh": 2,
    "no_4h_structure": 1,
-   "t": "2026-12-28 22:19",
+   "no_choch_struct": 1,
+   "t": "2026-12-28 22:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-28 20:04",
-    "kind": "CROSS",
-    "sym": "NATGASUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 2.878 rr 1.5 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-28 20:04",
-    "kind": "CROSS",
-    "sym": "HBARUSDT",
-    "dir": "LONG",
-    "text": "EM3 entry 0.04487 rr 2.42 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-28 20:19",
     "kind": "CROSS",
@@ -14217,6 +14203,20 @@
     "sym": "POWERUSDT",
     "dir": "LONG",
     "text": "EM3 entry 0.13858 rr 1.86 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-28 22:34",
+    "kind": "CROSS",
+    "sym": "DOGEUSDT",
+    "dir": "SHORT",
+    "text": "EM3 entry 0.04724 rr 1.76 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-28 22:34",
+    "kind": "CROSS",
+    "sym": "BEATUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.04449 rr 8.29 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -16942,8 +16942,8 @@
     "ts": 1797141864.5168786
    },
    "BEATUSDT": {
-    "key": "BEATUSDT|LONG|1798435799999",
-    "ts": 1798440557.1277199
+    "key": "BEATUSDT|LONG|1798477199999",
+    "ts": 1798477454.5158865
    },
    "EDGEUSDT": {
     "key": "EDGEUSDT|LONG|1798025399999",
@@ -17338,8 +17338,8 @@
     "ts": 1798464852.6899366
    },
    "DOGEUSDT": {
-    "key": "DOGEUSDT|LONG|1798465499999",
-    "ts": 1798471155.2310257
+    "key": "DOGEUSDT|SHORT|1798475399999",
+    "ts": 1798477454.5158865
    },
    "LINKUSDT": {
     "key": "LINKUSDT|LONG|1798465499999",
@@ -19672,7 +19672,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-28 22:31"
+  "t": "2026-12-28 22:34"
  },
  "sweep4h": {
   "sent": {
@@ -20937,5 +20937,5 @@
    }
   ]
  },
- "updated": "2026-12-28 22:31:04.379129+05:30"
+ "updated": "2026-12-28 22:34:15.797646+05:30"
 }
