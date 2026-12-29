@@ -4389,7 +4389,7 @@
     "f240": 47.066435083614735
    }
   ],
-  "t": "2026-12-30 00:01"
+  "t": "2026-12-30 00:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 248
    }
   ],
-  "t": "2026-12-30 00:01"
+  "t": "2026-12-30 00:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-29",
@@ -13932,25 +13932,11 @@
    "stale_bos": 27,
    "no_4h_structure": 5,
    "no_choch_struct": 3,
-   "t": "2026-12-29 23:49",
+   "t": "2026-12-30 00:04",
    "signals": 1,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-29 21:34",
-    "kind": "CROSS",
-    "sym": "CCUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.0942 rr 2.68 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-29 21:34",
-    "kind": "CROSS",
-    "sym": "HOLOUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.03522 rr 3.11 (no 4H structure - LTF scalp)"
-   },
    {
     "t": "2026-12-29 21:49",
     "kind": "RADAR",
@@ -14216,6 +14202,20 @@
     "sym": "TIAUSDT",
     "dir": "LONG",
     "text": "EM3 entry 0.2365 rr 2.72 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-30 00:04",
+    "kind": "CROSS",
+    "sym": "1000PEPEUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.00374475 rr 1.71 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-30 00:04",
+    "kind": "CROSS",
+    "sym": "SAHARAUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0040205 rr 1.69 (COUNTER 4H trend - LTF scalp)"
    }
   ],
   "radar_state": {
@@ -17338,8 +17338,8 @@
     "ts": 1797087871.7644265
    },
    "1000PEPEUSDT": {
-    "key": "1000PEPEUSDT|LONG|1798547399999",
-    "ts": 1798547645.6770787
+    "key": "1000PEPEUSDT|SHORT|1798568999999",
+    "ts": 1798569248.2709348
    },
    "DOGEUSDT": {
     "key": "DOGEUSDT|LONG|1798565399999",
@@ -17514,8 +17514,8 @@
     "ts": 1797059961.7635021
    },
    "SAHARAUSDT": {
-    "key": "SAHARAUSDT|LONG|1798550999999",
-    "ts": 1798551252.982827
+    "key": "SAHARAUSDT|SHORT|1798564499999",
+    "ts": 1798569248.2709348
    },
    "CKBUSDT": {
     "key": "CKBUSDT|LONG|1797910199999",
@@ -19676,7 +19676,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-30 00:01"
+  "t": "2026-12-30 00:04"
  },
  "sweep4h": {
   "sent": {
@@ -20963,5 +20963,5 @@
    }
   ]
  },
- "updated": "2026-12-30 00:01:16.450332+05:30"
+ "updated": "2026-12-30 00:04:09.516490+05:30"
 }
