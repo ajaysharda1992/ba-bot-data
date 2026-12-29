@@ -4389,7 +4389,7 @@
     "f240": 50.68921251017445
    }
   ],
-  "t": "2026-12-30 04:16"
+  "t": "2026-12-30 04:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 262
    }
   ],
-  "t": "2026-12-30 04:16"
+  "t": "2026-12-30 04:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-30",
@@ -13929,28 +13929,14 @@
    "evaluated": 99,
    "magnet_no_sweep": 46,
    "no_4h_structure": 6,
-   "not_in_zone": 17,
+   "not_in_zone": 18,
    "stale_bos": 27,
-   "no_choch_fresh": 3,
-   "t": "2026-12-30 04:04",
+   "no_choch_fresh": 2,
+   "t": "2026-12-30 04:19",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-30 02:49",
-    "kind": "CROSS",
-    "sym": "HBARUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.04479 rr 3.87 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-30 02:49",
-    "kind": "CROSS",
-    "sym": "ICPUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 1.4005 rr 2.16 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-30 02:49",
     "kind": "CROSS",
@@ -14216,6 +14202,20 @@
     "sym": "TIAUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.2354 rr 2.46 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-30 04:19",
+    "kind": "RADAR",
+    "sym": "TRUMPUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.7995 | px 0.7559"
+   },
+   {
+    "t": "2026-12-30 04:19",
+    "kind": "CROSS",
+    "sym": "PENGUUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.0032095 rr 4.59 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -15906,8 +15906,8 @@
    },
    "TRUMPUSDT": {
     "key": "SHORT:0.7995",
-    "stage": "IN_ZONE",
-    "ts": 1798583654.1708846
+    "stage": "APPROACHING",
+    "ts": 1798584546.4235337
    },
    "QNTUSDT": {
     "key": "SHORT:119.12",
@@ -17354,8 +17354,8 @@
     "ts": 1798541352.1944268
    },
    "PENGUUSDT": {
-    "key": "PENGUUSDT|LONG|1798539299999",
-    "ts": 1798543156.1459267
+    "key": "PENGUUSDT|LONG|1798584299999",
+    "ts": 1798584546.4235337
    },
    "JUPUSDT": {
     "key": "JUPUSDT|SHORT|1797177599999",
@@ -19676,7 +19676,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-30 04:16"
+  "t": "2026-12-30 04:19"
  },
  "sweep4h": {
   "sent": {
@@ -20964,5 +20964,5 @@
    }
   ]
  },
- "updated": "2026-12-30 04:16:21.415420+05:30"
+ "updated": "2026-12-30 04:19:07.733237+05:30"
 }
