@@ -4389,7 +4389,7 @@
     "f240": 50.19523393208648
    }
   ],
-  "t": "2026-12-29 22:31"
+  "t": "2026-12-29 22:34"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 266
    }
   ],
-  "t": "2026-12-29 22:31"
+  "t": "2026-12-29 22:34"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-29",
@@ -13933,18 +13933,11 @@
    "no_4h_structure": 6,
    "no_choch_fresh": 2,
    "no_choch_struct": 2,
-   "t": "2026-12-29 22:19",
+   "t": "2026-12-29 22:34",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-29 20:19",
-    "kind": "CROSS",
-    "sym": "CATIUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.04174 rr 2.96 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-29 20:19",
     "kind": "RADAR",
@@ -14217,6 +14210,13 @@
     "sym": "1000SHIBUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.0030655 rr 1.7 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-29 22:34",
+    "kind": "RADAR",
+    "sym": "ALGOUSDT",
+    "dir": "SHORT",
+    "text": "MAGNET REJECTING 0.11139 | px 0.11025"
    }
   ],
   "radar_state": {
@@ -16272,8 +16272,8 @@
    },
    "ALGOUSDT": {
     "key": "SHORT:0.11139",
-    "stage": "APPROACHING",
-    "ts": 1798562048.4411004
+    "stage": "REJECTING",
+    "ts": 1798563854.0561743
    },
    "AVNTUSDT": {
     "key": "SHORT:0.06387",
@@ -19677,7 +19677,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-29 22:31"
+  "t": "2026-12-29 22:34"
  },
  "sweep4h": {
   "sent": {
@@ -20964,5 +20964,5 @@
    }
   ]
  },
- "updated": "2026-12-29 22:31:27.700382+05:30"
+ "updated": "2026-12-29 22:34:14.741091+05:30"
 }
