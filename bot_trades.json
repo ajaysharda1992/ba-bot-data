@@ -4389,7 +4389,7 @@
     "f240": 49.631872854825815
    }
   ],
-  "t": "2026-12-29 17:01"
+  "t": "2026-12-29 17:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 288
    }
   ],
-  "t": "2026-12-29 17:01"
+  "t": "2026-12-29 17:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-29",
@@ -13927,31 +13927,17 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
-   "not_in_zone": 18,
+   "not_in_zone": 17,
    "no_4h_structure": 3,
    "magnet_no_sweep": 42,
    "stale_bos": 32,
-   "no_choch_fresh": 2,
+   "no_choch_fresh": 3,
    "no_choch_struct": 1,
-   "t": "2026-12-29 16:49",
+   "t": "2026-12-29 17:04",
    "signals": 1,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-29 14:19",
-    "kind": "CROSS",
-    "sym": "COPPERUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 5.484 rr 1.93 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-29 14:34",
-    "kind": "RADAR",
-    "sym": "XAGUSDT",
-    "dir": "SHORT",
-    "text": "REJECTING 43.12 | px 42.82"
-   },
    {
     "t": "2026-12-29 14:34",
     "kind": "CROSS",
@@ -14217,6 +14203,20 @@
     "sym": "PENGUUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.003231 rr 1.66 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-29 17:04",
+    "kind": "RADAR",
+    "sym": "AAVEUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 99.63 | px 95.54"
+   },
+   {
+    "t": "2026-12-29 17:04",
+    "kind": "CROSS",
+    "sym": "PENDLEUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.9869 rr 4.73 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -16302,8 +16302,8 @@
    },
    "AAVEUSDT": {
     "key": "SHORT:99.63",
-    "stage": "APPROACHING",
-    "ts": 1798541352.1944268
+    "stage": "IN_ZONE",
+    "ts": 1798544047.6063042
    },
    "MOODENGUSDT": {
     "key": "SHORT:0.03105",
@@ -16915,8 +16915,8 @@
     "ts": 1797145461.2103713
    },
    "PENDLEUSDT": {
-    "key": "PENDLEUSDT|SHORT|1798528499999",
-    "ts": 1798531450.5969357
+    "key": "PENDLEUSDT|LONG|1798543799999",
+    "ts": 1798544047.6063042
    },
    "SEIUSDT": {
     "key": "SEIUSDT|SHORT|1797132599999",
@@ -19677,7 +19677,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-29 17:01"
+  "t": "2026-12-29 17:04"
  },
  "sweep4h": {
   "sent": {
@@ -20970,5 +20970,5 @@
    }
   ]
  },
- "updated": "2026-12-29 17:01:14.157189+05:30"
+ "updated": "2026-12-29 17:04:08.880241+05:30"
 }
