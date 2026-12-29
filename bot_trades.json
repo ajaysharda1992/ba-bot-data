@@ -4389,7 +4389,7 @@
     "f240": 51.001070526153654
    }
   ],
-  "t": "2026-12-29 20:01"
+  "t": "2026-12-29 20:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 287
    }
   ],
-  "t": "2026-12-29 20:01"
+  "t": "2026-12-29 20:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-29",
@@ -13929,49 +13929,15 @@
    "evaluated": 99,
    "magnet_no_sweep": 48,
    "stale_bos": 34,
-   "not_in_zone": 12,
+   "not_in_zone": 11,
+   "no_choch_fresh": 2,
    "no_4h_structure": 3,
-   "no_choch_struct": 2,
-   "t": "2026-12-29 19:49",
+   "no_choch_struct": 1,
+   "t": "2026-12-29 20:04",
    "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-29 18:04",
-    "kind": "RADAR",
-    "sym": "PENGUUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET SWEEPING 0.003456 | px 0.003499"
-   },
-   {
-    "t": "2026-12-29 18:19",
-    "kind": "RADAR",
-    "sym": "BIGTIMEUSDT",
-    "dir": "LONG",
-    "text": "IN ZONE 0.003671 | px 0.004319"
-   },
-   {
-    "t": "2026-12-29 18:19",
-    "kind": "RADAR",
-    "sym": "FOGOUSDT",
-    "dir": "SHORT",
-    "text": "IN ZONE 0.001609 | px 0.001386"
-   },
-   {
-    "t": "2026-12-29 18:19",
-    "kind": "CROSS",
-    "sym": "FOGOUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.0013565 rr 1.53 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-29 18:19",
-    "kind": "CROSS",
-    "sym": "FETUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.073555 rr 5.93 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-29 18:19",
     "kind": "CROSS",
@@ -14216,6 +14182,41 @@
     "sym": "BLESSUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.0111405 rr 6.4 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-29 20:04",
+    "kind": "CROSS",
+    "sym": "SOLUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 59.51 rr 3.63 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-29 20:04",
+    "kind": "RADAR",
+    "sym": "AAVEUSDT",
+    "dir": "SHORT",
+    "text": "IN ZONE 99.63 | px 95.23"
+   },
+   {
+    "t": "2026-12-29 20:04",
+    "kind": "CROSS",
+    "sym": "TRUSTUSDT",
+    "dir": "LONG",
+    "text": "EM3 entry 0.08743 rr 14.85 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-29 20:04",
+    "kind": "CROSS",
+    "sym": "CAPUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.101325 rr 2.83 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-29 20:04",
+    "kind": "CROSS",
+    "sym": "CRVUSDT",
+    "dir": "SHORT",
+    "text": "EM3 entry 0.1304 rr 1.88 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -16301,8 +16302,8 @@
    },
    "AAVEUSDT": {
     "key": "SHORT:99.63",
-    "stage": "APPROACHING",
-    "ts": 1798546750.6239018
+    "stage": "IN_ZONE",
+    "ts": 1798554846.640961
    },
    "MOODENGUSDT": {
     "key": "SHORT:0.03105",
@@ -16854,8 +16855,8 @@
     "ts": 1797113954.8854403
    },
    "CRVUSDT": {
-    "key": "CRVUSDT|LONG|1798550099999",
-    "ts": 1798550360.3756661
+    "key": "CRVUSDT|SHORT|1798552799999",
+    "ts": 1798554846.640961
    },
    "OPGUSDT": {
     "key": "OPGUSDT|SHORT|1798118099999",
@@ -17258,8 +17259,8 @@
     "ts": 1798553062.127385
    },
    "CAPUSDT": {
-    "key": "CAPUSDT|LONG|1798528499999",
-    "ts": 1798528757.6422246
+    "key": "CAPUSDT|LONG|1798554599999",
+    "ts": 1798554846.640961
    },
    "REUSDT": {
     "key": "REUSDT|SHORT|1797129899999",
@@ -17530,8 +17531,8 @@
     "ts": 1797142773.664126
    },
    "SOLUSDT": {
-    "key": "SOLUSDT|SHORT|1798528499999",
-    "ts": 1798528757.6422246
+    "key": "SOLUSDT|LONG|1798554599999",
+    "ts": 1798554846.640961
    },
    "KGENUSDT": {
     "key": "KGENUSDT|LONG|1797138899999",
@@ -18762,8 +18763,8 @@
     "ts": 1797086059.5291812
    },
    "TRUSTUSDT": {
-    "key": "TRUSTUSDT|LONG|1798514099999",
-    "ts": 1798514362.7514138
+    "key": "TRUSTUSDT|LONG|1798550099999",
+    "ts": 1798554846.640961
    },
    "PREDICTUSDT": {
     "key": "PREDICTUSDT|LONG|1798535699999",
@@ -19676,7 +19677,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-29 20:01"
+  "t": "2026-12-29 20:04"
  },
  "sweep4h": {
   "sent": {
@@ -20966,5 +20967,5 @@
    }
   ]
  },
- "updated": "2026-12-29 20:01:09.591544+05:30"
+ "updated": "2026-12-29 20:04:09.664222+05:30"
 }
