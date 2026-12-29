@@ -4389,7 +4389,7 @@
     "f240": 46.394215826942435
    }
   ],
-  "t": "2026-12-29 12:16"
+  "t": "2026-12-29 12:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 276
    }
   ],
-  "t": "2026-12-29 12:16"
+  "t": "2026-12-29 12:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-29",
@@ -13935,25 +13935,11 @@
    "no_choch_struct": 3,
    "no_choch_fresh": 2,
    "end_of_move": 1,
-   "t": "2026-12-29 12:04",
+   "t": "2026-12-29 12:19",
    "signals": 5,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-29 11:04",
-    "kind": "CROSS",
-    "sym": "BIGTIMEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0044245 rr 2.15 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-29 11:04",
-    "kind": "CROSS",
-    "sym": "FOGOUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.001374 rr 4.48 (with 4H trend)"
-   },
    {
     "t": "2026-12-29 11:04",
     "kind": "CROSS",
@@ -14219,6 +14205,20 @@
     "sym": "OPUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.061995 rr 4.94 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-29 12:19",
+    "kind": "RADAR",
+    "sym": "BIGTIMEUSDT",
+    "dir": "LONG",
+    "text": "IN ZONE 0.003671 | px 0.004307"
+   },
+   {
+    "t": "2026-12-29 12:19",
+    "kind": "RADAR",
+    "sym": "AKEUSDT",
+    "dir": "SHORT",
+    "text": "REJECTING 0.0004175 | px 0.0004206"
    }
   ],
   "radar_state": {
@@ -15699,8 +15699,8 @@
    },
    "AKEUSDT": {
     "key": "SHORT:0.0004175",
-    "stage": "APPROACHING",
-    "ts": 1798526060.7262583
+    "stage": "REJECTING",
+    "ts": 1798526955.4793708
    },
    "ZKCUSDT": {
     "key": "LONG:0.01821",
@@ -15960,7 +15960,7 @@
    "BIGTIMEUSDT": {
     "key": "LONG:0.003671",
     "stage": "IN_ZONE",
-    "ts": 1798504461.727667
+    "ts": 1798526955.4793708
    },
    "TURBOUSDT": {
     "key": "SHORT:0.000609",
@@ -19679,7 +19679,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-29 12:16"
+  "t": "2026-12-29 12:19"
  },
  "sweep4h": {
   "sent": {
@@ -20959,5 +20959,5 @@
    }
   ]
  },
- "updated": "2026-12-29 12:16:15.236672+05:30"
+ "updated": "2026-12-29 12:19:16.753512+05:30"
 }
