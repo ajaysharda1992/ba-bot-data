@@ -4389,7 +4389,7 @@
     "f240": 61.54277131974557
    }
   ],
-  "t": "2026-12-30 01:16"
+  "t": "2026-12-30 01:19"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 285
    }
   ],
-  "t": "2026-12-30 01:16"
+  "t": "2026-12-30 01:19"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-29",
@@ -13928,30 +13928,16 @@
   "funnel": {
    "evaluated": 99,
    "magnet_no_sweep": 47,
-   "not_in_zone": 15,
+   "not_in_zone": 16,
    "stale_bos": 27,
    "no_4h_structure": 5,
    "no_choch_fresh": 3,
    "no_choch_struct": 1,
-   "t": "2026-12-30 01:04",
-   "signals": 1,
+   "t": "2026-12-30 01:19",
+   "signals": 0,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-29 23:04",
-    "kind": "CROSS",
-    "sym": "DOGEUSDT",
-    "dir": "LONG",
-    "text": "EM1 entry 0.04609 rr 4.26 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-29 23:04",
-    "kind": "RADAR",
-    "sym": "NEARUSDT",
-    "dir": "SHORT",
-    "text": "MAGNET APPROACHING 2.302 | px 2.287"
-   },
    {
     "t": "2026-12-29 23:04",
     "kind": "RADAR",
@@ -14217,6 +14203,20 @@
     "sym": "TIAUSDT",
     "dir": "SHORT",
     "text": "EM1 entry 0.238 rr 2.36 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-30 01:19",
+    "kind": "RADAR",
+    "sym": "TRUMPUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 0.7995 | px 0.757"
+   },
+   {
+    "t": "2026-12-30 01:19",
+    "kind": "CROSS",
+    "sym": "ATUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.046065 rr 3.05 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -15907,8 +15907,8 @@
    },
    "TRUMPUSDT": {
     "key": "SHORT:0.7995",
-    "stage": "IN_ZONE",
-    "ts": 1798562048.4411004
+    "stage": "APPROACHING",
+    "ts": 1798573764.4120402
    },
    "QNTUSDT": {
     "key": "SHORT:119.12",
@@ -17747,8 +17747,8 @@
     "ts": 1797558547.9555697
    },
    "ATUSDT": {
-    "key": "ATUSDT|LONG|1798565399999",
-    "ts": 1798568354.6263616
+    "key": "ATUSDT|SHORT|1798573499999",
+    "ts": 1798573764.4120402
    },
    "GWEIUSDT": {
     "key": "GWEIUSDT|SHORT|1798556399999",
@@ -19677,7 +19677,7 @@
     "swept_pdl": true
    }
   },
-  "t": "2026-12-30 01:16"
+  "t": "2026-12-30 01:19"
  },
  "sweep4h": {
   "sent": {
@@ -20964,5 +20964,5 @@
    }
   ]
  },
- "updated": "2026-12-30 01:16:24.149504+05:30"
+ "updated": "2026-12-30 01:19:25.652597+05:30"
 }
