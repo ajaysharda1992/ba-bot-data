@@ -4389,7 +4389,7 @@
     "f240": 46.394215826942435
    }
   ],
-  "t": "2026-12-29 13:01"
+  "t": "2026-12-29 13:04"
  },
  "liq": {
   "setups": [
@@ -4754,7 +4754,7 @@
     "_leg_end": 240
    }
   ],
-  "t": "2026-12-29 13:01"
+  "t": "2026-12-29 13:04"
  },
  "day_r": 0.0,
  "cur_day": "2026-12-29",
@@ -13927,53 +13927,18 @@
   "history": [],
   "funnel": {
    "evaluated": 99,
+   "not_in_zone": 15,
    "no_4h_structure": 3,
    "magnet_no_sweep": 48,
-   "not_in_zone": 14,
    "magnet_overshoot": 1,
    "stale_bos": 23,
    "no_choch_struct": 3,
    "no_choch_fresh": 2,
-   "t": "2026-12-29 12:49",
-   "signals": 5,
+   "t": "2026-12-29 13:04",
+   "signals": 4,
    "universe": 99
   },
   "feed": [
-   {
-    "t": "2026-12-29 11:34",
-    "kind": "CROSS",
-    "sym": "PENDLEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 1.02025 rr 3.73 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-29 11:34",
-    "kind": "CROSS",
-    "sym": "FARTCOINUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.06809 rr 5.09 (with 4H trend)"
-   },
-   {
-    "t": "2026-12-29 11:34",
-    "kind": "CROSS",
-    "sym": "THEUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.02076 rr 1.97 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-29 11:49",
-    "kind": "CROSS",
-    "sym": "UNIUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 4.7725 rr 3.73 (COUNTER 4H trend - LTF scalp)"
-   },
-   {
-    "t": "2026-12-29 11:49",
-    "kind": "CROSS",
-    "sym": "HUSDT",
-    "dir": "SHORT",
-    "text": "EM1 entry 0.0047615 rr 1.88 (COUNTER 4H trend - LTF scalp)"
-   },
    {
     "t": "2026-12-29 11:49",
     "kind": "CROSS",
@@ -14218,6 +14183,41 @@
     "sym": "IDOLUSDT",
     "dir": "LONG",
     "text": "EM1 entry 0.026631 rr 1.8 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-29 13:04",
+    "kind": "RADAR",
+    "sym": "ETHUSDT",
+    "dir": "SHORT",
+    "text": "APPROACHING 1618 | px 1568.08"
+   },
+   {
+    "t": "2026-12-29 13:04",
+    "kind": "CROSS",
+    "sym": "ETHUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 1579.93 rr 7.27 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-29 13:04",
+    "kind": "CROSS",
+    "sym": "ARBUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.09995 rr 3.79 (with 4H trend)"
+   },
+   {
+    "t": "2026-12-29 13:04",
+    "kind": "CROSS",
+    "sym": "OUSDT",
+    "dir": "LONG",
+    "text": "EM1 entry 0.1574 rr 4.29 (COUNTER 4H trend - LTF scalp)"
+   },
+   {
+    "t": "2026-12-29 13:04",
+    "kind": "CROSS",
+    "sym": "1000SHIBUSDT",
+    "dir": "SHORT",
+    "text": "EM1 entry 0.0031085 rr 5.67 (with 4H trend)"
    }
   ],
   "radar_state": {
@@ -16328,8 +16328,8 @@
    },
    "ETHUSDT": {
     "key": "SHORT:1618.0",
-    "stage": "IN_ZONE",
-    "ts": 1798511651.7030776
+    "stage": "APPROACHING",
+    "ts": 1798529664.0398295
    },
    "CRVUSDT": {
     "key": "SHORT:0.1381",
@@ -16816,8 +16816,8 @@
     "ts": 1798528757.6422246
    },
    "1000SHIBUSDT": {
-    "key": "1000SHIBUSDT|LONG|1798514099999",
-    "ts": 1798516146.8842864
+    "key": "1000SHIBUSDT|SHORT|1798529399999",
+    "ts": 1798529664.0398295
    },
    "AINUSDT": {
     "key": "AINUSDT|SHORT|1797127199999",
@@ -17256,8 +17256,8 @@
     "ts": 1798526060.7262583
    },
    "ARBUSDT": {
-    "key": "ARBUSDT|LONG|1798497899999",
-    "ts": 1798501756.5445457
+    "key": "ARBUSDT|SHORT|1798529399999",
+    "ts": 1798529664.0398295
    },
    "CAPUSDT": {
     "key": "CAPUSDT|LONG|1798528499999",
@@ -18052,8 +18052,8 @@
     "ts": 1797138261.49414
    },
    "OUSDT": {
-    "key": "OUSDT|SHORT|1798521299999",
-    "ts": 1798521563.0329158
+    "key": "OUSDT|LONG|1798528499999",
+    "ts": 1798529664.0398295
    },
    "TWTUSDT": {
     "key": "TWTUSDT|LONG|1796908499999",
@@ -18228,8 +18228,8 @@
     "ts": 1797127460.3094876
    },
    "ETHUSDT": {
-    "key": "ETHUSDT|LONG|1798487099999",
-    "ts": 1798489147.7726853
+    "key": "ETHUSDT|SHORT|1798524899999",
+    "ts": 1798529664.0398295
    },
    "ADAUSDT": {
     "key": "ADAUSDT|SHORT|1798523999999",
@@ -19678,7 +19678,7 @@
     "swept_pdl": false
    }
   },
-  "t": "2026-12-29 13:01"
+  "t": "2026-12-29 13:04"
  },
  "sweep4h": {
   "sent": {
@@ -20958,5 +20958,5 @@
    }
   ]
  },
- "updated": "2026-12-29 13:01:06.625865+05:30"
+ "updated": "2026-12-29 13:04:27.022342+05:30"
 }
